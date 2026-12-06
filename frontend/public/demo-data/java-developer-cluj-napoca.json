@@ -1,8 +1,8 @@
 {
-  "total_jobs_found": 50,
+  "total_jobs_found": 53,
   "sources_summary": {
     "bestjobs": 22,
-    "linkedin": 28
+    "linkedin": 31
   },
   "failed_sources": [
     "ejobs"
@@ -211,7 +211,7 @@
       "company": "NTT DATA Europe & Latam",
       "title": "Backend Engineer (AVP)",
       "location": "Cluj-Napoca, Cluj, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/backend-engineer-avp-at-ntt-data-europe-latam-4496112113?position=4&pageNum=7&refId=aNebbdnvY3JCAogdz04cHA%3D%3D&trackingId=JVuyCcpWQQ23xNYTQgHyQQ%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/backend-engineer-avp-at-ntt-data-europe-latam-4496112113?position=9&pageNum=7&refId=HmqjN%2BCqMZsBGSCzACRFrw%3D%3D&trackingId=bhW%2FalHJKYxLza0atxfdYA%3D%3D",
       "source": "linkedin",
       "description": "Who We Are\nDB Global Technology, Deutsche Bank's technology center in Central and Eastern Europe, opened its Bucharest office in January 2014 and is continuously expanding. The team comprises enthusiastic professionals working in an international environment, dedicated to learning new technologies and fundamentally changing how Deutsche Bank operates.\nWe are looking for a talented and passionate Backend Engineer to join our client's AVP team.\nWhat You’ll Be Doing\nImplement highly scalable, secure, and resilient backend solutions using Java 17+ and Spring Boot\nDevelop, test, and document Java/Kotlin-based software components in accordance with requirements, actively contributing to all stages of the software development lifecycle\nMaintain high standards of software quality by adhering to good practices and habits, including thorough code reviews and contributing to technical standards\nIdentify and resolve complex technical issues, ensuring system stability and performance\nWrite comprehensive unit tests for robustness, edge cases, and general reliability, and participate in peer-reviews of solution designs and related code;\nLeverage Google Cloud Platform (GCP) services to build, deploy, and manage robust scalable software solutions\nCollaborate with BAs, QAs, and stakeholders to jointly develop effective solutions\nProvide support to ensure high-quality releases\nThrive in a scaled Agile working environment, collaborating with a global and diverse team\nWhat We’re Looking For\nBachelor's degree in computer science, Information Systems, or related field\nAt least 4+ years of professional experience in backend software development, with a strong focus on Java/Kotlin-based systems\nDeep expertise in Java 17+ and the Spring/Jakarta EE/Quarkus ecosystem, microservices architecture, docker containers, Kubernates\nGood understanding of design patterns, awareness/understanding of SOLID principles\nKnowledge of Data structures/Collections\nProven experience designing and building scalable backend solutions and RESTful APIs\nExperience with relational databases, including advanced SQL, and schema design\nGood understating microservices architecture\nGood knowledge of Terraform or other equivalent IaC tools\nHands-on relevant experience on Google Cloud Platform (GCP) or other major cloud providers\nExperience with DevOps, CI/CD, pipelines\nKnowledge and experience with Agile values, principles, and methods\nExcellent communication, interpersonal skills, and a strong team player mindset\nAbility to work effectively in a global, multi-cultural environment with teams located in different zones\nVoracious learner. You’re quick to share tips and tools you’ve picked up and you’re open to learning new things from your co-workers\nAt least one year of relevant experience with any Cloud platform (Azure, AWS, GCP). The experience should be hands-on. Not only just a mention. Not only Docker or Kubernetes\nAt least 6 months of using Terraform or any other alternative IaC tool\nAt least 4 years of backend engineering background with the following technologies: Java/Kotlin using the framework Spring Boot/Quarkus"
     },
@@ -220,52 +220,70 @@
       "company": "NTT DATA Europe & Latam",
       "title": "Backend Engineer (Spring Security)",
       "location": "Cluj-Napoca, Cluj, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/backend-engineer-spring-security-at-ntt-data-europe-latam-4486226812?position=4&pageNum=0&refId=NXyob%2BhbsB%2BqOIxSwn8Z7g%3D%3D&trackingId=IWgP5OgdOFGr8ZMvBeOzZw%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/backend-engineer-spring-security-at-ntt-data-europe-latam-4486226812?position=5&pageNum=0&refId=PfzOaQqveDWuhnHN2z8FIA%3D%3D&trackingId=pIUbBOBNa8yGcyfgIL%2FnUQ%3D%3D",
       "source": "linkedin",
-      "description": "Who We Are\nDB Global Technology, Deutsche Bank's technology center in Central and Eastern Europe, opened its Bucharest office in January 2014 and is continuously expanding. The team comprises enthusiastic professionals working in an international environment, dedicated to learning new technologies and fundamentally changing how Deutsche Bank operates.\nWe're looking for a talented and motivated Backend Engineer with Spring Security hands on experience.\nWhat You’ll Be Doing\nWork together with our highly skilled international development teams to build and maintain features of our Applications and Systems\nEnsure proper performance and quality of the written code and continuously participate in code reviews\nWrite unit tests for robustness, edge cases and general reliability\nWrite code in compliance with our coding standards and security mechanisms\nContinuously collaborate with cross-functional teams, product owners, designers and QA team in an agile environment\nParticipate in developer guilds and enjoy learning/sharing knowledge with the team\nTake on the role of a technical forward thinker and take part in the support and training of junior developer\nWhat We’re Looking For\nBachelor’s degree in Computer Science, Engineering, or related field\nMinimum of 5 years of professional experience in enterprise software development\nExtensive Java and Spring Framework (Spring Boot, Spring Data JPA, Spring Security, and Spring Cloud, ...) experience\nSpring Security hands on experience\nDeep JPA & Hibernate expertise with strong SQL knowledge\nProven hands-on experience with GCP (Cloud Run, GKE, Cloud SQL, Pub/Sub, etc.)\nExperience with building and consuming RESTful APIs\nSolid understanding of software design patterns and architectural principles"
+      "description": ""
+    },
+    {
+      "id": "4481505117",
+      "company": "Capgemini",
+      "title": "Développeuse / Développeur Java Angular",
+      "location": "Cluj-Napoca, Cluj, Romania",
+      "href": "https://ro.linkedin.com/jobs/view/d%C3%A9veloppeuse-d%C3%A9veloppeur-java-angular-at-capgemini-4481505117?position=4&pageNum=1&refId=62dqo61LBAYeLfoWU1RIuQ%3D%3D&trackingId=EMBpdPxfK%2Bc5ZZ3c3Pcq1A%3D%3D",
+      "source": "linkedin",
+      "description": "Choisir Capgemini, c'est choisir une entreprise où vous serez en mesure de façonner votre carrière selon vos aspirations. Avec le soutien et l'inspiration d'une communauté d’experts dans le monde entier, vous pourrez réécrire votre futur. Rejoignez-nous pour redéfinir les limites de ce qui est possible, contribuer à libérer la valeur de la technologie pour les plus grandes organisations et participer à la construction d’un monde plus durable et inclusif\nVos missions\nEn Tant Que Développeuse Ou Développeur Full Stack Sur Un Projet En Agilité Dans Nos Locaux Ou Chez Nos Clients Directement, Vos Responsabilités Principales Seront Les Suivantes\nConception et développement selon les spécifications fonctionnelles\nTests, correction des anomalies, revues de code\nParticipation aux cérémonies agile\nOptimisation des performances et qualité logicielle\nSupervision et diagnostic en production\nRédaction de documentations techniques\nSupport aux équipes fonctionnelles\nVotre profil\nÊtre titulaire d’une formation supérieure en informatique\nAvoir une expérience significative dans le domaine du développement informatique.\nÊtre à l’aise avec les technologies Java et Spring / Spring Boot / Hibernate, ainsi qu’Angular 8+ (TypeScript, RxJS, Jest, React)\nAvoir le sens du collectif, savoir  favoriser la cohésion d’équipe et aimer travailler dans un environnement bienveillant.\nÊtre à l’aise pour communiquer en anglais dans un contexte technique.\nQuelques raisons de nous rejoindre\nCommunauté d’experts : faites partie d’une communauté d’experts en ingénierie logicielle et développez votre réseau auprès de clients et dirigeants.\nProjets variés et impactants : développez votre expertise grâce à une diversité de missions, d’outils et de secteurs, avec une forte autonomie et une réelle liberté d’initiative.\nApprentissage en continu : accédez librement à des plateformes de formation et bénéficiez de programmes de certification reconnus (IA, Java, Agile…)\nFlexibilité du travail & équilibre vie pro/vie perso : Bénéficiez d’un mode de travail hybride qui vous permet de gérer avec flexibilité votre temps et votre lieu de travail.\nCapgemini est le partenaire de transformation business des entreprises à l’ère de l’IA. Nous aidons les organisations à imaginer et construire un avenir intelligent et durable, en combinant l’IA, la technologie et l’ingéniosité humaine pour transformer leur manière d’opérer, d’innover et de se développer. Grâce à nos capacités uniques couvrant la stratégie, la technologie, l’ingénierie et les opérations intelligentes, notre expertise sectorielle approfondie et nos compétences de premier plan en matière d’IA, de cloud et de data, nous transformons les ambitions de nos clients en résultats business mesurables à grande échelle. Soutenu par un solide écosystème de partenaires et près de 60 ans d’expertise, Capgemini est un groupe mondial responsable et diversifié qui compte plus de 410 000 collaborateurs dans plus de 50 pays. Le Groupe a réalisé un chiffre d’affaires de 22,5 milliards d’euros en 2025.\nMake it real* | www.capgemini.com\nRendre possible, de l’idée à la réalisation"
     },
     {
       "id": "4485195120",
       "company": "Undelucram.ro",
       "title": "Développeuse / Développeur Java Angular",
       "location": "Cluj-Napoca, Cluj, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/d%C3%A9veloppeuse-d%C3%A9veloppeur-java-angular-at-undelucram-ro-4485195120?position=7&pageNum=1&refId=da1A2kneHAOYg%2FWohP7Vvg%3D%3D&trackingId=3p0jiW9K1p8dfmSpYsVYKA%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/d%C3%A9veloppeuse-d%C3%A9veloppeur-java-angular-at-undelucram-ro-4485195120?position=10&pageNum=1&refId=62dqo61LBAYeLfoWU1RIuQ%3D%3D&trackingId=zJg7tSBiZ88vf8OUb%2BkG1Q%3D%3D",
       "source": "linkedin",
-      "description": "Undelucram.ro on behalf of:\nCapgemini Romania\nChoisir Capgemini, c'est choisir une entreprise où vous serez en mesure de façonner votre carrière selon vos aspirations. Avec le soutien et l'inspiration d'une communauté d’experts dans le monde entier, vous pourrez réécrire votre futur. Rejoignez-nous pour redéfinir les limites de ce qui est possible, contribuer à libérer la valeur de la technologie pour les plus grandes organisations et participer à la construction d’un monde plus durable et inclusif\nVos missions\nEn tant que développeuse ou développeur Full Stack sur un projet en agilité dans nos locaux ou chez nos clients directement, vos responsabilités principales seront les suivantes :\nConception et développement selon les spécifications fonctionnelles\nTests, correction des anomalies, revues de code\nParticipation aux cérémonies agile\nOptimisation des performances et qualité logicielle\nSupervision et diagnostic en production\nRédaction de documentations techniques\nSupport aux équipes fonctionnelles\nVotre profil\nÊtre titulaire d’une formation supérieure en informatique\nAvoir une expérience significative dans le domaine du développement informatique.\nÊtre à l’aise avec les technologies Java et Spring / Spring Boot / Hibernate, ainsi qu’Angular 8+ (TypeScript, RxJS, Jest, React)\nAvoir le sens du collectif, savoir  favoriser la cohésion d’équipe et aimer travailler dans un environnement bienveillant.\nÊtre à l’aise pour communiquer en anglais dans un contexte technique.\nQuelques raisons de nous rejoindre\nCommunauté d’experts : faites partie d’une communauté d’experts en ingénierie logicielle et développez votre réseau auprès de clients et dirigeants.\nProjets variés et impactants : développez votre expertise grâce à une diversité de missions, d’outils et de secteurs, avec une forte autonomie et une réelle liberté d’initiative.\nApprentissage en continu : accédez librement à des plateformes de formation et bénéficiez de programmes de certification reconnus (IA, Java, Agile…)\nFlexibilité du travail & équilibre vie pro/vie perso : Bénéficiez d’un mode de travail hybride qui vous permet de gérer avec flexibilité votre temps et votre lieu de travail.\nCapgemini est le partenaire de transformation business des entreprises à l’ère de l’IA. Nous aidons les organisations à imaginer et construire un avenir intelligent et durable, en combinant l’IA, la technologie et l’ingéniosité humaine pour transformer leur manière d’opérer, d’innover et de se développer. Grâce à nos capacités uniques couvrant la stratégie, la technologie, l’ingénierie et les opérations intelligentes, notre expertise sectorielle approfondie et nos compétences de premier plan en matière d’IA, de cloud et de data, nous transformons les ambitions de nos clients en résultats business mesurables à grande échelle. Soutenu par un solide écosystème de partenaires et près de 60 ans d’expertise, Capgemini est un groupe mondial responsable et diversifié qui compte plus de 410 000 collaborateurs dans plus de 50 pays. Le Groupe a réalisé un chiffre d’affaires de 22,5 milliards d’euros en 2025.\nMake it real* | www.capgemini.com\nRendre possible, de l’idée à la réalisation"
+      "description": ""
     },
     {
       "id": "4479342835",
       "company": "N-iX",
       "title": "Full-stack Technical Lead (Java+React)",
       "location": "Cluj-Napoca, Cluj, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/full-stack-technical-lead-java%2Breact-at-n-ix-4479342835?position=4&pageNum=2&refId=eVoBRr93zYxYcRxpk7xmLQ%3D%3D&trackingId=XHvCbUEx5Z84e6mcRiwZUw%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/full-stack-technical-lead-java%2Breact-at-n-ix-4479342835?position=8&pageNum=2&refId=dfx5FKcHkbLizhVlypUIMA%3D%3D&trackingId=%2FyTYsGPGJoSV0zty5iHLnA%3D%3D",
       "source": "linkedin",
-      "description": "N-iX is a global software development service company that helps businesses across the globe create next-generation software products. Founded in 2002, we unite 2,400+ tech-savvy professionals across 40+ countries, working on impactful projects for industry leaders and Fortune 500 companies. Our expertise spans cloud, data, AI/ML, embedded software, IoT, and more, driving digital transformation across finance, manufacturing, telecom, healthcare, and other industries. Join N-iX and become part of a team where your ideas make a real impact.\nNowadays, finding a long-term job with an interesting project can feel like a real challenge.\nBut hey — if you're an experienced\nTechnical Lead / Full Stack Engineer (Java + React)\n, look no further!\nYes, it's real. You're not dreaming. Miracles do exist!\nWhen it comes to our customer – a strategic partner of ours in the integrated Shipping Services. They have set themselves apart as an independent carrier with a fresh, unique approach. Their strategy as a global niche carrier offers distinctive advantages to customers worldwide. We have created a smart, efficient network that ensures stable, reliable services; and we have made it our mission to focus on the needs of our customers, which stand at the heart of all our decisions. The main idea of our product operates in select trades, where it has a competitive advantage and where it can provide superior service. We maintain a flexible partnership approach with other major carriers, and our new line structure is a much-needed alternative to customers concerned about the current alliance-dominated market.\nResponsibilities:\nGuide, mentor, and foster the growth of full-stack engineers within the team, championing engineering excellence and XP practices.\nLead the architectural design and technical direction of innovative full-stack applications, ensuring scalability, security, and alignment with business goals.\nEstablish and champion high standards of code quality, testing (TDD/BDD), CI/CD pipelines, and robust DevOps practices.\nAct as a key technical point of contact, collaborating closely with product owners and stakeholders to translate complex requirements into actionable technical strategies.\nDirect full-stack development of innovative applications, remaining actively involved in writing code and remote pairing.\nOwn the entire development cycle, including design, architecture, development, testing, and DevOps deployment.\nFoster a highly collaborative Extreme Programming (XP) environment featuring remote pairing and rapid feedback loops.\nRequirements:\nBS degree\nin Computer Science or an equivalent combination of education and experience.\nExperience\nin technical leadership is a must.\n6+ years\nof full-stack development experience.\n6+ years\nof experience in the following technologies: Java, Spring.\nProven experience with Functional Programming and Java Streams.\n2+ years\nof experience in front-end development with React.\nExperience with developing a reactive UI (Reactive JS).\n2+ years\nof experience in TDD/BDD development in the following frameworks: JUnit, Jasmine, Mockito, Protractor/Selenium.\n2+ years\nof experience in microservices-based architecture and tools (Spring Boot/Cloud).\nAI experience\nExperience in DevOps development and Jenkins (must).\nExperience in development in Kotlin – an advantage.\nExperience in designing, developing, and deploying cloud/hybrid-based solutions.\nExperience in developing and deploying in Container-based environments (Kubernetes, Cloud Foundry).\nDeep familiarity with the following design concepts: microservices, service discovery, circuit breakers.\nStrong leadership abilities\nwith the capacity to appropriately prioritize, plan, and delegate complex work in a rapidly changing environment.\nVersatility and capability to switch easily between different tasks and technologies.\nExperience in assessing a broad range of information solutions and products.\nStrong critical thinker with an exceptional problem-solving aptitude.\nExcellent English\nskills - both verbal and written.\nWe offer*:\nFlexible working format - remote, office-based or flexible\nA competitive salary and good compensation package\nPersonalized career growth\nProfessional development tools (mentorship program, tech talks and trainings, centers of excellence, and more)\nActive tech communities with regular knowledge sharing\nEducation reimbursement\nMemorable anniversary presents\nCorporate events and team buildings\nOther location-specific benefits\nnot applicable for freelancers"
+      "description": ""
     },
     {
       "id": "4496112109",
       "company": "NTT DATA Europe & Latam",
       "title": "Fullstack Developer (Java & React ) with German",
       "location": "Cluj-Napoca, Cluj, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/fullstack-developer-java-react-with-german-at-ntt-data-europe-latam-4496112109?position=5&pageNum=7&refId=aNebbdnvY3JCAogdz04cHA%3D%3D&trackingId=Yd5HdPMojzcAWJA9Bj0YOw%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/fullstack-developer-java-react-with-german-at-ntt-data-europe-latam-4496112109?position=10&pageNum=7&refId=HmqjN%2BCqMZsBGSCzACRFrw%3D%3D&trackingId=h30yjN81xCTZWUsw2WEcHw%3D%3D",
       "source": "linkedin",
-      "description": "Who We Are\nOur client is leading software manufacturer of integrated HCM applications for state, public and social employers in Germany. As a Java Developer, you will be responsible for building a cloud-based human capital management (HCM) platform that is used by approximately 25,000 organizations and offers a modern application (APP) platform catering to various aspects of human capital management across different company sizes. Human capital management typically involves a range of processes related to managing an organization's workforce, including areas such as recruitment, onboarding, employee data management, payroll, benefits administration, performance management, and more. The cloud-based platform that you are working on would provide businesses with a centralized solution for efficiently managing these processes and improving overall workforce management.\nWhat You'll Be Doing\nDesign, develop, and maintain modern fullstack web applications using Java and React.\nDevelop scalable backend services and components for our cloud-based SaaS platform.\nBuild intuitive, responsive, and reusable frontend components using React.\nContribute to the development of new applications and greenfield projects using Java/Quarkus, React, and Neo4j.\nDesign and implement RESTful APIs and ensure seamless integration between frontend and backend systems.\nCollaborate closely with Product Owners, UX designers, and development teams to analyze requirements, evaluate technical solutions, and define the product backlog.\nDesign, implement, and execute automated tests to ensure software quality and reliability.\nApply Test-Driven Development (TDD) practices and contribute to Continuous Integration (CI) processes.\nLeverage AI-assisted development tools for coding, testing, and code reviews, applying them thoughtfully and critically.\nActively participate in agile development processes and contribute to continuous improvement.\nWhat You'll Bring Along\nA degree in Computer Science, Software Engineering, or a related field, or equivalent professional qualifications.\nMinimum 3-5 years of experience in a similar role including strong hands-on experience in Java development and React.\nExperience with Jakarta Enterprise and cloud-native application development.\nKnowledge of Java frameworks and technologies such as Quarkus, JPA/Hibernate, and CDI.\nExperience designing and implementing RESTful services and APIs.\nExperience working with relational databases, preferably Oracle.\nFamiliarity with NoSQL or graph databases such as Neo4j is an advantage.\nExperience developing complex, reusable frontend components.\nUnderstanding of Test-Driven Development (TDD), automated testing, and Continuous Integration (CI).\nStrong analytical and problem-solving skills, with a focus on software quality and maintainability.\nOpenness to AI-assisted software development and the ability to use AI tools responsibly and critically.\nStrong communication skills and the ability to collaborate effectively in cross-functional agile teams.\nPassion for software development and enthusiasm for exploring new technologies.\nFluency in German and English (written and spoken) is mandatory, as German is the primary language used in day-to-day collaboration with the team and stakeholders."
+      "description": ""
     },
     {
       "id": "4496110175",
       "company": "NTT DATA Europe & Latam",
       "title": "Java Backend Engineer- Technical Lead",
       "location": "Cluj-Napoca, Cluj, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/java-backend-engineer-technical-lead-at-ntt-data-europe-latam-4496110175?position=6&pageNum=7&refId=aNebbdnvY3JCAogdz04cHA%3D%3D&trackingId=EU6NuBO0bhoKRDavR5miWQ%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/java-backend-engineer-technical-lead-at-ntt-data-europe-latam-4496110175?position=1&pageNum=8&refId=s2fN%2BmzghXLFhYxbOXMLUg%3D%3D&trackingId=wgm2BRMIy9jMF29mM3EWLQ%3D%3D",
       "source": "linkedin",
-      "description": "Who We Are\nDB Global Technology, Deutsche Bank's technology center in Central and Eastern Europe, opened its Bucharest office in January 2014 and is continuously expanding. The team comprises enthusiastic professionals working in an international environment, dedicated to learning new technologies and fundamentally changing how Deutsche Bank operates.\nWe're looking for a talented and motivated Backend Engineer with Spring Security hands on experience.\nWhat You'll Be Doing\nWork together with our highly skilled international development teams to build and maintain features of our Applications and Systems.\nTake technical leadership and coordination responsibilities within the development team, ensuring alignment on technical solutions, priorities, and implementation approaches.\nProvide technical guidance to team members, support technical decision-making, and coordinate development activities to ensure high-quality and timely delivery.\nEnsure proper performance and quality of the written code and continuously participate in code reviews.\nWrite unit tests for robustness, edge cases, and general reliability.\nWrite code in compliance with our coding standards and security mechanisms.\nContinuously collaborate with cross-functional teams, product owners, designers and QA team in an agile environment.\nParticipate in developer guilds and enjoy learning/sharing knowledge with the team.\nTake on the role of a technical forward thinker and take part in the support and training of junior developers.\nDrive technical best practices, facilitate knowledge sharing, and support the team in resolving complex technical challenges.\nWhat You'll Bring Along\nStrong analytical problem-solving skills and a structured approach to converting ideas into concepts, design and code.\nMinimum 7-10 years of professional experience in enterprise software development with knowledge and practical experience in a variety of Full-Stack technology stacks.\nProven experience in technically leading or coordinating a software development team, including providing technical guidance, overseeing implementation, and driving technical decisions.\nAbility to mentor developers, coordinate technical activities, and take ownership of technical delivery without necessarily having formal people management responsibilities.\nDemonstrated professional experience in Data Engineering. Experience integrating GenAI/LLM APIs would be a plus.\nSkilled in creating robust, high availability microservices using Java 17+ and Spring Boot.\nExperience with Relational Databases and Advanced SQL; PostgreSQL is a plus.\nKnowledge and experience in Google Cloud Platform (GCP) with services like GKE, Cloud SQL, BigQuery, Cloud Composer/Airflow, Dataform, Dataflow. Vertex AI (Gemini) and Google ADK would be a plus.\nExperience with CI/CD pipelines, Git / GitOps. GitHub Actions would be a plus.\nKnowledge of SOLID principles, design patterns.\nExcellent communication, interpersonal skills and effective team player.\nCollaborate in a global multi-cultural environment and work with teams located in different time zones.\nKnowledge and experience of agile values, principles and methods."
+      "description": ""
     },
     {
       "id": "4486597804",
       "company": "BMW TechWorks Romania",
       "title": "Java Developer",
       "location": "Cluj-Napoca, Cluj, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/java-developer-at-bmw-techworks-romania-4486597804?position=3&pageNum=0&refId=NXyob%2BhbsB%2BqOIxSwn8Z7g%3D%3D&trackingId=40m%2BKC2YcIiT6lt2o7foXw%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/java-developer-at-bmw-techworks-romania-4486597804?position=4&pageNum=0&refId=PfzOaQqveDWuhnHN2z8FIA%3D%3D&trackingId=Y2QElFmO5poYYxT1%2BSVWAA%3D%3D",
+      "source": "linkedin",
+      "description": ""
+    },
+    {
+      "id": "4494782945",
+      "company": "Endava",
+      "title": "Java Development Consultant",
+      "location": "Târgu Mureş, Mureş, Romania",
+      "href": "https://ro.linkedin.com/jobs/view/java-development-consultant-at-endava-4494782945?position=3&pageNum=1&refId=62dqo61LBAYeLfoWU1RIuQ%3D%3D&trackingId=Jk5Cfr%2BaB7G8hbykDrsBUQ%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -274,7 +292,7 @@
       "company": "NTT DATA Europe & Latam",
       "title": "Java Engineering Lead with German",
       "location": "Cluj-Napoca, Cluj, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/java-engineering-lead-with-german-at-ntt-data-europe-latam-4478274483?position=1&pageNum=8&refId=c7UGhHd%2BnlQnZg6CeVAdYw%3D%3D&trackingId=leVixy%2Fx6EZMk3Vey5SBkA%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/java-engineering-lead-with-german-at-ntt-data-europe-latam-4478274483?position=6&pageNum=8&refId=s2fN%2BmzghXLFhYxbOXMLUg%3D%3D&trackingId=uvj2sBM%2FnEEsTVrUvk1QOg%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -283,7 +301,7 @@
       "company": "NTT DATA Europe & Latam",
       "title": "Java Software Developer (strong Delphi and German)",
       "location": "Cluj-Napoca, Cluj, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/java-software-developer-strong-delphi-and-german-at-ntt-data-europe-latam-4474827863?position=8&pageNum=0&refId=NXyob%2BhbsB%2BqOIxSwn8Z7g%3D%3D&trackingId=fFqkhRXkssrwnfX1EepgIw%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/java-software-developer-strong-delphi-and-german-at-ntt-data-europe-latam-4474827863?position=9&pageNum=0&refId=PfzOaQqveDWuhnHN2z8FIA%3D%3D&trackingId=denbdL9OZY4jZJU27utTdQ%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -292,7 +310,7 @@
       "company": "Garmin Cluj",
       "title": "Java Software Engineer | Garmin Connect Team",
       "location": "Cluj-Napoca, Cluj, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/java-software-engineer-garmin-connect-team-at-garmin-cluj-4489464903?position=1&pageNum=0&refId=NXyob%2BhbsB%2BqOIxSwn8Z7g%3D%3D&trackingId=wrsQcd2zWcHcB2KGIZqBiA%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/java-software-engineer-garmin-connect-team-at-garmin-cluj-4489464903?position=1&pageNum=0&refId=PfzOaQqveDWuhnHN2z8FIA%3D%3D&trackingId=PGpQUimrLldIztBVxLtnCg%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -301,7 +319,7 @@
       "company": "Garmin Cluj",
       "title": "Java Software Engineer | Marine Cloud",
       "location": "Cluj-Napoca, Cluj, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/java-software-engineer-marine-cloud-at-garmin-cluj-4471872927?position=2&pageNum=0&refId=NXyob%2BhbsB%2BqOIxSwn8Z7g%3D%3D&trackingId=VwVxqeoU7le%2B1O25S0FuUg%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/java-software-engineer-marine-cloud-at-garmin-cluj-4471872927?position=2&pageNum=0&refId=PfzOaQqveDWuhnHN2z8FIA%3D%3D&trackingId=fOMYYzeu5UKNGTIjsAGCHw%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -310,7 +328,7 @@
       "company": "Mindera",
       "title": "Java Technical Lead/Staff Engineer - with Azure",
       "location": "Cluj-Napoca, Cluj, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/java-technical-lead-staff-engineer-with-azure-at-mindera-4464979985?position=6&pageNum=1&refId=da1A2kneHAOYg%2FWohP7Vvg%3D%3D&trackingId=MBUcUlukDwCTc53s16CgmQ%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/java-technical-lead-staff-engineer-with-azure-at-mindera-4464979985?position=9&pageNum=1&refId=62dqo61LBAYeLfoWU1RIuQ%3D%3D&trackingId=%2FeBQUOX09h5mua0o1Lo5dA%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -319,7 +337,7 @@
       "company": "Broadridge",
       "title": "Lead Full Stack Java Developer",
       "location": "Cluj-Napoca, Cluj, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/lead-full-stack-java-developer-at-broadridge-4481731508?position=4&pageNum=1&refId=da1A2kneHAOYg%2FWohP7Vvg%3D%3D&trackingId=LOh6%2FUdmlJo3XaDaXYiwOQ%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/lead-full-stack-java-developer-at-broadridge-4481731508?position=7&pageNum=1&refId=62dqo61LBAYeLfoWU1RIuQ%3D%3D&trackingId=Nolh9AA5P1jPoVDA99tlDQ%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -328,7 +346,16 @@
       "company": "Publicis Sapient",
       "title": "Lead Java Engineer- Specialist- Financial Services",
       "location": "Cluj-Napoca, Cluj, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/lead-java-engineer-specialist-financial-services-at-publicis-sapient-4490883487?position=2&pageNum=1&refId=da1A2kneHAOYg%2FWohP7Vvg%3D%3D&trackingId=U086HXzXXR0SupYX8btT5Q%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/lead-java-engineer-specialist-financial-services-at-publicis-sapient-4490883487?position=5&pageNum=1&refId=62dqo61LBAYeLfoWU1RIuQ%3D%3D&trackingId=jy4xBTJgBBqs12vZTHhmhQ%3D%3D",
+      "source": "linkedin",
+      "description": ""
+    },
+    {
+      "id": "4494209076",
+      "company": "Pitch Tech",
+      "title": "Mid Java Developer- Casino team Cluj",
+      "location": "Cluj-Napoca, Cluj, Romania",
+      "href": "https://ro.linkedin.com/jobs/view/mid-java-developer-casino-team-cluj-at-pitch-tech-4494209076?position=3&pageNum=0&refId=PfzOaQqveDWuhnHN2z8FIA%3D%3D&trackingId=KjmDXQ1Ai5IbbpZTac3upg%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -337,7 +364,7 @@
       "company": "Capgemini Engineering",
       "title": "Python Backend Developer",
       "location": "Cluj-Napoca, Cluj, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/python-backend-developer-at-capgemini-engineering-4492978184?position=2&pageNum=5&refId=995YlIjEHmDh8LyVyCIyeQ%3D%3D&trackingId=HPF8XSiCDMp8AtX86ziL%2Bw%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/python-backend-developer-at-capgemini-engineering-4492978184?position=6&pageNum=5&refId=WST2Bvm5peczligL%2FfxafA%3D%3D&trackingId=RQWFIg6DQB7UAyQEa96aBw%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -346,7 +373,7 @@
       "company": "Capgemini Engineering",
       "title": "Python Backend Developer",
       "location": "Cluj-Napoca Metropolitan Area",
-      "href": "https://ro.linkedin.com/jobs/view/python-backend-developer-at-capgemini-engineering-4493221280?position=4&pageNum=5&refId=995YlIjEHmDh8LyVyCIyeQ%3D%3D&trackingId=a5vZAvo4nzZqfECprcCe8g%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/python-backend-developer-at-capgemini-engineering-4493221280?position=8&pageNum=5&refId=WST2Bvm5peczligL%2FfxafA%3D%3D&trackingId=oY0AF4RnnLSGwFtYN4AglQ%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -355,7 +382,7 @@
       "company": "Undelucram.ro",
       "title": "Python Backend Developer",
       "location": "Cluj-Napoca, Cluj, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/python-backend-developer-at-undelucram-ro-4482948219?position=5&pageNum=10&refId=SI1t%2Bv9HOUUjW%2BDKHOmKYw%3D%3D&trackingId=5OkPkY9dQnU49vgLmfCfSA%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/python-backend-developer-at-undelucram-ro-4482948219?position=10&pageNum=10&refId=9gex8qddDJsEQWNG9NR2KQ%3D%3D&trackingId=8BVoORtBkbFETROHSvcEKA%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -364,7 +391,7 @@
       "company": "Impower GmbH",
       "title": "Senior Backend Engineer (m/f/d) - Cluj",
       "location": "Cluj-Napoca, Cluj, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-backend-engineer-m-f-d-cluj-at-impower-gmbh-4481860724?position=10&pageNum=0&refId=NXyob%2BhbsB%2BqOIxSwn8Z7g%3D%3D&trackingId=RXlkf5BTxtY5rb%2FA8gFy3w%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/senior-backend-engineer-m-f-d-cluj-at-impower-gmbh-4481860724?position=1&pageNum=1&refId=62dqo61LBAYeLfoWU1RIuQ%3D%3D&trackingId=CFpwTZ7b0FGFhO7OKhDs0A%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -373,7 +400,7 @@
       "company": "QIAGEN",
       "title": "Senior Backend Software Engineer (Java)",
       "location": "Cluj-Napoca, Cluj, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-backend-software-engineer-java-at-qiagen-4477860146?position=5&pageNum=0&refId=NXyob%2BhbsB%2BqOIxSwn8Z7g%3D%3D&trackingId=s3U1eoC0Ggg6xp1bLIDJVw%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/senior-backend-software-engineer-java-at-qiagen-4477860146?position=6&pageNum=0&refId=PfzOaQqveDWuhnHN2z8FIA%3D%3D&trackingId=KdXQTF5ex0cYGBVN1AOtbg%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -382,7 +409,7 @@
       "company": "NTT DATA Europe & Latam",
       "title": "Senior Backend Software Engineer with Kotlin",
       "location": "Cluj-Napoca, Cluj, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-backend-software-engineer-with-kotlin-at-ntt-data-europe-latam-4465222836?position=8&pageNum=7&refId=aNebbdnvY3JCAogdz04cHA%3D%3D&trackingId=MYbwHb2KV4X%2FNc6ymmexYQ%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/senior-backend-software-engineer-with-kotlin-at-ntt-data-europe-latam-4465222836?position=3&pageNum=8&refId=s2fN%2BmzghXLFhYxbOXMLUg%3D%3D&trackingId=Fs%2FAbChUBg0SLQc7QYyv%2BQ%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -391,7 +418,7 @@
       "company": "Computacenter",
       "title": "Senior Full Stack Developer (Angular, Java & Kafka Streams)",
       "location": "Cluj, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-full-stack-developer-angular-java-kafka-streams-at-computacenter-4497673231?position=1&pageNum=2&refId=eVoBRr93zYxYcRxpk7xmLQ%3D%3D&trackingId=OhGPbwGfcvj7XdKJs%2BKUlQ%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/senior-full-stack-developer-angular-java-kafka-streams-at-computacenter-4497673231?position=5&pageNum=2&refId=dfx5FKcHkbLizhVlypUIMA%3D%3D&trackingId=nM35mo%2FNpB7plOWUaF6iTw%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -400,7 +427,7 @@
       "company": "Garmin Cluj",
       "title": "Senior Full Stack Software Engineer (TypeScript & Java) | Core Team",
       "location": "Cluj-Napoca, Cluj, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-full-stack-software-engineer-typescript-java-core-team-at-garmin-cluj-4488133223?position=9&pageNum=7&refId=aNebbdnvY3JCAogdz04cHA%3D%3D&trackingId=lSL3d4soPbLYVfyDl0JEXA%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/senior-full-stack-software-engineer-typescript-java-core-team-at-garmin-cluj-4488133223?position=4&pageNum=8&refId=s2fN%2BmzghXLFhYxbOXMLUg%3D%3D&trackingId=ePraa1HXWuFnow7VPBzqqQ%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -409,7 +436,7 @@
       "company": "LSEG",
       "title": "Senior Software Developer (Java, network programming)",
       "location": "Cluj-Napoca, Cluj, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-software-developer-java-network-programming-at-lseg-4416541542?position=3&pageNum=2&refId=eVoBRr93zYxYcRxpk7xmLQ%3D%3D&trackingId=4gWs2Wxr2AbAgvXFfehz7w%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/senior-software-developer-java-network-programming-at-lseg-4416541542?position=7&pageNum=2&refId=dfx5FKcHkbLizhVlypUIMA%3D%3D&trackingId=HsjgDQIwirabRw1%2Bt0ik%2Fw%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -418,7 +445,7 @@
       "company": "QIAGEN",
       "title": "Senior Software Engineer (Java/Scala)",
       "location": "Cluj-Napoca, Cluj, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-software-engineer-java-scala-at-qiagen-4492456740?position=3&pageNum=1&refId=da1A2kneHAOYg%2FWohP7Vvg%3D%3D&trackingId=PBYR4SEnx4d64%2B4xjXSQxA%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/senior-software-engineer-java-scala-at-qiagen-4492456740?position=6&pageNum=1&refId=62dqo61LBAYeLfoWU1RIuQ%3D%3D&trackingId=uBGJVhYxSCj1GyrQg0V2Og%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -427,7 +454,7 @@
       "company": "Sioux Technologies",
       "title": "Senior Software Engineer -Java",
       "location": "Cluj-Napoca, Cluj, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-software-engineer-java-at-sioux-technologies-4490692219?position=1&pageNum=1&refId=da1A2kneHAOYg%2FWohP7Vvg%3D%3D&trackingId=umovpW2I6W19he6W0oKn9g%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/senior-software-engineer-java-at-sioux-technologies-4490692219?position=2&pageNum=1&refId=62dqo61LBAYeLfoWU1RIuQ%3D%3D&trackingId=AwFZiqDJ0cHLIy6WTXs%2FQw%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -436,7 +463,7 @@
       "company": "Broadridge",
       "title": "Sr Full Stack Java Developer",
       "location": "Cluj-Napoca, Cluj, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/sr-full-stack-java-developer-at-broadridge-4481738370?position=6&pageNum=0&refId=NXyob%2BhbsB%2BqOIxSwn8Z7g%3D%3D&trackingId=5LU24ZjaKvbc5Wbx0YKp5w%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/sr-full-stack-java-developer-at-broadridge-4481738370?position=7&pageNum=0&refId=PfzOaQqveDWuhnHN2z8FIA%3D%3D&trackingId=XyGooDezxogG2KIk3SKTNw%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -445,7 +472,7 @@
       "company": "Garmin Cluj",
       "title": "Team Lead Software Engineering (TypeScript & Java) | Core Team",
       "location": "Cluj-Napoca, Cluj, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/team-lead-software-engineering-typescript-java-core-team-at-garmin-cluj-4488129495?position=10&pageNum=8&refId=c7UGhHd%2BnlQnZg6CeVAdYw%3D%3D&trackingId=vQ4ej%2BQfxqx2%2BDhsvL33%2Bw%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/team-lead-software-engineering-typescript-java-core-team-at-garmin-cluj-4488129495?position=5&pageNum=9&refId=hmOVQ0dWHEwREEmyGvIINw%3D%3D&trackingId=cAL4%2B%2BUxdfRxH9Y%2F1009JA%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -454,12 +481,12 @@
       "company": "Garmin Cluj",
       "title": "Technical/Team Lead Software Engineer | Java | Marine Cloud",
       "location": "Cluj-Napoca, Cluj, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/technical-team-lead-software-engineer-java-marine-cloud-at-garmin-cluj-4477131238?position=10&pageNum=7&refId=aNebbdnvY3JCAogdz04cHA%3D%3D&trackingId=7v4TEz%2BpCGGyHFT%2FOHRy%2FQ%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/technical-team-lead-software-engineer-java-marine-cloud-at-garmin-cluj-4477131238?position=5&pageNum=8&refId=s2fN%2BmzghXLFhYxbOXMLUg%3D%3D&trackingId=PAIk125mrqmFPBoe12HYiA%3D%3D",
       "source": "linkedin",
       "description": ""
     }
   ],
-  "scraped_at": "2026-12-05T11:59:44+00:00",
+  "scraped_at": "2026-12-06T11:57:38+00:00",
   "query": {
     "title": "Java developer",
     "city": "Cluj-Napoca"
