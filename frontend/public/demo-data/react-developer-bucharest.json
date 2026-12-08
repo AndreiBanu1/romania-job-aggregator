@@ -1,8 +1,8 @@
 {
-  "total_jobs_found": 68,
+  "total_jobs_found": 62,
   "sources_summary": {
-    "bestjobs": 39,
-    "linkedin": 29
+    "bestjobs": 38,
+    "linkedin": 24
   },
   "failed_sources": [
     "ejobs"
@@ -104,15 +104,6 @@
       "title": "Frontend developer - ReactJS",
       "location": "Remote",
       "href": "https://www.bestjobs.eu/locuri-de-munca/frontend-developer-reactjs-4/52005579",
-      "source": "bestjobs",
-      "description": ""
-    },
-    {
-      "id": "52078947",
-      "company": "Deutsche Bank",
-      "title": "Frontend Engineer (f/m/x)",
-      "location": "Bucharest, Romania",
-      "href": "https://www.bestjobs.eu/locuri-de-munca/frontend-engineer-f-m-x-1/52078947",
       "source": "bestjobs",
       "description": ""
     },
@@ -360,65 +351,47 @@
       "description": ""
     },
     {
-      "id": "4482174796",
-      "company": "DevelopA",
-      "title": "DevelopA recrute : 2 Stagiaires Développeurs Django / React - REF : DR610",
-      "location": "Sector 2, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/developa-recrute-2-stagiaires-d%C3%A9veloppeurs-django-react-ref-dr610-at-developa-4482174796?position=3&pageNum=4&refId=I6jxIxVeIihhfWP4gy%2F2DA%3D%3D&trackingId=uIToPMEEs9mH%2Bs3pcqZF6A%3D%3D",
-      "source": "linkedin",
-      "description": ">\nCarrière\n>\nRecrutements\n>\nDevelopA recrute : 2 Stagiaires Développeurs Django / React - REF : DR610\nDevelopA recrute : 2 Stagiaires Développeurs Django / React - REF : DR610\n21/10/2026\nNous recherchons deux jeunes diplômés passionnés par le génie logiciel, avec de solides bases techniques et l'envie de contribuer à des projets concrets au sein d'une équipe expérimentée.\n🎯\nProfil recherché\nDiplômé(e) d'une formation académique en génie logiciel ou équivalent, de niveau Bac+3 minimum, sans soutenance en attente.\nTrès bonne culture du développement web.\nTrès bonnes bases en Python et Javascript.\nBonnes bases en Django et React\nMaîtrise des outils Git et des workflows collaboratifs.\nMaitrise de la méthodologie Scrum.\nMaîtrise de la conteneurisation d’applications.\nAisance dans l'utilisation des agents IA de codage.\nBonne culture UX et sensibilité à l'expérience utilisateur.\nAisance relationnelle, esprit d'équipe et bonne communication.\nDisponibilité immédiate.\nCe que nous offrons\nUn accompagnement personnalisé et un suivi technique régulier par un développeur senior expérimenté.\nUne participation active à des projets concrets, en conditions réelles de production.\nUne montée en compétences progressive grâce à des missions stimulantes et formatrices.\nUne possibilité d’embauche à l’issue du stage, selon les performances et les besoins de l’entreprise.\nCandidature\nLes Candidatures Sont à Déposer Exclusivement Via Ce Lien\nhttps://public.developa.net/recruitment/stagiaires-developpeurs-django-react\nRejoignez notre écosystème et donnez une nouvelle dimension à votre carrière.\n#D evelopA #Recrutement #Stage #D jango #React #D éveloppementWeb #Madagascar\nPostuler\nVoir toutes les annonces"
-    },
-    {
       "id": "4488011774",
       "company": "Software Mind",
       "title": "Front-end Software Engineer (React/TypeScript)",
       "location": "Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/front-end-software-engineer-react-typescript-at-software-mind-4488011774?position=1&pageNum=0&refId=tjbhkOv796O8cULnS%2FBPsQ%3D%3D&trackingId=cit%2FZL5o0bnmU%2FqKHC09Og%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/front-end-software-engineer-react-typescript-at-software-mind-4488011774?position=1&pageNum=0&refId=RWAwsMiZY50ijrguPcAR2Q%3D%3D&trackingId=DKig62lSzJNc4nqu4tSg%2FQ%3D%3D",
       "source": "linkedin",
       "description": "Company Description\nSoftware Mind develops solutions that make an impact for companies around the globe. Tech giants & unicorns, transformative projects, emerging technologies, and limitless opportunities – these are a few words that describe an average day for us. Building cross-functional engineering teams that take ownership and crave more means we’re always on the lookout for talented people who bring passion and creativity to every project. Our culture embraces openness, acts with respect, shows grit & guts, and combines delivering results with enjoyment.\nJob Description\nProject – the aim you’ll have\nOur client is a gaming company established to reform the national gaming system. Operating under the principle of exclusivity, its mission is to provide games responsibly, mitigate gambling-related risks, and ensure player protection while preventing fraud.\nThe company offers a wide range of games divided into three main categories: Lucky Games, Casino Games, and Betting Games. It emphasizes operating responsibly and contributing to a safe and secure gaming environment.\nRole – How You’ll Contribute\nDesign, develop, and maintain modern frontend applications using JavaScript, TypeScript, and React.\nBuild user-friendly, responsive, and accessible web services for consumer customers.\nDevelop reusable and maintainable frontend components, following clean code principles and engineering best practices.\nImplement state management and data-fetching solutions using Zustand and React Query / TanStack Query.\nIntegrate frontend applications with backend services using GraphQL.\nContribute to improving application performance, usability, and overall user experience.\nSupport internationalization and localization of web applications using i18next.\nParticipate in A/B testing activities to evaluate and improve user experience.\nWrite and maintain automated tests to ensure code quality and application reliability.\nCollaborate with cross-functional teams throughout the software development lifecycle.\nQualifications\nExpectations – the experience you need\nAt least 3 years of full-time professional experience in web frontend development using JavaScript/TypeScript, HTML, and CSS.\nAt least 4 years of professional experience with TypeScript.\nAt least 2 years of professional experience with React.\nAt least 1 year of experience developing web services for consumer customers.\nExperience developing accessible web services and working with A/B testing.\nExperience with Remeda, Zustand, GraphQL, React Query / TanStack Query, and i18next.\nExperience with Node.js, GitLab, and pnpm.\nExperience with Jest / Vitest and Cypress.\nAdditional Skills – The Edge You Have\nExperience designing scalable and maintainable frontend architectures.\nExperience optimizing web application performance and accessibility.\nFamiliarity with modern frontend development practices and tools.\nExperience working in cross-functional Agile teams.\nAdditional Information\nRole at: Software Mind Romania\nWhat We Offer\nFlexible and remote cooperation options\nInternational projects with leading global clients\nTravels related to international projects\nNon-corporate atmosphere\nInternal & external training\nWell-being initiatives\n#WORLD"
-    },
-    {
-      "id": "4490099791",
-      "company": "SII Group Romania",
-      "title": "Frontend Developer (Design Systems)",
-      "location": "Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/frontend-developer-design-systems-at-sii-group-romania-4490099791?position=4&pageNum=4&refId=I6jxIxVeIihhfWP4gy%2F2DA%3D%3D&trackingId=DFfV4PCnvbyu4lpTTBmneQ%3D%3D",
-      "source": "linkedin",
-      "description": "Who we are:\nOpen-minded intellectuals who embrace emerging technologies on our mission to create innovative Software Engineering Solutions that will impact millions of users around the world.\nWe are looking for:\nWe are seeking a skilled Frontend Developer to join our team in a strategic pillar adopted by more than 300 designers and 2,000 developers across the group. It enhances our brand image and enables the creation of premium user experiences, while supporting the company’s overall performance.\nWhat you will do:\nDesign: design libraries (on Figma and other design tools), covering color palettes, typographies, layout structures, elevation levels, icon systems, components, patterns, templates, and guidelines. Each component has been meticulously designed in various states, resulting in hundreds of variants.\nDev: The system includes comprehensive implementation packages and documentation, based on a single source of truth via design tokens. It supports all major web technologies, as well as extensions for desktop applications.\nImplementation of an advanced Design Token system, creation of a brand-new visual language, while consolidating the development libraries. As such, you will be at the heart of strategic developments, take part in scaling to the next version, and support the smooth adoption of these innovations within the organization.\nDesigning and developing design system components using a code-first approach and best development practices, ensuring quality, scalability, and maintainability.\nCollaborating closely with the Design Lead and Tech Lead to tackle large-scale design system challenges, and contribute to technical decisions and architectural choices.\nGathering and understanding user needs and behaviours in collaboration with UX specialists, and participating in UX activities such as interviews, workshops, and user testing to inform component development.\nContributing to and implementing a complete visual review of the design system, ensuring developed components elevate the brand and align with premium design standards.\nStructuring, implementing, and maintaining design tokens, including the modelling, management, and automation required for scalability and multi-theme support.\nTranslating design specifications and prototypes into robust, reusable code.\nContributing to comprehensive documentation, formalization, and support of the design system, explaining usage to the internal developer and designer community and supporting adoption.\nActing as a UI and frontend reference within the team and broader community: participating in code/design reviews and sharing best coding and UI practices.\nWhat you must have:\nStrong expertise in modern UI development, with a sharp eye for detail and a solid understanding of UI principles: accessibility, code quality, and design rigor.\nAdvanced knowledge of web development fundamentals: HTML, CSS (pre/post processors a plus), JavaScript/TypeScript, and experience building and maintaining component libraries in a collaborative IDE environment.\nProficient in translating design assets from Figma to code (experience with Penpot is a plus).\nDemonstrated experience integrating and developing accessible components and interfaces to meet at least AA accessibility standards (WCAG 2.1).\nExperience implementing and consuming design tokens, supporting theming and scalable design patterns, with a strong interest in advancing this area.\nAwareness of UX design methodologies (user research, usability testing, etc.) and comfort participating in, or facilitating, workshops with designers and stakeholders.\nCapacity to thrive in a hybrid and agile environment, favoring collaboration and contribution\nStrong communication and collaboration with multidisciplinary teams\nStrong, stimulating, and flexible leadership.\nExcellent command of English (C1 level minimum) and professional proficiency in French is desirable but not mandatory.\nWhat's in it for you:\nExtended compensation and benefits package\nContinuous learning opportunities to enhance your professional and soft skills\nA great working environment with people who put their heart, mind, and soul into everything they do and understand the importance of team spirit\nWe really welcome open-minded and committed people:\nEager to take on new challenges and learn new things;\nWho put their heart, mind, and soul into everything they do;\nWho enjoy sharing knowledge and understand the importance of team spirit.\n#LI-AE2\n***Only eligible candidates will be contacted to move forward in the recruitment process."
     },
     {
       "id": "4493004304",
       "company": "Legion Technologies",
       "title": "Frontend Engineer",
       "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/frontend-engineer-at-legion-technologies-4493004304?position=9&pageNum=0&refId=tjbhkOv796O8cULnS%2FBPsQ%3D%3D&trackingId=nZfWAASYR2TMNsbL9f9cMQ%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/frontend-engineer-at-legion-technologies-4493004304?position=1&pageNum=1&refId=VmortB7RWharidFj7u%2FUQw%3D%3D&trackingId=ZoWrTDwtHeYwS5Mj9ZOS4Q%3D%3D",
       "source": "linkedin",
       "description": "Frontend Engineer,\nHybrid, Bucharest, Romania\nJOB OVERVIEW\nThe Legion application is a high performance data driven Java enterprise application that implements sophisticated scheduling and optimization algorithms. It also provides the necessary endpoints for our Web and mobile frontend applications.\nRESPONSIBILITIES AND DUTIES\nAs a Frontend Software Engineer, you will be a member of the team responsible for the implementation and evolution of this application.\nYou will need to be able to write secure, efficient, enterprise quality code, and have a deep understanding of the techniques and technologies that are necessary for scalability and performance.\nPlan and conduct architecture sessions, design, and build enhancements\\extensions, create plans for Integration and Unit testingDevelops long lasting relationships\nAble to simultaneously help multiple customers and travel to customer locations as required\nActively set and manage expectations\nUnderstand, adapt and act within the customer’s organization and culture\nContinually acquires knowledge about our customers and solutions to grow adoption\nManage difficult situations in a calm and structured way with timely internal and external customers\nCommunication to all levels of individuals\nUnderstand flexibility and prepare for when needs change\nPlease note that this role involves participation in an on-call rotation.\nREQUIRED SKILLS AND QUALIFICATIONS\n5-7 years years of experience working with AngularJS & React technologies\nAngularJS, React experience is essential. Experience upgrading from AngularJS to React preferred.\nExperience with CSS3, HTML/HTML5, JavaScript, Bootstrap, and jQuery including cross-browser compatibility issues.\nWe use Java, Spring Boot, Hibernate, MySQL and JSON, so familiarity with these technologies will be helpful\nOur application runs on AWS, so experience with containerization and cloud deployments is desirable.\nExperience building software products and handling complexities of multiple configurations in a cloud based product, rather than consulting and webpage/portal development.\nBachelor’s or Master’s Degree in Computer Science, Engineering, Mathematics or similar field\nPREFERRED QUALIFICATIONS AND ATTRIBUTES\nAbility to operate in an environment with limited resources\nTrack record of building positive relationships with peers\nABOUT LEGION\nJoin Legion's mission to turn hourly jobs into good jobs. We're a mission-driven team seeking exceptional talent to propel this vision. Embrace a culture that's collaborative, fast-paced, and entrepreneurial. With us, you'll grow your skills, work closely with experienced executives, and contribute significantly to our mission.\nOur award-winning AI-native workforce management platform is intelligent, automated, and employee-centric and proven to deliver 13x ROI. We help labor-intensive organizations maximize labor efficiency and employee engagement simultaneously.\nLegion has earned recognition for its innovation, including spots on the Inc. 5000 list, Forbes’ Next Billion Dollar Startups, and awards for our AI technology. Backed by leading investors such as Norwest Venture Partners, Stripes, First Round Capital, XYZ Ventures, Webb Investment Network, Workday Ventures, and NTT DOCOMO Ventures, we're making real change.\nIf you're ready to make an impact and grow your career, Legion is where you belong. Join us in making hourly work rewarding and fulfilling.\nBACKGROUND AND OPPORTUNITY\nThere are almost 75 million hourly workers in the United States, representing more than half of the entire workforce. Historically, managing hourly employees has been difficult due to high attrition (average of 60%) and high replacement costs (average of $3,200 per employee in retail). The ongoing labor shortage and competition from the gig economy, make it more difficult to attract and retain hourly employees. The top reasons hourly employees leave their jobs are a lack of schedule empowerment, poor communication with employers, and an inability to get paid early. Gen Z and the millennial workforce demand gig-like flexibility, modern technology, and compelling work options. Legion’s mission is to turn hourly jobs into good jobs, serving the hourly workers who make up the majority of the US workforce. We believe in empowering employees and helping employers be efficient and innovative by enabling intelligent automation powered by Legion’s Workforce Management platform to optimize labor efficiency and enhance the employee experience simultaneously.\nLegion WFM was built for the cloud with AI at the core and is designed to handle the complexity of modern businesses and meet the needs of today’s hourly employees. Our team is composed of dedicated individuals from all backgrounds and experiences, globally distributed across all time zones.\nFor more information, visit https://legion.co\nCOMPENSATION & BENEFITS\nAt Legion, we offer competitive compensation and benefits packages to all employees. As a hybrid employer in Bucharest, Romania, pay for positions is determined using local, national, and industry-specific survey data.\nWe strive to make competitive offers allowing employees room for future growth. Salaries will be based on the applicant’s location, level of experience, education, and specialized knowledge and skills. Additionally, we consider the external market rate, the amount we have budgeted internally, and internal equity within the company for the same position.\nBenefits include, but are not limited to:\nHealth Benefits\nPaid Time Off and Paid Holidays\nEquity\nMonthly Wellness Reimbursement\nMeal Vouchers\nEQUAL EMPLOYMENT OPPORTUNITY\nLegion Technologies is proud to be an equal opportunity employer and is committed to maintaining a diverse and inclusive work environment. All qualified applicants will be considered for employment without regard to race, color, religion, sex, age, disability, marital status, familial status, sexual orientation, pregnancy, genetic information, gender identity, gender expression, national origin, ancestry, citizenship status, veteran status, and any other legally protected status under federal, state, or local anti-discrimination laws.\nDISABILITY ACCOMMODATION\nFor individuals with disabilities who need additional assistance at any point in the application and interview process, please email recruiting@legion.co\nLegion is an equal opportunity employer. All applicants will be considered for employment without attention to race, religion, color, sex, sexual orientation, gender identity, age, national origin, veteran, disability status, or any other basis covered by appropriate law.\nHow We Determine What We Pay\nAs a global employer, Legion determines pay for positions using local, national, and industry-specific survey data. We evaluate external equity and the cost of labor/prevailing wage index in the relative marketplace for jobs directly comparable to jobs within our company. Our posted salary range is based on national data and may be refined for a candidate's region/town/cost of living. For new hires, we strive to make competitive offers allowing the new employee room for future growth. Salaries will be based on the applicant’s location, level of experience, education, and specialized knowledge and skills. Additionally, we consider the external market rate, the amount we have budgeted internally, and internal equity within the company for the same position. An employee/candidate with a stronger skill set will receive higher pay.\nJob Applicant Privacy Policy\nThis Job Applicant Privacy Policy (“\nPolicy\n”) describes how Legion Technologies, Inc. (“\nLegion\n”, “\nwe\n”, “\nus\n” and “\nour\n”) collects, uses, and discloses “personal information” as defined under California law from and about job applicants who are residents of California.\nThis Policy does not apply to our handling of data gathered about you in your role as a user of our consumer-facing services. When you interact with us as in that role, the Legion Privacy Policy applies.\nTypes of Personal Information We Handle\nWe collect, store, and use various types of personal information through the application and recruitment process. We collect such information either directly from you or (where applicable) from another person or entity, such as an employment agency or consultancy, background check provider, or other referral sources. This information includes:\nIdentification and contact information, and related identifiers\nsuch as full name, date and place of birth, citizenship and permanent residence, home and business addresses, telephone numbers, email addresses, and such information about your beneficiaries or emergency contacts.\nProfessional or employment-related information,\nincluding:\nRecruitment, employment, or engagement information\nsuch as application forms and information included in a resume, cover letter, or otherwise provided through any application or engagement process; and copies of identification documents, such as driver’s licenses, passports, and visas; and background screening results and references.\nCareer information\nsuch as job titles; work history; work dates and work locations; information about skills, qualifications, experience, publications, speaking engagements, and preferences; and professional memberships\nEducation Information\nsuch as institutions attended, degrees, certifications, training courses, publications, and transcript information.\nLegally protected classification information\nsuch as race, sex/gender, religious/ philosophical beliefs, gender identity/expression, sexual orientation, marital status, military service, nationality, ethnicity, request for family care leave, political opinions, and criminal history.\nOther information\nsuch as any information you voluntarily choose to provide in connection with your job application.\nHow We Use Personal Information\nWe collect, use, share, and store personal information from job applicants for our and our service providers’ business and operational purposes in the recruitment process such as: processing your application, tracking your application through the recruitment process, contacting references with your authorization, conducting background checks you authorize, and making hiring decisions. We will also use job applicant information for internal analysis purposes to understand the applicants who apply and to improve our recruitment process. We may sometimes need to use applicant information for legal purposes, such as in connection with any challenges made to our hiring decisions.\nWith Whom We Share Personal Information\nWe will disclose job applicant personal information to the following types of entities or in the following circumstances (where applicable):\nInternally\n: to other Legion personnel involved in the recruiting and hiring process.\nVendors\n: such as technology service providers, travel management providers, human resources suppliers, background check companies, and employment agencies or recruiters, where applicable.\nLegal Compliance\n: when required to do so by law, regulation, or court order or in response to a request for assistance by the police or other law enforcement agency.\nLitigation Purposes: to seek legal advice from our external lawyers or in connection with litigation with a third party.\nBusiness Transaction Purposes\n: in connection with the sale, purchase, or merger.\nHow to Contact Us About this Policy\n– If you have any questions about this Policy, please contact privacy@legion.co."
     },
     {
-      "id": "4492497516",
-      "company": "Deutsche Bank",
-      "title": "Frontend Engineer (f/m/x)",
+      "id": "4497421117",
+      "company": "VOIS",
+      "title": "Frontend Software Engineer",
       "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/frontend-engineer-f-m-x-at-deutsche-bank-4492497516?position=10&pageNum=0&refId=tjbhkOv796O8cULnS%2FBPsQ%3D%3D&trackingId=Dl%2FgK2fF0uSWXTYwLAMOeg%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/frontend-software-engineer-at-vois-4497421117?position=3&pageNum=0&refId=RWAwsMiZY50ijrguPcAR2Q%3D%3D&trackingId=OzBQevSIXwfmDGu%2FWZIzNg%3D%3D",
       "source": "linkedin",
-      "description": ""
+      "description": "Who We Are\nVOIS (Vodafone Intelligent Solutions) is a strategic arm of Vodafone Group Plc, creating value for customers by delivering intelligent solutions through Talent, Technology & Transformation.\nAs the largest shared services organisation in the global telco industry with 30,000 FTE, our portfolio of next-generation solutions and services are designed in partnership with customers across Vodafone Group, local markets, and partner markets to simplify and drive growth. With our strategic partner Accenture, we work alongside our Vodafone customers, other Telco and tech companies to drive transformation, meet the challenges of our industry and ensure we stay relevant and resilient. This partnership is a unique, industry-first model which brings together the best of in-house and 3rd party capability.\nWe work with customers across 28 countries from 10 VOIS locations: Albania, Egypt, Hungary, India, Romania, Spain, Turkey, UK, Germany, Ireland, and with a network of teams in Czech Republic, Italy, Greece, and Portugal.\n#VOIS #BeUnrivalled #CreateTheFuture\nAbout This Role\nWe are seeking a skilled Senior Frontend Software Developer to design, build, and optimise scalable web applications within VOIS Technology. This role focuses on delivering high-quality, maintainable code, enhancing performance, and collaborating across distributed teams to develop and support modern digital products.\nWhat You’ll Do\nDevelop well-structured, maintainable, and documented code aligned with organisational standards\nDocument system enhancements, technical changes, and improvements clearly\nCollaborate effectively with distributed teams across multiple countries and time zones\nContribute to multiple projects simultaneously, ensuring seamless team integration\nProvide accurate effort and time estimates for implementing technical specifications\nWho You Are\nExtensive experience (5+ years) in frontend development using JavaScript, TypeScript, React, and modern web technologies (HTML5, CSS3, responsive design)\nProven ability to build scalable web applications using React.js and TypeScript for large user bases\nStrong understanding of state management, component architecture, and API integration (RESTful/GraphQL)\nExperience improving performance through optimisation techniques such as code-splitting\nSkilled in translating design assets (e.g., Figma) into responsive and accessible user interfaces, including reusable component libraries\nExperience with testing frameworks such as Jest and Cypress to enhance product quality\nFamiliarity with frameworks and tools such as Next.js, Vue.js, Tailwind CSS, Webpack, Vite, npm/yarn, and version control systems (Git)\nAbility to modernise legacy systems using React hooks and TypeScript for improved maintainability\nStrong knowledge of the software development lifecycle, including development, testing, integration, and deployment\nNot a perfect fit?\nConcerned you may not meet every requirement? Vodafone is committed to creating an inclusive workplace where everyone can thrive. If you are excited about this role but your experience does not align exactly with every aspect of the job description, you are encouraged to apply. You may be the right candidate for this or another opportunity, and the recruitment team will support you in exploring where your skills fit best.\nWhat's In It For You\nHybrid way of working: 2 days per week/ 8 per month\nMedical and dental services\nLife and hospitalization insurance\nDedicated employee phone subscription\nTake control of your benefits and choose any of the below options: meal tickets/private pension/vacation vouchers/cultural vouchers within the budget\nSpecial discounts for gyms and retailers\nAnnual Company Bonus\nOngoing Education – we continuously invest in you to ensure you have everything needed to excel on the job and enhance your skills\nYou get to work with tried and trusted web-technology\nWe let you write your own story by planning vacations: go for a trip, experience new things, have fun and enjoy your 23 days off\nSpecial Paternal Program - 4 months of paid paternity leave\nWhat Skills You Will Learn\nAdvanced performance optimisation techniques for enterprise-level web applications\nBuilding scalable and reusable frontend architectures\nStrengthening expertise in modern frameworks such as React, Next.js, and Vue.js\nEnhancing testing strategies and automation practices\nCross-team collaboration in distributed, global development environments\nVOIS Equal Opportunity Employer Commitment\nVodafone recognises and celebrates the value of diversity in building a workforce that reflects the customers and communities it serves. No form of discrimination is tolerated. This includes, but is not limited to, discrimination based on race, colour, age, veteran status, gender identity, gender expression, sexual orientation, pregnancy, maternity or parental status, ethnicity, disability, religion or belief, political affiliation, trade union membership, nationality, citizenship, indigenous status, medical condition, HIV status, neurodiversity, social origin, cultural background, marital or civil partnership status, or socio-economic background.\nJoin Us\nAt Vodafone, we’re working hard to build a better future. A more connected, inclusive and sustainable world. As a dynamic global community, it's our human spirit, together with technology, that empowers us to achieve this.\nWe challenge and innovate in order to connect people, businesses, and communities across the world. Delighting our customers and earning their loyalty drive us, and we experiment, learn fast and get it done, together.\nWith us, you can truly be yourself and belong, share inspiration, embrace new opportunities, thrive, and make a real difference.\nAlert\nApply for Vodafone jobs only through the official Vodafone Careers website to avoid job scams and fraud.\n#JDEnhancedByTARA\nFollow us on social media\nLinkedIn: VOIS LinkedIn\nFacebook: VOIS Facebook\nInstagram: VOIS Instagram"
     },
     {
       "id": "4483469820",
       "company": "IBM",
       "title": "Full Stack Cloud Developer (.Net + React)",
       "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/full-stack-cloud-developer-net-%2B-react-at-ibm-4483469820?position=10&pageNum=3&refId=GCB%2Fwak7AVjhQIWQLlUVgw%3D%3D&trackingId=PBTB6jMPsVQBJeciydLm5Q%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/full-stack-cloud-developer-net-%2B-react-at-ibm-4483469820?position=9&pageNum=3&refId=bCUZFJaOmstdniTUM0jZYw%3D%3D&trackingId=s8yWtqEO6oyFThv6R0g29g%3D%3D",
       "source": "linkedin",
-      "description": "Introduction\nWe are seeking a skilled Full Stack .NET Developer to join our high-performing agile team and contribute to the development and maintenance of a custom-built web application. The tech stack includes React, ASP.NET Core (.NET 9), and Azure SQL, ensuring top-quality software delivery.\nYour Role And Responsibilities\nTechnical solution design, build, test and implementation of new business requirements\nModify software products after delivery to correct faults, to improve performance or other attributes including related troubleshooting\nEnhancing the overall user experience (e.g., in terms of usability, performance, security);\nModernizing the application architecture or underlying components;\nReducing technical debt and/or introducing incremental changes to the IT architecture (e.g., by refactoring existing components using established patterns);\nLeveraging on existing event driven architecture capabilities to fulfill or enhance a specific business need (e.g., Kafka);\nEnhancing the integration with other systems.\nEnhancing the integration and data flows within the ecosystem.\nPreferred Education\nMaster's Degree\nRequired Technical And Professional Expertise\nBackend: C# and ASP.NET Core (currently .NET 9), containerized, hosted on Linux in Azure (AKS)\nFrontend: React v16.14.0 (Redux/Flux), Typescript ,CSS: Sass/Less\nDatabase and others: Azure SQL, SQL Server Reporting Services (SSRS)/PowerBI , SQL Server Integration Services (SSIS)\nSource control, CI/CD: Gitlab, Sonarqube\nKey areas: Performance, Backend refactoring and architecture modernization\n6+ years of working experience with .Net and SQL Server\nPreferred Technical And Professional Experience\nExperience with React would be a plus\nGood communication skills, collaborative work\nProfessional experience following Agile processes such as Scrum"
+      "description": ""
     },
     {
       "id": "4484833630",
       "company": "GlobalLogic",
       "title": "Full Stack Developer (.NET, React) IRC307903",
       "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/full-stack-developer-net-react-irc307903-at-globallogic-4484833630?position=9&pageNum=1&refId=pg9TbPepoj7pt%2F1gj1Raeg%3D%3D&trackingId=LFQCl0kItbhTF0tF2IyBeQ%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/full-stack-developer-net-react-irc307903-at-globallogic-4484833630?position=10&pageNum=1&refId=VmortB7RWharidFj7u%2FUQw%3D%3D&trackingId=SRtD6wU4dD%2BU6bAo%2FMclNQ%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -427,16 +400,7 @@
       "company": "NTT DATA Europe & Latam",
       "title": "Fullstack Developer (Java & React ) with German",
       "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/fullstack-developer-java-react-with-german-at-ntt-data-europe-latam-4496104469?position=4&pageNum=1&refId=pg9TbPepoj7pt%2F1gj1Raeg%3D%3D&trackingId=kTBoGIJPWCWKkOWwLJQkyQ%3D%3D",
-      "source": "linkedin",
-      "description": ""
-    },
-    {
-      "id": "4483481433",
-      "company": "IBM",
-      "title": "Fullstack Developer .Net + React",
-      "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/fullstack-developer-net-%2B-react-at-ibm-4483481433?position=2&pageNum=4&refId=I6jxIxVeIihhfWP4gy%2F2DA%3D%3D&trackingId=pIJu4HaQgN8egx6dH%2Fe65g%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/fullstack-developer-java-react-with-german-at-ntt-data-europe-latam-4496104469?position=5&pageNum=1&refId=VmortB7RWharidFj7u%2FUQw%3D%3D&trackingId=iEOgafkqPC%2FWqNDhp8y7vA%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -445,7 +409,7 @@
       "company": "Thales",
       "title": "Fullstack Developer – ECO Application (Java / React)",
       "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/fullstack-developer-%E2%80%93-eco-application-java-react-at-thales-4491542722?position=2&pageNum=3&refId=GCB%2Fwak7AVjhQIWQLlUVgw%3D%3D&trackingId=gyRDKSh9jsbRzdZw0kuKjg%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/fullstack-developer-%E2%80%93-eco-application-java-react-at-thales-4491542722?position=2&pageNum=3&refId=bCUZFJaOmstdniTUM0jZYw%3D%3D&trackingId=hp%2BM5geNw89XJI%2BazGkUgQ%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -454,7 +418,7 @@
       "company": "Software Mind",
       "title": "Senior Front-end Software Engineer with AI experience (React)",
       "location": "Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-front-end-software-engineer-with-ai-experience-react-at-software-mind-4498567999?position=2&pageNum=0&refId=tjbhkOv796O8cULnS%2FBPsQ%3D%3D&trackingId=kKcCr1HahWBi8rLDliBzfg%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/senior-front-end-software-engineer-with-ai-experience-react-at-software-mind-4498567999?position=2&pageNum=0&refId=RWAwsMiZY50ijrguPcAR2Q%3D%3D&trackingId=DOtp3cAkFHiA0RCaeam2ZA%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -463,7 +427,7 @@
       "company": "Extia",
       "title": "Senior Frontend Developer",
       "location": "Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-frontend-developer-at-extia-4493874594?position=6&pageNum=0&refId=tjbhkOv796O8cULnS%2FBPsQ%3D%3D&trackingId=WYT5BIrsrkfS2wphZh00dg%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/senior-frontend-developer-at-extia-4493874594?position=8&pageNum=0&refId=RWAwsMiZY50ijrguPcAR2Q%3D%3D&trackingId=%2BLXFdNnT0O58Pe8cYXSy6g%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -472,7 +436,7 @@
       "company": "Ding",
       "title": "Senior Frontend Engineer",
       "location": "Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-frontend-engineer-at-ding-4494532934?position=3&pageNum=0&refId=tjbhkOv796O8cULnS%2FBPsQ%3D%3D&trackingId=zPMAkbE6DTj0%2B3YhcVOqyA%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/senior-frontend-engineer-at-ding-4494532934?position=4&pageNum=0&refId=RWAwsMiZY50ijrguPcAR2Q%3D%3D&trackingId=8YHgVzNQ6HagVUH%2FZ9pn%2FA%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -481,7 +445,7 @@
       "company": "Legion Technologies",
       "title": "Senior Frontend Engineer",
       "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-frontend-engineer-at-legion-technologies-4472633444?position=8&pageNum=0&refId=tjbhkOv796O8cULnS%2FBPsQ%3D%3D&trackingId=toQFz845%2BvnQcsOgfu7FvA%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/senior-frontend-engineer-at-legion-technologies-4472633444?position=10&pageNum=0&refId=RWAwsMiZY50ijrguPcAR2Q%3D%3D&trackingId=JMyr0wxyX4BN%2FEZDi%2FooCw%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -490,7 +454,7 @@
       "company": "Postis",
       "title": "Senior Frontend Engineer",
       "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-frontend-engineer-at-postis-4450795698?position=6&pageNum=1&refId=pg9TbPepoj7pt%2F1gj1Raeg%3D%3D&trackingId=9aWV1a7PV%2Bp3gHvYMbcruQ%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/senior-frontend-engineer-at-postis-4450795698?position=7&pageNum=1&refId=VmortB7RWharidFj7u%2FUQw%3D%3D&trackingId=2xZ0Y%2BbUCz1fMhIl92Frww%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -499,7 +463,7 @@
       "company": "Trading 212",
       "title": "Senior Frontend Engineer",
       "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-frontend-engineer-at-trading-212-4493840847?position=5&pageNum=0&refId=tjbhkOv796O8cULnS%2FBPsQ%3D%3D&trackingId=dDHK2IduOm70ZBBpbL5xNg%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/senior-frontend-engineer-at-trading-212-4493840847?position=6&pageNum=0&refId=RWAwsMiZY50ijrguPcAR2Q%3D%3D&trackingId=1vHDUCBiGNPFATHiEIG0lQ%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -508,7 +472,7 @@
       "company": "Hipo.ro",
       "title": "Senior Frontend Engineer (m/f/d)",
       "location": "Ilfov, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-frontend-engineer-m-f-d-at-hipo-ro-4498581668?position=7&pageNum=0&refId=tjbhkOv796O8cULnS%2FBPsQ%3D%3D&trackingId=bbjnTKqYjVMTknZfFXl0RQ%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/senior-frontend-engineer-m-f-d-at-hipo-ro-4498581668?position=9&pageNum=0&refId=RWAwsMiZY50ijrguPcAR2Q%3D%3D&trackingId=pOaQhoI2DEElGFcToq4VPA%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -517,16 +481,7 @@
       "company": "GlobalLogic",
       "title": "Senior Full Stack Developer (.NET and React) IRC307901",
       "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-full-stack-developer-net-and-react-irc307901-at-globallogic-4484851809?position=1&pageNum=2&refId=TKAIMhdWJBxIv7oVk7msuA%3D%3D&trackingId=bXWwvwKBq9F2EXHSu6veHg%3D%3D",
-      "source": "linkedin",
-      "description": ""
-    },
-    {
-      "id": "4493904006",
-      "company": "Capgemini",
-      "title": "Senior Full Stack Developer (Javascript + Python) temp role",
-      "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-full-stack-developer-javascript-%2B-python-temp-role-at-capgemini-4493904006?position=6&pageNum=4&refId=I6jxIxVeIihhfWP4gy%2F2DA%3D%3D&trackingId=gSFhAuExxj2roiXqoPs0HQ%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/senior-full-stack-developer-net-and-react-irc307901-at-globallogic-4484851809?position=2&pageNum=2&refId=HDWjWXtHQWEqAHnVWIxtjQ%3D%3D&trackingId=2xmqG%2FiCeu2g96P%2FnG333A%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -535,7 +490,7 @@
       "company": "Kake",
       "title": "Senior Full Stack Engineer (Node/React) - Remote",
       "location": "Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-full-stack-engineer-node-react-remote-at-kake-4483461871?position=7&pageNum=1&refId=pg9TbPepoj7pt%2F1gj1Raeg%3D%3D&trackingId=y318Ic%2FVPu3Dl%2FPmaOGiSw%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/senior-full-stack-engineer-node-react-remote-at-kake-4483461871?position=8&pageNum=1&refId=VmortB7RWharidFj7u%2FUQw%3D%3D&trackingId=qA8odKU57QHMI1BzU02JxQ%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -544,7 +499,7 @@
       "company": "Procter & Gamble",
       "title": "Senior Full Stack Software Engineer (React & Python)",
       "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-full-stack-software-engineer-react-python-at-procter-gamble-4486233187?position=7&pageNum=2&refId=TKAIMhdWJBxIv7oVk7msuA%3D%3D&trackingId=pGoe3bYaAhxZ7lygAZGJ6Q%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/senior-full-stack-software-engineer-react-python-at-procter-gamble-4486233187?position=8&pageNum=2&refId=HDWjWXtHQWEqAHnVWIxtjQ%3D%3D&trackingId=v6vA3fJByF1tVTcANqh37A%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -553,16 +508,7 @@
       "company": "Undelucram.ro",
       "title": "Senior Full Stack Software Engineer (React & Python)",
       "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-full-stack-software-engineer-react-python-at-undelucram-ro-4487629079?position=8&pageNum=1&refId=pg9TbPepoj7pt%2F1gj1Raeg%3D%3D&trackingId=uPpy8R5JfjrFZw8SHjmAzg%3D%3D",
-      "source": "linkedin",
-      "description": ""
-    },
-    {
-      "id": "4497300022",
-      "company": "Talent Spotter",
-      "title": "Senior Full-Stack Developer – Java & React/Angular",
-      "location": "Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-full-stack-developer-%E2%80%93-java-react-angular-at-talent-spotter-4497300022?position=4&pageNum=5&refId=iEmpRk6NwcRk2X%2Bvjw0z6g%3D%3D&trackingId=2BycuHR3pBQmb036wiaH6Q%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/senior-full-stack-software-engineer-react-python-at-undelucram-ro-4487629079?position=9&pageNum=1&refId=VmortB7RWharidFj7u%2FUQw%3D%3D&trackingId=IvJeaLDdIUClPCsZ1fARYQ%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -571,16 +517,7 @@
       "company": "Recrutopia",
       "title": "Senior Full-Stack JavaScript Engineer",
       "location": "Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-full-stack-javascript-engineer-at-recrutopia-4491572373?position=5&pageNum=1&refId=pg9TbPepoj7pt%2F1gj1Raeg%3D%3D&trackingId=UOeUie2FSGNX2zCo3MW6Fg%3D%3D",
-      "source": "linkedin",
-      "description": ""
-    },
-    {
-      "id": "4489990403",
-      "company": "Thales",
-      "title": "Senior Fullstack Developer (Java/Spring Boot/React) – Build Real Time Inland & Maritime Tracking Systems",
-      "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-fullstack-developer-java-spring-boot-react-%E2%80%93-build-real-time-inland-maritime-tracking-systems-at-thales-4489990403?position=1&pageNum=5&refId=iEmpRk6NwcRk2X%2Bvjw0z6g%3D%3D&trackingId=OFJLz2KleqcSAU%2FQkZ3UdA%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/senior-full-stack-javascript-engineer-at-recrutopia-4491572373?position=6&pageNum=1&refId=VmortB7RWharidFj7u%2FUQw%3D%3D&trackingId=7uPGnHYfK0Dpox%2FWG8CaBQ%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -589,7 +526,16 @@
       "company": "CGI",
       "title": "Senior Fullstack Developer w/ React with French",
       "location": "Bucharest Metropolitan Area",
-      "href": "https://ro.linkedin.com/jobs/view/senior-fullstack-developer-w-react-with-french-at-cgi-4277230288?position=4&pageNum=3&refId=GCB%2Fwak7AVjhQIWQLlUVgw%3D%3D&trackingId=bLgoBsd73UEPV5XXCcrbxw%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/senior-fullstack-developer-w-react-with-french-at-cgi-4277230288?position=4&pageNum=3&refId=bCUZFJaOmstdniTUM0jZYw%3D%3D&trackingId=mCQEEZOIsUN63SKep7EwYw%3D%3D",
+      "source": "linkedin",
+      "description": ""
+    },
+    {
+      "id": "4496476472",
+      "company": "In The Pocket",
+      "title": "Senior React Front-End Engineer",
+      "location": "Bucharest, Romania",
+      "href": "https://ro.linkedin.com/jobs/view/senior-react-front-end-engineer-at-in-the-pocket-4496476472?position=7&pageNum=0&refId=RWAwsMiZY50ijrguPcAR2Q%3D%3D&trackingId=ilc2%2F1pE8gFPmc1sWwwTiA%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -598,7 +544,7 @@
       "company": "Kake",
       "title": "Senior React Native Engineer (Mobile) - Remote",
       "location": "Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-react-native-engineer-mobile-remote-at-kake-4492641634?position=10&pageNum=2&refId=TKAIMhdWJBxIv7oVk7msuA%3D%3D&trackingId=8zhJK1KVpLmILcY%2F0uwXdg%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/senior-react-native-engineer-mobile-remote-at-kake-4492641634?position=1&pageNum=3&refId=bCUZFJaOmstdniTUM0jZYw%3D%3D&trackingId=E2ESkCNgDC4vXGgE%2FZpu7A%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -607,7 +553,7 @@
       "company": "Corsearch",
       "title": "Staff Frontend Engineer",
       "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/staff-frontend-engineer-at-corsearch-4492199057?position=4&pageNum=0&refId=tjbhkOv796O8cULnS%2FBPsQ%3D%3D&trackingId=kZffemvO3IPN%2BXiCXv0sgw%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/staff-frontend-engineer-at-corsearch-4492199057?position=5&pageNum=0&refId=RWAwsMiZY50ijrguPcAR2Q%3D%3D&trackingId=NwhdiV9aLZWSGriUA6Qn0Q%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -616,12 +562,12 @@
       "company": "Stagii pe Bune",
       "title": "Web Developer",
       "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/web-developer-at-stagii-pe-bune-4453619289?position=1&pageNum=1&refId=pg9TbPepoj7pt%2F1gj1Raeg%3D%3D&trackingId=B420B8I%2FpvDpYyZi4fMBSw%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/web-developer-at-stagii-pe-bune-4453619289?position=2&pageNum=1&refId=VmortB7RWharidFj7u%2FUQw%3D%3D&trackingId=FgQcIyKTrl1E4Jb0ZHPesA%3D%3D",
       "source": "linkedin",
       "description": ""
     }
   ],
-  "scraped_at": "2026-12-07T13:31:20+00:00",
+  "scraped_at": "2026-12-08T14:29:28+00:00",
   "query": {
     "title": "React developer",
     "city": "Bucharest"
