@@ -1,8 +1,8 @@
 {
-  "total_jobs_found": 98,
+  "total_jobs_found": 67,
   "sources_summary": {
     "bestjobs": 40,
-    "linkedin": 58
+    "linkedin": 27
   },
   "failed_sources": [
     "ejobs"
@@ -189,15 +189,6 @@
       "description": ""
     },
     {
-      "id": "52077947",
-      "company": "Prezentare Uni",
-      "title": "Junior Frontend Developer (internship)",
-      "location": "Bucharest",
-      "href": "https://www.bestjobs.eu/locuri-de-munca/junior-frontend-developer-internship/52077947",
-      "source": "bestjobs",
-      "description": ""
-    },
-    {
       "id": "52080939",
       "company": "Resourceful Talent Group",
       "title": "Mobile App Developer (React Native, Typescript, Next.js)",
@@ -360,6 +351,15 @@
       "description": ""
     },
     {
+      "id": "52082296",
+      "company": "WorkMotion",
+      "title": "Software Engineer, Full-stack (React / TypeScript + Java)",
+      "location": "Remote",
+      "href": "https://www.bestjobs.eu/locuri-de-munca/software-engineer-full-stack-react-typescript-java/52082296",
+      "source": "bestjobs",
+      "description": ""
+    },
+    {
       "id": "52078890",
       "company": "Corsearch",
       "title": "Staff Frontend Engineer",
@@ -369,110 +369,65 @@
       "description": ""
     },
     {
-      "id": "4497986644",
-      "company": "hedgehog lab",
-      "title": "Agentic Full Stack Engineer (Node/TypeScript) - B2B contract",
-      "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/agentic-full-stack-engineer-node-typescript-b2b-contract-at-hedgehog-lab-4497986644?position=7&pageNum=7&refId=K4PuhOyrJ6Zngi8cVCeyvQ%3D%3D&trackingId=FYjA91LgjTfzchOshTmO9A%3D%3D",
-      "source": "linkedin",
-      "description": "Start date:\n4th January 2027\nLength:\nThree months\nLocation:\nRemote, within 80km of Cluj, Bucharest or Iasi, Romania\nIf you want to learn how engineering teams build with AI agents, this is a good place to do it.\nYou'll build features end to end on a full platform rebuild, alongside senior engineers who use AI agents every day.\nWhat's In It For You\nYou'll build complete features, from front end to deployment.\nYou'll learn agentic ways of working from the engineers setting them up.\nYou'll have a principal and a senior engineer to learn from and check in with.\nWho You'll Be Doing It For\nhedgehog lab is a digital product consultancy with 20 years behind it. We're B Corp and Great Place to Work certified, with around 100 people across the UK and Europe.\nWe help public and private sector clients through digital transformation, from moving to a new tech stack to building AI platforms from scratch.\nThis engagement is with a founder-led UK ecommerce marketplace. We're moving their platform from GCP to AWS, rebuilding it as we go, and changing how their engineering team works with AI.\nYou'll join a squad of full stack, data and cloud engineers, with delivery leads and a part-time architect.\nWhat You'll Be Doing\nDelivering well-defined tickets across the front end and back end in Node and TypeScript.\nUsing AI coding tools to write, test and ship code faster.\nAsking questions early when something isn't clear.\nTaking on bigger pieces of work as you get to know the platform.\nWhat You'll Get\nRemote first working, with time together in person for workshops and key moments.\nA day rate for every day you work, invoiced through your own company (PFA or SRL).\nAI coding tools provided for the work.\nWhat You'll Need\nA few years of commercial experience as a full stack engineer with Node and TypeScript.\nA solid grasp of the fundamentals, so you can understand and check the code AI tools write.\nSome experience with AI coding tools, or a clear interest in using them at work.\nSome AWS experience would help. GCP experience is a bonus.\nFluent English and confidence asking questions.\nBased in Romania, within 80km of Cluj, Bucharest or Iasi, and able to contract through your own company.\nNext steps\nApply now and we'll set up a call to talk it through."
-    },
-    {
-      "id": "4499699924",
-      "company": "Data Edge",
-      "title": "Angular Developer",
-      "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/angular-developer-at-data-edge-4499699924?position=10&pageNum=0&refId=K35IBunHV8djonVUP3TLJQ%3D%3D&trackingId=JoFKfQ2mXatiGBR8waZ00g%3D%3D",
-      "source": "linkedin",
-      "description": ""
-    },
-    {
       "id": "4494214269",
       "company": "IBM",
       "title": "Azure Full Stack Developer (Angular/ .NET 8)",
       "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/azure-full-stack-developer-angular-net-8-at-ibm-4494214269?position=1&pageNum=1&refId=6TkQaM7CQCssVwxavDQ2pA%3D%3D&trackingId=r0wzW0XksIz6f4GIkwTovA%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/azure-full-stack-developer-angular-net-8-at-ibm-4494214269?position=2&pageNum=1&refId=xYFjG7tAN7BlpN4%2Fx8O7pA%3D%3D&trackingId=bdcuw42%2Bz6BbzAaFQ73K2g%3D%3D",
       "source": "linkedin",
-      "description": ""
+      "description": "Introduction\nWe are seeking an experienced Full Stack .NET / Angular Developer to support our team and contribute to the development of trading tools within the ecosystem of a banking institution. The ideal candidate combines strong technical expertise with an interest in financial matters.\nA career in IBM Consulting is built on long-term client relationships and close collaboration worldwide. You'll work with leading companies across industries, helping them shape their hybrid cloud and AI journeys. With support from our strategic partners, robust IBM technology, and Red Hat, you'll have the tools to drive meaningful change and accelerate client impact. At IBM Consulting, curiosity fuels success. You'll be encouraged to challenge the norm, explore new ideas, and create innovative solutions that deliver real results. Our culture of growth and empathy focuses on your long-term career development while valuing your unique skills and experiences.\nYour Role And Responsibilities\nDesign, develop and enhance full-stack applications using .NET Core and Angular.\nAdapt and integrate trading tools into the technical ecosystem of a banking institution.\nManage and reduce technical debt whilst ensuring alignment with architecture and information security guidelines.\nImplement automated testing and monitoring to ensure robust business-as-usual (BAU) operations.\nWork closely with business analysts, architects and QA teams.\nParticipate in code reviews and knowledge-sharing sessions.\nPreferred Education\nBachelor's Degree\nRequired Technical And Professional Expertise\nExtensive experience in C# / .NET Core, Angular and REST APIs.\nProficiency in SQL (SQL Server, Oracle).\nExperience with CI/CD tools (Azure DevOps, Jenkins).\nA good understanding of software architecture principles.\nFluency in English (B2 level).\nMinimum experience: 7 Years.\nPreferred Technical And Professional Experience\nProficiency in Containerization: Experience with containerized workloads and serverless architectures, including Azure Container Service, Azure Kubernetes Services, and Azure Functions.\nKnowledge of Progressive Web Apps: Familiarity with developing progressive web applications based on SPA and microfrontends, utilizing frameworks such as ReactJS or Angular.\nExperience with Purposed Databases: Understanding of purposed databases, including Azure SQL DB, Azure Cosmos DB, and Azure Cache for Redis, with knowledge of modern SQL and No-SQL modeling techniques."
     },
     {
       "id": "4400769364",
       "company": "Extia",
       "title": "Developpeur Java / Angular confirmé H/F",
       "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/developpeur-java-angular-confirm%C3%A9-h-f-at-extia-4400769364?position=2&pageNum=1&refId=6TkQaM7CQCssVwxavDQ2pA%3D%3D&trackingId=OC%2Bz4pYd68SmjOtKzE%2BANw%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/developpeur-java-angular-confirm%C3%A9-h-f-at-extia-4400769364?position=3&pageNum=1&refId=xYFjG7tAN7BlpN4%2Fx8O7pA%3D%3D&trackingId=yrhp8R6wQpuWRWoZ%2FgPCMg%3D%3D",
       "source": "linkedin",
-      "description": ""
+      "description": "Vous souhaitez rejoindre une entreprise qui place l’humain au cœur de ses préoccupations ? On vous attend chez Extia !\nSociété de conseil spécialisée dans les métiers de l’IT et du digital, Extia privilégie depuis sa création en 2007 une approche qui allie\nperformance et bien-être au travail\n. Une vision de l’entreprise partagée aujourd’hui par plus de 2 500 Extiens en France et à l'international et récompensée par le label\nGreat Place to Work® depuis 15 ans\ndont 10 ans sur le podium et 3 années consécutives à la première place du palmarès !\nNous croyons en l'égalité des chances et nous offrons à chaque candidat la possibilité de révéler son potentiel, sans distinction et de quelque nature qu'elle soit. Chez Extia, c’est «\nD’abord qui, ensuite quoi\n» alors, allons-y !\nCurieux(se)\n, votre boite mail est pleine d’alertes de veille pour rester à la page\nPersévérant(e)\n, vous ne perdez jamais, soit vous gagnez, soit vous apprenez\nProactif(e)\n, vous aimez les projets qui avancent vite et bien\nAu sein d'une équipe dynamique, vous serez amené à :\nParticiper à la rédaction du cahier des charges afin de comprendre les besoins du client et lui proposer les meilleures solutions\nÊtre force de proposition tout au long du développement du projet dans un objectif de satisfaction du client\nDévelopper l'application web en structure complète CRUD (Create, Read, Update & Delete) sous l'architecture MVC\nVeiller à rendre le code compréhensible aux autres parties prenantes pour favoriser l'échange entre les équipes et la pédagogie\nAssurer les tests unitaires et end-to-end de l'application pour faciliter la maintenance de celle-ci,\nUtiliser la technique de test mock,\nRéaliser la maintenance et les mises à jour de l'application.\nProfil recherché\n:\nDiplômé d'une école d'ingénieurs ou équivalent (Bac +5) :\nVous justifiez d'une première expérience réussie en développement,\nVous avez l’esprit créatif qui vous permet de proposer des solutions innovantes,\nVous avez une expérience sur le développement front : Angular, GWT, Bootstrap,\nVous disposez d’une connaissance des frameworks Java (Spring, Hibernate, Struts par exemple),\nVous disposez d’une connaissance des outils tels que GIT, Maven, SVN ...\nProcessus de recrutement\nÉchangez avec un ou une chargée de recrutement pour un premier contact téléphonique\nRencontrez un ou une Ingénieure d’Affaires (Business Manager) sur vos souhaits d’évolution\nApprofondissez avec nos responsables et directeurs d’agence pour connaître la vision de l'agence\nSelon votre profil, des tests ou entretiens techniques pourront vous être demandés. Tout au long du processus, vous pourrez échanger avec nos consultants pour en savoir + sur leur quotidien chez nous !\nLes petits plus\n🏠 Télétravail possible 🎉 250 événements par an pour rencontrer tes collègues et des locaux feel good  📢 Des formations, conférences et une plateforme d'e-learning avec LinkedIn pour monter en compétences #greatplacetolearn 👩‍ Des Communautés Métiers et du Mentorat pour partager son expertise et en apprendre sur de nombreux sujets #greatplacetoshare 🕹️ Une communauté de e-sport : Extia Gaming ! #greatplacetoplay"
     },
     {
       "id": "4481297366",
       "company": "Capgemini",
       "title": "Développeuse / Développeur Java Angular",
       "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/d%C3%A9veloppeuse-d%C3%A9veloppeur-java-angular-at-capgemini-4481297366?position=8&pageNum=1&refId=6TkQaM7CQCssVwxavDQ2pA%3D%3D&trackingId=%2FyQkmJnJL0gQJllXQ%2BUXVg%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/d%C3%A9veloppeuse-d%C3%A9veloppeur-java-angular-at-capgemini-4481297366?position=9&pageNum=1&refId=xYFjG7tAN7BlpN4%2Fx8O7pA%3D%3D&trackingId=trn72k8YZ39I2%2BlpWDNMRA%3D%3D",
       "source": "linkedin",
-      "description": ""
+      "description": "Choisir Capgemini, c'est choisir une entreprise où vous serez en mesure de façonner votre carrière selon vos aspirations. Avec le soutien et l'inspiration d'une communauté d’experts dans le monde entier, vous pourrez réécrire votre futur. Rejoignez-nous pour redéfinir les limites de ce qui est possible, contribuer à libérer la valeur de la technologie pour les plus grandes organisations et participer à la construction d’un monde plus durable et inclusif\nVos missions\nEn Tant Que Développeuse Ou Développeur Full Stack Sur Un Projet En Agilité Dans Nos Locaux Ou Chez Nos Clients Directement, Vos Responsabilités Principales Seront Les Suivantes\nConception et développement selon les spécifications fonctionnelles\nTests, correction des anomalies, revues de code\nParticipation aux cérémonies agile\nOptimisation des performances et qualité logicielle\nSupervision et diagnostic en production\nRédaction de documentations techniques\nSupport aux équipes fonctionnelles\nVotre profil\nÊtre titulaire d’une formation supérieure en informatique\nAvoir une expérience significative dans le domaine du développement informatique.\nÊtre à l’aise avec les technologies Java et Spring / Spring Boot / Hibernate, ainsi qu’Angular 8+ (TypeScript, RxJS, Jest, React)\nAvoir le sens du collectif, savoir  favoriser la cohésion d’équipe et aimer travailler dans un environnement bienveillant.\nÊtre à l’aise pour communiquer en anglais dans un contexte technique.\nQuelques raisons de nous rejoindre\nCommunauté d’experts : faites partie d’une communauté d’experts en ingénierie logicielle et développez votre réseau auprès de clients et dirigeants.\nProjets variés et impactants : développez votre expertise grâce à une diversité de missions, d’outils et de secteurs, avec une forte autonomie et une réelle liberté d’initiative.\nApprentissage en continu : accédez librement à des plateformes de formation et bénéficiez de programmes de certification reconnus (IA, Java, Agile…)\nFlexibilité du travail & équilibre vie pro/vie perso : Bénéficiez d’un mode de travail hybride qui vous permet de gérer avec flexibilité votre temps et votre lieu de travail.\nCapgemini est le partenaire de transformation business des entreprises à l’ère de l’IA. Nous aidons les organisations à imaginer et construire un avenir intelligent et durable, en combinant l’IA, la technologie et l’ingéniosité humaine pour transformer leur manière d’opérer, d’innover et de se développer. Grâce à nos capacités uniques couvrant la stratégie, la technologie, l’ingénierie et les opérations intelligentes, notre expertise sectorielle approfondie et nos compétences de premier plan en matière d’IA, de cloud et de data, nous transformons les ambitions de nos clients en résultats business mesurables à grande échelle. Soutenu par un solide écosystème de partenaires et près de 60 ans d’expertise, Capgemini est un groupe mondial responsable et diversifié qui compte plus de 410 000 collaborateurs dans plus de 50 pays. Le Groupe a réalisé un chiffre d’affaires de 22,5 milliards d’euros en 2025.\nMake it real* | www.capgemini.com\nRendre possible, de l’idée à la réalisation"
     },
     {
       "id": "4485193123",
       "company": "Undelucram.ro",
       "title": "Développeuse / Développeur Java Angular",
       "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/d%C3%A9veloppeuse-d%C3%A9veloppeur-java-angular-at-undelucram-ro-4485193123?position=2&pageNum=2&refId=bmO%2FGp%2BW0Rg%2FvDEfwozohw%3D%3D&trackingId=4N%2BZATB%2BSPYt5xMreGoNqw%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/d%C3%A9veloppeuse-d%C3%A9veloppeur-java-angular-at-undelucram-ro-4485193123?position=2&pageNum=2&refId=fDeCwCsr%2BZ6vxQBd19tyzA%3D%3D&trackingId=U8PXtd%2Fq8UceTd5QAA7IGg%3D%3D",
       "source": "linkedin",
-      "description": ""
+      "description": "Undelucram.ro on behalf of:\nCapgemini Romania\nChoisir Capgemini, c'est choisir une entreprise où vous serez en mesure de façonner votre carrière selon vos aspirations. Avec le soutien et l'inspiration d'une communauté d’experts dans le monde entier, vous pourrez réécrire votre futur. Rejoignez-nous pour redéfinir les limites de ce qui est possible, contribuer à libérer la valeur de la technologie pour les plus grandes organisations et participer à la construction d’un monde plus durable et inclusif\nVos missions\nEn tant que développeuse ou développeur Full Stack sur un projet en agilité dans nos locaux ou chez nos clients directement, vos responsabilités principales seront les suivantes :\nConception et développement selon les spécifications fonctionnelles\nTests, correction des anomalies, revues de code\nParticipation aux cérémonies agile\nOptimisation des performances et qualité logicielle\nSupervision et diagnostic en production\nRédaction de documentations techniques\nSupport aux équipes fonctionnelles\nVotre profil\nÊtre titulaire d’une formation supérieure en informatique\nAvoir une expérience significative dans le domaine du développement informatique.\nÊtre à l’aise avec les technologies Java et Spring / Spring Boot / Hibernate, ainsi qu’Angular 8+ (TypeScript, RxJS, Jest, React)\nAvoir le sens du collectif, savoir  favoriser la cohésion d’équipe et aimer travailler dans un environnement bienveillant.\nÊtre à l’aise pour communiquer en anglais dans un contexte technique.\nQuelques raisons de nous rejoindre\nCommunauté d’experts : faites partie d’une communauté d’experts en ingénierie logicielle et développez votre réseau auprès de clients et dirigeants.\nProjets variés et impactants : développez votre expertise grâce à une diversité de missions, d’outils et de secteurs, avec une forte autonomie et une réelle liberté d’initiative.\nApprentissage en continu : accédez librement à des plateformes de formation et bénéficiez de programmes de certification reconnus (IA, Java, Agile…)\nFlexibilité du travail & équilibre vie pro/vie perso : Bénéficiez d’un mode de travail hybride qui vous permet de gérer avec flexibilité votre temps et votre lieu de travail.\nCapgemini est le partenaire de transformation business des entreprises à l’ère de l’IA. Nous aidons les organisations à imaginer et construire un avenir intelligent et durable, en combinant l’IA, la technologie et l’ingéniosité humaine pour transformer leur manière d’opérer, d’innover et de se développer. Grâce à nos capacités uniques couvrant la stratégie, la technologie, l’ingénierie et les opérations intelligentes, notre expertise sectorielle approfondie et nos compétences de premier plan en matière d’IA, de cloud et de data, nous transformons les ambitions de nos clients en résultats business mesurables à grande échelle. Soutenu par un solide écosystème de partenaires et près de 60 ans d’expertise, Capgemini est un groupe mondial responsable et diversifié qui compte plus de 410 000 collaborateurs dans plus de 50 pays. Le Groupe a réalisé un chiffre d’affaires de 22,5 milliards d’euros en 2025.\nMake it real* | www.capgemini.com\nRendre possible, de l’idée à la réalisation"
     },
     {
       "id": "4498955663",
       "company": "GETIK",
       "title": "Frontend Developer",
       "location": "Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/frontend-developer-at-getik-4498955663?position=4&pageNum=0&refId=K35IBunHV8djonVUP3TLJQ%3D%3D&trackingId=Dbu4Wx3R1C90Rpfyf3pQXg%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/frontend-developer-at-getik-4498955663?position=4&pageNum=0&refId=8%2Br4EY5JbFzXoDvE7ov4hA%3D%3D&trackingId=iacFj5rmXCT1vsf7BvsChw%3D%3D",
       "source": "linkedin",
-      "description": ""
+      "description": "Front-End Developer (Angular & Ionic) – Shape the future of digital banking with us!\nLocation: Bucharest (hybrid: 2 days in-office / week)\nAs a Front-End Developer, you will play a key role in building and maintaining modern, responsive web and mobile applications that power next-generation digital banking experiences. Your main objective will be to craft scalable, reusable, and maintainable Front-End solutions while ensuring top performance, functionality, and an optimal user experience across both web and mobile platforms.\nWe are looking for proactive problem solvers with a keen eye for detail and a passion for clean, high-quality code. If you are excited about web and mobile application development and want to work on challenging, impactful tech projects within a dynamic team that values initiative, collaboration, and continuous growth, we want to hear your story.\nWhat you’ll do:\ndevelop and maintain modern, responsive web and mobile applications;\nbuild cross-platform mobile applications using Angular and Ionic, Flutter is a plus;\ndesign and implement scalable, reusable, and easily maintainable Front-End solutions;\nensure optimal performance, functionality, and seamless user experience across both web and mobile platforms;\ncollaborate closely with Back-End, design, and other cross-functional team members;\nparticipate in technical discussions and actively contribute to improving development processes;\nidentify and troubleshoot technical issues, as well as optimize existing applications.\nWhat you bring to the table:\nComputer science & web fundamentals: solid knowledge of computer science, programming principles, and web technologies;\nFront-End experience: 5+ years of professional experience in Front-End development;\nCore Web Stack: advanced proficiency in HTML5, CSS3, responsive design, JavaScript, and CSS preprocessors (LESS or SASS);\nOOP mastery: in-depth understanding of Object-Oriented Programming (OOP) principles;\nAngular expertise: 5+ years of hands-on experience developing applications using Angular;\nMobile development: familiarity with the Ionic framework and mobile application development (knowledge of Capacitor.js is a strong plus);\nCommunication & collaboration: good communication skills in English, with the ability to work effectively both independently and as part of a team;\nMindset: strong problem-solving abilities, attention to detail, commitment to code quality, initiative, and a sense of ownership.\nWhat we offer:\nHybrid work environment\n: enjoy a flexible blend of remote work and in-office collaboration, designed to keep your creative juices flowing;\nComplimentary lunches\n: recharge your energy with free meals every office day;\nGenerous time off\n: 25+1 days of vacation per year, with an extra day added for every year you spend with us. We believe in recharging and reconnecting with life outside work;\nHealth & wellness\n: comprehensive health insurance plus an additional EUR 1,000/year for medical expenses for you and your immediate family;\nFitness & recreation\n: 50% off on monthly sports subscriptions to keep you active;\nUnique perks\n: free sailing courses and a 50% discount on your dream smartphone.\nWhy you should join us:\nAt\nGETIK\n, we’re more than just a tech team - we’re a passionate community dedicated to pushing the boundaries of digital banking. We work on exciting, impactful projects that challenge us to grow, learn, and shape the digital future of finance. Here, your contributions are valued, your successes celebrated, and your professional journey supported.\nIf you share our vision, have the skills, and are ready to take on the next chapter of your career, we’d love to meet you.\nReady to make your mark? Apply now and be part of our story!\nAbout GETIK\nGETIK\nspecializes in advanced digital transformation solutions for the financial services industry. Based in Romania and Moldova, we empower banks and financial institutions to innovate and optimize their digital platforms, including internet banking, mobile banking, digital onboarding, and lending solutions. Combining deep industry expertise with cutting-edge technology,\nGETIK\ndelivers customized, efficient, and secure digital products that enhance user experiences and drive business growth.\nVisit\ngetik.ro\nfor more information."
     },
     {
       "id": "4491154560",
       "company": "HCLTech",
       "title": "Frontend Developer",
       "location": "Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/frontend-developer-at-hcltech-4491154560?position=3&pageNum=0&refId=K35IBunHV8djonVUP3TLJQ%3D%3D&trackingId=ED%2Fonjf6O6l5OXjDrKzxeQ%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/frontend-developer-at-hcltech-4491154560?position=3&pageNum=0&refId=8%2Br4EY5JbFzXoDvE7ov4hA%3D%3D&trackingId=2WjJgLxyT%2FgEYFBjZXDwaw%3D%3D",
       "source": "linkedin",
-      "description": ""
-    },
-    {
-      "id": "4497942613",
-      "company": "REEVO",
-      "title": "Frontend Developer",
-      "location": "Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/frontend-developer-at-reevo-4497942613?position=5&pageNum=9&refId=1ZikOQw7%2B2RgV2C6wg8Fow%3D%3D&trackingId=kmI3MafDvCAZ6%2Bs8sZlFlQ%3D%3D",
-      "source": "linkedin",
-      "description": ""
+      "description": "HCLTech\nis a global technology company, home to 220,000+ people across 60 countries, delivering industry-leading capabilities centered around digital, engineering, cloud and AI powered by a broad portfolio of technology services and products. We work with clients across all major verticals, providing industry solutions for Financial Services, Manufacturing, Life Sciences and Healthcare, Technology and Services, Telecom and Media, Retail and CPG, and Public Services.\nOur purpose is to bring together the best of technology and our people to supercharge progress. We’re supercharging progress for everyone, everywhere – our clients, partners and their stakeholders, our people, communities, and the planet.\nWe are looking for Frontend Developers to join our team!\nOverview:\nWe oversee a high-frequency, low-latency Order and Execution Management system, supporting Private Bank business lines across multiple regions.\nJob Requirements:\nFrontend Tech Stack: Hands-on knowledge in developing Single Page Applications (SPAs) using Angular, and TypeScript. Strong experience in responsive design, web accessibility (a11y), and CSS3/SCSS (Bootstrap 4+).\nJunit/ Unit Testing: Proven experience in consuming and developing Node.js REST services, as well as unit testing with Karma/Jasmine or Jest.\nStrong analytical skills;\nDesire and ability to learn, debug and investigate across complex system landscape;\nDemonstrable SW Development experience;\nExcellent analytical and communication skills, strong independence and initiative, ability to work in agile delivery teams;\nIn-depth understanding of software quality and maintainability, including participation in QA automation process;\nExcellent communication skills in English.\nNice to have:\nExperience with React framework\nExperience with GitHub workflows\nKnowledge of UX design and work with Figma\nWhy Us?\nWe are investing in your growth, offering learning and career development opportunities at every level to help you find your spark;\nWe offer a virtual-first work environment, promoting a good work-life balance and real flexibility;\nOur company is extremely diverse with representation of 165 nationalities;\nWe offer the opportunity to work with colleagues across the globe;\nWe offer comprehensive benefits for all employees;\nWe are a certified great place to work and a top employer in 25 countries including Romania, offering a positive work environment that values employee recognition and respect;\nWhat do we offer?\n1066 RON monthly budget in Benefit Online Platform\n25 vacation days/year.\nLife Insurance cover.\nThe employees working on bank holidays will benefit either a paid day off in the next 30 days + 100% of the hourly base salary for that specific day OR 200% of the hourly base salary for that specific day.\nChildbirth allowance of 7000 RON after 1 year in HCLTech.\nIn the first 8 weeks, the company will pay the difference of up to 100% for the parental leave granted to pregnant employees.\nUnfortunate events allowance of 7000 RON for first degree relative granted from day 1 in HCLTech.\nInternal trainings and certifications.\nHCLTech is committed to protecting and securing the privacy and confidentiality of the Personal Data which it collects directly or indirectly from you when applying for a job at HCLTech either directly or through a third-party human resources agency. This notice (the “Notice”) outlines and explains how HCL Technologies Limited including its subsidiaries, local employing entities, associates, and affiliated companies [collectively referred to as “HCLTech”, “us,” “our”, or “we”] will process your Personal Data in accordance with applicable privacy legislation(s).\nCandidate Data Privacy Notice | HCLTech"
     },
     {
       "id": "4493004304",
       "company": "Legion Technologies",
       "title": "Frontend Engineer",
       "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/frontend-engineer-at-legion-technologies-4493004304?position=8&pageNum=0&refId=K35IBunHV8djonVUP3TLJQ%3D%3D&trackingId=r%2FcjwYIt0GThiQbz%2Bknk7w%3D%3D",
-      "source": "linkedin",
-      "description": ""
-    },
-    {
-      "id": "4497421117",
-      "company": "VOIS",
-      "title": "Frontend Software Engineer",
-      "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/frontend-software-engineer-at-vois-4497421117?position=2&pageNum=16&refId=mQaoXxcCN67QwQSwcrOiWA%3D%3D&trackingId=8wVDMtd3d3JRauTuWz0yCg%3D%3D",
-      "source": "linkedin",
-      "description": ""
-    },
-    {
-      "id": "4500438745",
-      "company": "Deutsche Bank",
-      "title": "Frontend Software Engineer (f/m/x)",
-      "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/frontend-software-engineer-f-m-x-at-deutsche-bank-4500438745?position=9&pageNum=6&refId=Er686aCEF0lf6QJJS3cQkA%3D%3D&trackingId=uVb2dWlAcwB379MAFSjPPA%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/frontend-engineer-at-legion-technologies-4493004304?position=8&pageNum=0&refId=8%2Br4EY5JbFzXoDvE7ov4hA%3D%3D&trackingId=D474AZL641AKBav8Hs3bEQ%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -481,7 +436,7 @@
       "company": "Grow-tech.com",
       "title": "Full Stack Developer (Angular / .NET) | Remote – Europe | Freelance",
       "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/full-stack-developer-angular-net-remote-%E2%80%93-europe-freelance-at-grow-tech-com-4500508931?position=8&pageNum=3&refId=71i5MXH0bL9P35L1O7V2Pg%3D%3D&trackingId=qjSuhGIpVq4YQPqekMVOkw%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/full-stack-developer-angular-net-remote-%E2%80%93-europe-freelance-at-grow-tech-com-4500508931?position=6&pageNum=3&refId=8UsN23Xe%2Bcl2jmXQoq4cnw%3D%3D&trackingId=7vBGFGFP3varu1Uy5pZJtg%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -490,16 +445,7 @@
       "company": "ENGIE Romania",
       "title": "Full Stack Developer .NET/Angular",
       "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/full-stack-developer-net-angular-at-engie-romania-4482436520?position=7&pageNum=2&refId=bmO%2FGp%2BW0Rg%2FvDEfwozohw%3D%3D&trackingId=iv49c2yDyzSz9xRWHL5t6w%3D%3D",
-      "source": "linkedin",
-      "description": ""
-    },
-    {
-      "id": "4494106641",
-      "company": "Luxoft",
-      "title": "Full Stack Engineer (Java & Angular)",
-      "location": "Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/full-stack-engineer-java-angular-at-luxoft-4494106641?position=2&pageNum=13&refId=8rXumXVweb4%2BsFSkTbnMPA%3D%3D&trackingId=h8d%2BlyFzHAcu1%2Fk0FirogQ%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/full-stack-developer-net-angular-at-engie-romania-4482436520?position=7&pageNum=2&refId=fDeCwCsr%2BZ6vxQBd19tyzA%3D%3D&trackingId=%2BPc6PwpG%2FM0VScPFMap6MQ%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -508,25 +454,7 @@
       "company": "NTT DATA Europe & Latam",
       "title": "Full Stack with Spring and Angular",
       "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/full-stack-with-spring-and-angular-at-ntt-data-europe-latam-4499147640?position=6&pageNum=1&refId=6TkQaM7CQCssVwxavDQ2pA%3D%3D&trackingId=FgP%2Br6TE2RWBOlhs%2BVNG%2Fw%3D%3D",
-      "source": "linkedin",
-      "description": ""
-    },
-    {
-      "id": "4497685408",
-      "company": "Qualysoft",
-      "title": "Full-Stack .Net Developer (Angular)",
-      "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/full-stack-net-developer-angular-at-qualysoft-4497685408?position=9&pageNum=2&refId=bmO%2FGp%2BW0Rg%2FvDEfwozohw%3D%3D&trackingId=guEGjwq%2BZL9R1QwmYAWJDg%3D%3D",
-      "source": "linkedin",
-      "description": ""
-    },
-    {
-      "id": "4499841341",
-      "company": "Luxoft",
-      "title": "Full-Stack Developer (Java&Angular)",
-      "location": "Bucharest Metropolitan Area",
-      "href": "https://ro.linkedin.com/jobs/view/full-stack-developer-java-angular-at-luxoft-4499841341?position=8&pageNum=12&refId=c36N3G6O7nNDzZcocStaYw%3D%3D&trackingId=ox6WPVHUzziR%2FN6E51ACJw%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/full-stack-with-spring-and-angular-at-ntt-data-europe-latam-4499147640?position=7&pageNum=1&refId=xYFjG7tAN7BlpN4%2Fx8O7pA%3D%3D&trackingId=RIu0ngCj7Mrx1b4XjS%2B81Q%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -535,7 +463,7 @@
       "company": "BNP Paribas",
       "title": "Full-stack Technical Lead (Angular & Java API) Germany team",
       "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/full-stack-technical-lead-angular-java-api-germany-team-at-bnp-paribas-4486147013?position=4&pageNum=3&refId=Mn33Ynk44QgZhqVTWmeCxQ%3D%3D&trackingId=MfC1EhW2StprCTq7JoqMSA%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/full-stack-technical-lead-angular-java-api-germany-team-at-bnp-paribas-4486147013?position=3&pageNum=3&refId=pkVUmk%2Bejn0zCMjVlk%2B3EA%3D%3D&trackingId=gpvVKd9hWtyd5GB6bEu6ag%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -544,7 +472,7 @@
       "company": "BNP Paribas Personal Finance",
       "title": "Full-stack Technical Lead (Angular & Java API) | Germany team",
       "location": "Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/full-stack-technical-lead-angular-java-api-germany-team-at-bnp-paribas-personal-finance-4498297908?position=3&pageNum=3&refId=Mn33Ynk44QgZhqVTWmeCxQ%3D%3D&trackingId=VSAlIKZUEN74%2FyW%2B9%2BA8uQ%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/full-stack-technical-lead-angular-java-api-germany-team-at-bnp-paribas-personal-finance-4498297908?position=2&pageNum=3&refId=pkVUmk%2Bejn0zCMjVlk%2B3EA%3D%3D&trackingId=VOEIiwT4hmvK2MFRtqTnfA%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -553,16 +481,7 @@
       "company": "HN Services Romania",
       "title": "Fullstack Angular Java Developer",
       "location": "Bucharest Metropolitan Area",
-      "href": "https://ro.linkedin.com/jobs/view/fullstack-angular-java-developer-at-hn-services-romania-4497430900?position=7&pageNum=1&refId=6TkQaM7CQCssVwxavDQ2pA%3D%3D&trackingId=y4OEEZZSqsH%2B41KlQfiFaw%3D%3D",
-      "source": "linkedin",
-      "description": ""
-    },
-    {
-      "id": "4498509343",
-      "company": "Luxoft",
-      "title": "Fullstack Developer (Java & Angular)",
-      "location": "Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/fullstack-developer-java-angular-at-luxoft-4498509343?position=8&pageNum=10&refId=NY9dkw6Jk4aH3FHb2MUZUA%3D%3D&trackingId=VEbrZedSleiHDl8EY9nhGA%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/fullstack-angular-java-developer-at-hn-services-romania-4497430900?position=8&pageNum=1&refId=xYFjG7tAN7BlpN4%2Fx8O7pA%3D%3D&trackingId=9pvuBZ0F8r%2BB1ME7gYWFnQ%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -571,7 +490,7 @@
       "company": "IBM",
       "title": "Fullstack developer: Java & Angular with French",
       "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/fullstack-developer-java-angular-with-french-at-ibm-4490891047?position=3&pageNum=2&refId=bmO%2FGp%2BW0Rg%2FvDEfwozohw%3D%3D&trackingId=df%2B68PmbB7dW%2FvTe0zq%2FSA%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/fullstack-developer-java-angular-with-french-at-ibm-4490891047?position=3&pageNum=2&refId=fDeCwCsr%2BZ6vxQBd19tyzA%3D%3D&trackingId=%2BCQ59vrooIlvh64xmfqfuQ%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -580,16 +499,7 @@
       "company": "Criteo",
       "title": "Fullstack Software Engineer (C#, Angular) - VIE",
       "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/fullstack-software-engineer-c%23-angular-vie-at-criteo-4421697937?position=4&pageNum=2&refId=bmO%2FGp%2BW0Rg%2FvDEfwozohw%3D%3D&trackingId=dq65GsiSHE%2F%2F1FiwwvXm6w%3D%3D",
-      "source": "linkedin",
-      "description": ""
-    },
-    {
-      "id": "4498647638",
-      "company": "Data Edge",
-      "title": "Java and Angular Developer",
-      "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/java-and-angular-developer-at-data-edge-4498647638?position=9&pageNum=3&refId=71i5MXH0bL9P35L1O7V2Pg%3D%3D&trackingId=6opAVuBpn9qX5ti60bYFfw%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/fullstack-software-engineer-c%23-angular-vie-at-criteo-4421697937?position=4&pageNum=2&refId=fDeCwCsr%2BZ6vxQBd19tyzA%3D%3D&trackingId=56ckwsl3E0JOfoDBmCKmLg%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -598,25 +508,7 @@
       "company": "HN Services Romania",
       "title": "Java Fullstack Developer (React & Angular)",
       "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/java-fullstack-developer-react-angular-at-hn-services-romania-4492616540?position=7&pageNum=3&refId=71i5MXH0bL9P35L1O7V2Pg%3D%3D&trackingId=z%2FT71mmNqsKNQeXTS%2FS7Bw%3D%3D",
-      "source": "linkedin",
-      "description": ""
-    },
-    {
-      "id": "4433884518",
-      "company": "Thales",
-      "title": "MID FullStack Java & Angular (B1 French) – Shape Global Innovation",
-      "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/mid-fullstack-java-angular-b1-french-%E2%80%93-shape-global-innovation-at-thales-4433884518?position=4&pageNum=1&refId=6TkQaM7CQCssVwxavDQ2pA%3D%3D&trackingId=HdGj7s0%2F%2Fmt4R77JWbteJA%3D%3D",
-      "source": "linkedin",
-      "description": ""
-    },
-    {
-      "id": "4497997317",
-      "company": "hedgehog lab",
-      "title": "Principal Agentic Full Stack Engineer (Node/TypeScript) - B2B contract",
-      "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/principal-agentic-full-stack-engineer-node-typescript-b2b-contract-at-hedgehog-lab-4497997317?position=5&pageNum=5&refId=iOULipIJNaxzF3CppfPC%2Fw%3D%3D&trackingId=XtZuSogoaNIOO5jPd4VvhQ%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/java-fullstack-developer-react-angular-at-hn-services-romania-4492616540?position=5&pageNum=3&refId=8UsN23Xe%2Bcl2jmXQoq4cnw%3D%3D&trackingId=HGmQJZLTocDiCyV7F8kipA%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -625,16 +517,7 @@
       "company": "Hipo.ro",
       "title": "Senior Angular Developer",
       "location": "Ilfov, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-angular-developer-at-hipo-ro-4500049307?position=5&pageNum=0&refId=K35IBunHV8djonVUP3TLJQ%3D%3D&trackingId=H%2FQUKYmEXCqeCN0UQWJ%2BOg%3D%3D",
-      "source": "linkedin",
-      "description": ""
-    },
-    {
-      "id": "4498111798",
-      "company": "Luxoft",
-      "title": "Senior Angular Developer",
-      "location": "Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-angular-developer-at-luxoft-4498111798?position=5&pageNum=16&refId=mQaoXxcCN67QwQSwcrOiWA%3D%3D&trackingId=6Fw1vQnjdqOgIfG80LW6sQ%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/senior-angular-developer-at-hipo-ro-4500049307?position=5&pageNum=0&refId=8%2Br4EY5JbFzXoDvE7ov4hA%3D%3D&trackingId=FUyWIomsdqdn%2Fa8P%2FeMyCg%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -643,7 +526,7 @@
       "company": "Luxoft",
       "title": "Senior Angular Developer",
       "location": "Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-angular-developer-at-luxoft-4499249009?position=1&pageNum=0&refId=K35IBunHV8djonVUP3TLJQ%3D%3D&trackingId=WglqA7S16d07PAdJJwBduw%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/senior-angular-developer-at-luxoft-4499249009?position=1&pageNum=0&refId=8%2Br4EY5JbFzXoDvE7ov4hA%3D%3D&trackingId=lq%2FDt%2F0yxlCvjHQSJB4ESQ%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -652,34 +535,16 @@
       "company": "In The Pocket",
       "title": "Senior Angular Front-End Engineer",
       "location": "Bucharest Metropolitan Area",
-      "href": "https://ro.linkedin.com/jobs/view/senior-angular-front-end-engineer-at-in-the-pocket-4404724599?position=2&pageNum=0&refId=K35IBunHV8djonVUP3TLJQ%3D%3D&trackingId=goWPAzU348g9PFfN1sxxFQ%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/senior-angular-front-end-engineer-at-in-the-pocket-4404724599?position=2&pageNum=0&refId=8%2Br4EY5JbFzXoDvE7ov4hA%3D%3D&trackingId=7ly%2FEXXqLCgg5EvFZ7XTTA%3D%3D",
       "source": "linkedin",
       "description": ""
     },
     {
-      "id": "4493874594",
-      "company": "Extia",
-      "title": "Senior Frontend Developer",
-      "location": "Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-frontend-developer-at-extia-4493874594?position=10&pageNum=13&refId=8rXumXVweb4%2BsFSkTbnMPA%3D%3D&trackingId=jE1uOw0xFe%2BhXMIUVXEkLA%3D%3D",
-      "source": "linkedin",
-      "description": ""
-    },
-    {
-      "id": "4500232974",
+      "id": "4501378488",
       "company": "Ascendion",
       "title": "Senior Frontend Engineer",
       "location": "Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-frontend-engineer-at-ascendion-4500232974?position=6&pageNum=16&refId=mQaoXxcCN67QwQSwcrOiWA%3D%3D&trackingId=ULB1dnYoxezFXF9g9R6%2FsA%3D%3D",
-      "source": "linkedin",
-      "description": ""
-    },
-    {
-      "id": "4494532934",
-      "company": "Ding",
-      "title": "Senior Frontend Engineer",
-      "location": "Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-frontend-engineer-at-ding-4494532934?position=10&pageNum=8&refId=gjnBKVig0zoo96IbEmqbJg%3D%3D&trackingId=%2FOCGHfz6MS1vG4AWlHDAgw%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/senior-frontend-engineer-at-ascendion-4501378488?position=1&pageNum=1&refId=xYFjG7tAN7BlpN4%2Fx8O7pA%3D%3D&trackingId=VCqgXxA%2FaM%2FW%2BVAfG7%2B9%2Bw%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -688,7 +553,7 @@
       "company": "Legion Technologies",
       "title": "Senior Frontend Engineer",
       "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-frontend-engineer-at-legion-technologies-4472633444?position=9&pageNum=0&refId=K35IBunHV8djonVUP3TLJQ%3D%3D&trackingId=wE8cL2leA1BTq%2BkqolKFEA%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/senior-frontend-engineer-at-legion-technologies-4472633444?position=9&pageNum=0&refId=8%2Br4EY5JbFzXoDvE7ov4hA%3D%3D&trackingId=6bda6cNwFN0bpcPtfKHvPw%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -697,16 +562,7 @@
       "company": "Postis",
       "title": "Senior Frontend Engineer",
       "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-frontend-engineer-at-postis-4450795698?position=6&pageNum=0&refId=K35IBunHV8djonVUP3TLJQ%3D%3D&trackingId=cfQxbSjNrQsihRhhz0Cn7Q%3D%3D",
-      "source": "linkedin",
-      "description": ""
-    },
-    {
-      "id": "4498581668",
-      "company": "Hipo.ro",
-      "title": "Senior Frontend Engineer (m/f/d)",
-      "location": "Ilfov, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-frontend-engineer-m-f-d-at-hipo-ro-4498581668?position=9&pageNum=13&refId=8rXumXVweb4%2BsFSkTbnMPA%3D%3D&trackingId=yBiFoKTxd6tP20uHJE9Rjw%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/senior-frontend-engineer-at-postis-4450795698?position=6&pageNum=0&refId=8%2Br4EY5JbFzXoDvE7ov4hA%3D%3D&trackingId=gF7BJQSTLxD%2F497csj5C3g%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -715,97 +571,7 @@
       "company": "GlobalLogic",
       "title": "Senior Full Stack (.Net/Angular) engineer IRC303606",
       "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-full-stack-net-angular-engineer-irc303606-at-globallogic-4483660938?position=3&pageNum=1&refId=6TkQaM7CQCssVwxavDQ2pA%3D%3D&trackingId=yeK5mAycwGLC0R1kWEH4Rw%3D%3D",
-      "source": "linkedin",
-      "description": ""
-    },
-    {
-      "id": "4498541871",
-      "company": "Luxoft",
-      "title": "Senior Full-Stack Developer (Java & Angular)",
-      "location": "Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-full-stack-developer-java-angular-at-luxoft-4498541871?position=10&pageNum=10&refId=NY9dkw6Jk4aH3FHb2MUZUA%3D%3D&trackingId=1L2aI%2B9Sr8nhYI2E3l7zmA%3D%3D",
-      "source": "linkedin",
-      "description": ""
-    },
-    {
-      "id": "4492433731",
-      "company": "Luxoft",
-      "title": "Senior Full-Stack Developer (Java&Angular)",
-      "location": "Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-full-stack-developer-java-angular-at-luxoft-4492433731?position=7&pageNum=11&refId=xJtUJgEluYganK5D15p4VQ%3D%3D&trackingId=5M2zo4rj%2Fc4gCEni%2FoJV0g%3D%3D",
-      "source": "linkedin",
-      "description": ""
-    },
-    {
-      "id": "4492433736",
-      "company": "Luxoft",
-      "title": "Senior Full-Stack Developer (Java&Angular)",
-      "location": "Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-full-stack-developer-java-angular-at-luxoft-4492433736?position=5&pageNum=11&refId=xJtUJgEluYganK5D15p4VQ%3D%3D&trackingId=k6dkArv6EPPRT43GY8HTIw%3D%3D",
-      "source": "linkedin",
-      "description": ""
-    },
-    {
-      "id": "4492938008",
-      "company": "Luxoft",
-      "title": "Senior Full-Stack Developer (Java&Angular)",
-      "location": "Bucharest Metropolitan Area",
-      "href": "https://ro.linkedin.com/jobs/view/senior-full-stack-developer-java-angular-at-luxoft-4492938008?position=9&pageNum=11&refId=xJtUJgEluYganK5D15p4VQ%3D%3D&trackingId=gBIwIStUUrVjMpurDRn23g%3D%3D",
-      "source": "linkedin",
-      "description": ""
-    },
-    {
-      "id": "4493627299",
-      "company": "Luxoft",
-      "title": "Senior Full-Stack Developer (Java&Angular)",
-      "location": "Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-full-stack-developer-java-angular-at-luxoft-4493627299?position=8&pageNum=11&refId=xJtUJgEluYganK5D15p4VQ%3D%3D&trackingId=1c%2BqEDtjB%2B%2Fa0VeAXwLeaw%3D%3D",
-      "source": "linkedin",
-      "description": ""
-    },
-    {
-      "id": "4493631273",
-      "company": "Luxoft",
-      "title": "Senior Full-Stack Developer (Java&Angular)",
-      "location": "Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-full-stack-developer-java-angular-at-luxoft-4493631273?position=6&pageNum=11&refId=xJtUJgEluYganK5D15p4VQ%3D%3D&trackingId=mRgVFE7ztl7o%2Fangvwp1uw%3D%3D",
-      "source": "linkedin",
-      "description": ""
-    },
-    {
-      "id": "4495282001",
-      "company": "Luxoft",
-      "title": "Senior Full-Stack Developer (Java&Angular)",
-      "location": "Bucharest Metropolitan Area",
-      "href": "https://ro.linkedin.com/jobs/view/senior-full-stack-developer-java-angular-at-luxoft-4495282001?position=10&pageNum=11&refId=xJtUJgEluYganK5D15p4VQ%3D%3D&trackingId=arPHbjlFt23opz4VVWhU4g%3D%3D",
-      "source": "linkedin",
-      "description": ""
-    },
-    {
-      "id": "4498520832",
-      "company": "Luxoft",
-      "title": "Senior Full-Stack Developer (Java&Angular)",
-      "location": "Bucharest Metropolitan Area",
-      "href": "https://ro.linkedin.com/jobs/view/senior-full-stack-developer-java-angular-at-luxoft-4498520832?position=1&pageNum=11&refId=xJtUJgEluYganK5D15p4VQ%3D%3D&trackingId=CSGADdlBDV2%2FpOVWAG4WtA%3D%3D",
-      "source": "linkedin",
-      "description": ""
-    },
-    {
-      "id": "4498554059",
-      "company": "Luxoft",
-      "title": "Senior Full-Stack Developer (Java&Angular)",
-      "location": "Bucharest Metropolitan Area",
-      "href": "https://ro.linkedin.com/jobs/view/senior-full-stack-developer-java-angular-at-luxoft-4498554059?position=4&pageNum=11&refId=xJtUJgEluYganK5D15p4VQ%3D%3D&trackingId=7oqh%2BQyzDccVK3Gb78OSvg%3D%3D",
-      "source": "linkedin",
-      "description": ""
-    },
-    {
-      "id": "4499824521",
-      "company": "Luxoft",
-      "title": "Senior Full-Stack Developer (Java&Angular)",
-      "location": "Bucharest Metropolitan Area",
-      "href": "https://ro.linkedin.com/jobs/view/senior-full-stack-developer-java-angular-at-luxoft-4499824521?position=2&pageNum=11&refId=xJtUJgEluYganK5D15p4VQ%3D%3D&trackingId=sot7EEQ3ICUDk90hBE3NLA%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/senior-full-stack-net-angular-engineer-irc303606-at-globallogic-4483660938?position=4&pageNum=1&refId=xYFjG7tAN7BlpN4%2Fx8O7pA%3D%3D&trackingId=3PtDYAURmw2zdYQvAou0Uw%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -814,7 +580,7 @@
       "company": "NTT DATA Europe & Latam",
       "title": "Senior Full-Stack Engineer (ReactJS or Angular)",
       "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-full-stack-engineer-reactjs-or-angular-at-ntt-data-europe-latam-4470151712?position=2&pageNum=3&refId=Mn33Ynk44QgZhqVTWmeCxQ%3D%3D&trackingId=pH6%2FsFT%2BfTDb%2FGcIloTInw%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/senior-full-stack-engineer-reactjs-or-angular-at-ntt-data-europe-latam-4470151712?position=1&pageNum=3&refId=pkVUmk%2Bejn0zCMjVlk%2B3EA%3D%3D&trackingId=QjaCSpfIpAUjzMc3ZqDwsA%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -823,34 +589,7 @@
       "company": "Luxoft",
       "title": "Senior Fullstack Developer (Java & Angular)",
       "location": "Bucharest Metropolitan Area",
-      "href": "https://ro.linkedin.com/jobs/view/senior-fullstack-developer-java-angular-at-luxoft-4448864079?position=5&pageNum=2&refId=bmO%2FGp%2BW0Rg%2FvDEfwozohw%3D%3D&trackingId=ggqcR6%2FH8Ee%2FC%2BMeZqT1Hw%3D%3D",
-      "source": "linkedin",
-      "description": ""
-    },
-    {
-      "id": "4465077320",
-      "company": "Luxoft",
-      "title": "Senior Fullstack Developer (Java & Angular)",
-      "location": "Bucharest Metropolitan Area",
-      "href": "https://ro.linkedin.com/jobs/view/senior-fullstack-developer-java-angular-at-luxoft-4465077320?position=7&pageNum=16&refId=mQaoXxcCN67QwQSwcrOiWA%3D%3D&trackingId=5Y8mdD9HAzOzLHv6fJDyAg%3D%3D",
-      "source": "linkedin",
-      "description": ""
-    },
-    {
-      "id": "4494148160",
-      "company": "Luxoft",
-      "title": "Senior Java Full Stack Developer | Java | Spring Boot | Angular",
-      "location": "Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-java-full-stack-developer-java-spring-boot-angular-at-luxoft-4494148160?position=9&pageNum=12&refId=c36N3G6O7nNDzZcocStaYw%3D%3D&trackingId=xJAUbzozSoTC0wBxcxr1hg%3D%3D",
-      "source": "linkedin",
-      "description": ""
-    },
-    {
-      "id": "4487241072",
-      "company": "Luxoft",
-      "title": "Senior Java Full Stack Engineer | Angular, Spring Boot & Workflow Engine",
-      "location": "Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-java-full-stack-engineer-angular-spring-boot-workflow-engine-at-luxoft-4487241072?position=9&pageNum=10&refId=NY9dkw6Jk4aH3FHb2MUZUA%3D%3D&trackingId=ibDmQxWYIl3Sh9g5feSpxw%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/senior-fullstack-developer-java-angular-at-luxoft-4448864079?position=5&pageNum=2&refId=fDeCwCsr%2BZ6vxQBd19tyzA%3D%3D&trackingId=rfVMIcUO%2BvjCQyakhLhZ8w%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -859,7 +598,7 @@
       "company": "Dev.Pro",
       "title": "Senior Software Engineer (Angular, TypeScript, Node.js) - OP02343",
       "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-software-engineer-angular-typescript-node-js-op02343-at-dev-pro-4495292668?position=5&pageNum=3&refId=Mn33Ynk44QgZhqVTWmeCxQ%3D%3D&trackingId=jR1D5PC8qWCpp39OnG%2BInQ%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/senior-software-engineer-angular-typescript-node-js-op02343-at-dev-pro-4495292668?position=10&pageNum=0&refId=8%2Br4EY5JbFzXoDvE7ov4hA%3D%3D&trackingId=3GMtnZWHmRsR69js%2Bvh3UQ%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -868,30 +607,12 @@
       "company": "LSEG",
       "title": "Software Engineer (Full-Stack Angular)",
       "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/software-engineer-full-stack-angular-at-lseg-4494360812?position=7&pageNum=0&refId=K35IBunHV8djonVUP3TLJQ%3D%3D&trackingId=kNezHPeIp3BLnaGGc1JF8w%3D%3D",
-      "source": "linkedin",
-      "description": ""
-    },
-    {
-      "id": "4498690937",
-      "company": "Corsearch",
-      "title": "Staff Frontend Engineer",
-      "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/staff-frontend-engineer-at-corsearch-4498690937?position=10&pageNum=7&refId=K4PuhOyrJ6Zngi8cVCeyvQ%3D%3D&trackingId=eZTzyyIgcR2Saka66y2n6A%3D%3D",
-      "source": "linkedin",
-      "description": ""
-    },
-    {
-      "id": "4481488072",
-      "company": "NTT DATA Europe & Latam",
-      "title": "Technical Manager (NodeJS & Angular)",
-      "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/technical-manager-nodejs-angular-at-ntt-data-europe-latam-4481488072?position=6&pageNum=14&refId=85xRPSb40GSgmko%2BCizAHA%3D%3D&trackingId=biaB9YETHmvQrdUWcgewbA%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/software-engineer-full-stack-angular-at-lseg-4494360812?position=7&pageNum=0&refId=8%2Br4EY5JbFzXoDvE7ov4hA%3D%3D&trackingId=PpjN4FyKT02droR79Erqpg%3D%3D",
       "source": "linkedin",
       "description": ""
     }
   ],
-  "scraped_at": "2026-12-13T17:48:42+00:00",
+  "scraped_at": "2026-12-14T19:20:55+00:00",
   "query": {
     "title": "Angular developer",
     "city": "Bucharest"

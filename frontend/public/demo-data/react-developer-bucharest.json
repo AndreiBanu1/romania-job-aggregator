@@ -1,8 +1,7 @@
 {
-  "total_jobs_found": 52,
+  "total_jobs_found": 43,
   "sources_summary": {
-    "bestjobs": 42,
-    "linkedin": 10
+    "bestjobs": 43
   },
   "failed_sources": [
     "ejobs"
@@ -180,11 +179,11 @@
       "description": ""
     },
     {
-      "id": "52077947",
-      "company": "Prezentare Uni",
-      "title": "Junior Frontend Developer (internship)",
-      "location": "Bucharest",
-      "href": "https://www.bestjobs.eu/locuri-de-munca/junior-frontend-developer-internship/52077947",
+      "id": "52082295",
+      "company": "3 Oaks Gaming",
+      "title": "JavaScript Game Developer (Pixi.js)",
+      "location": "Remote",
+      "href": "https://www.bestjobs.eu/locuri-de-munca/javascript-game-developer-pixi-js/52082295",
       "source": "bestjobs",
       "description": ""
     },
@@ -333,6 +332,15 @@
       "description": ""
     },
     {
+      "id": "52082296",
+      "company": "WorkMotion",
+      "title": "Software Engineer, Full-stack (React / TypeScript + Java)",
+      "location": "Remote",
+      "href": "https://www.bestjobs.eu/locuri-de-munca/software-engineer-full-stack-react-typescript-java/52082296",
+      "source": "bestjobs",
+      "description": ""
+    },
+    {
       "id": "52078890",
       "company": "Corsearch",
       "title": "Staff Frontend Engineer",
@@ -385,99 +393,9 @@
       "href": "https://www.bestjobs.eu/locuri-de-munca/web-developer-php-19/52025246",
       "source": "bestjobs",
       "description": ""
-    },
-    {
-      "id": "4488011774",
-      "company": "Software Mind",
-      "title": "Front-end Software Engineer (React/TypeScript)",
-      "location": "Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/front-end-software-engineer-react-typescript-at-software-mind-4488011774?position=1&pageNum=0&refId=RYN6z84QJfkJPunpCNXReg%3D%3D&trackingId=7R3pj03KY1A5KrgEhpQHMg%3D%3D",
-      "source": "linkedin",
-      "description": "Company Description\nSoftware Mind develops solutions that make an impact for companies around the globe. Tech giants & unicorns, transformative projects, emerging technologies, and limitless opportunities – these are a few words that describe an average day for us. Building cross-functional engineering teams that take ownership and crave more means we’re always on the lookout for talented people who bring passion and creativity to every project. Our culture embraces openness, acts with respect, shows grit & guts, and combines delivering results with enjoyment.\nJob Description\nProject – the aim you’ll have\nOur client is a gaming company established to reform the national gaming system. Operating under the principle of exclusivity, its mission is to provide games responsibly, mitigate gambling-related risks, and ensure player protection while preventing fraud.\nThe company offers a wide range of games divided into three main categories: Lucky Games, Casino Games, and Betting Games. It emphasizes operating responsibly and contributing to a safe and secure gaming environment.\nRole – How You’ll Contribute\nDesign, develop, and maintain modern frontend applications using JavaScript, TypeScript, and React.\nBuild user-friendly, responsive, and accessible web services for consumer customers.\nDevelop reusable and maintainable frontend components, following clean code principles and engineering best practices.\nImplement state management and data-fetching solutions using Zustand and React Query / TanStack Query.\nIntegrate frontend applications with backend services using GraphQL.\nContribute to improving application performance, usability, and overall user experience.\nSupport internationalization and localization of web applications using i18next.\nParticipate in A/B testing activities to evaluate and improve user experience.\nWrite and maintain automated tests to ensure code quality and application reliability.\nCollaborate with cross-functional teams throughout the software development lifecycle.\nQualifications\nExpectations – the experience you need\nAt least 3 years of full-time professional experience in web frontend development using JavaScript/TypeScript, HTML, and CSS.\nAt least 4 years of professional experience with TypeScript.\nAt least 2 years of professional experience with React.\nAt least 1 year of experience developing web services for consumer customers.\nExperience developing accessible web services and working with A/B testing.\nExperience with Remeda, Zustand, GraphQL, React Query / TanStack Query, and i18next.\nExperience with Node.js, GitLab, and pnpm.\nExperience with Jest / Vitest and Cypress.\nAdditional Skills – The Edge You Have\nExperience designing scalable and maintainable frontend architectures.\nExperience optimizing web application performance and accessibility.\nFamiliarity with modern frontend development practices and tools.\nExperience working in cross-functional Agile teams.\nAdditional Information\nRole at: Software Mind Romania\nWhat We Offer\nFlexible and remote cooperation options\nInternational projects with leading global clients\nTravels related to international projects\nNon-corporate atmosphere\nInternal & external training\nWell-being initiatives\n#WORLD"
-    },
-    {
-      "id": "4497421117",
-      "company": "VOIS",
-      "title": "Frontend Software Engineer",
-      "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/frontend-software-engineer-at-vois-4497421117?position=4&pageNum=0&refId=RYN6z84QJfkJPunpCNXReg%3D%3D&trackingId=g6HvvW5EfG5ApCab7yhuBQ%3D%3D",
-      "source": "linkedin",
-      "description": "Who We Are\nVOIS (Vodafone Intelligent Solutions) is a strategic arm of Vodafone Group Plc, creating value for customers by delivering intelligent solutions through Talent, Technology & Transformation.\nAs the largest shared services organisation in the global telco industry with 30,000 FTE, our portfolio of next-generation solutions and services are designed in partnership with customers across Vodafone Group, local markets, and partner markets to simplify and drive growth. With our strategic partner Accenture, we work alongside our Vodafone customers, other Telco and tech companies to drive transformation, meet the challenges of our industry and ensure we stay relevant and resilient. This partnership is a unique, industry-first model which brings together the best of in-house and 3rd party capability.\nWe work with customers across 28 countries from 10 VOIS locations: Albania, Egypt, Hungary, India, Romania, Spain, Turkey, UK, Germany, Ireland, and with a network of teams in Czech Republic, Italy, Greece, and Portugal.\n#VOIS #BeUnrivalled #CreateTheFuture\nAbout This Role\nWe are seeking a skilled Senior Frontend Software Developer to design, build, and optimise scalable web applications within VOIS Technology. This role focuses on delivering high-quality, maintainable code, enhancing performance, and collaborating across distributed teams to develop and support modern digital products.\nWhat You’ll Do\nDevelop well-structured, maintainable, and documented code aligned with organisational standards\nDocument system enhancements, technical changes, and improvements clearly\nCollaborate effectively with distributed teams across multiple countries and time zones\nContribute to multiple projects simultaneously, ensuring seamless team integration\nProvide accurate effort and time estimates for implementing technical specifications\nWho You Are\nExtensive experience (5+ years) in frontend development using JavaScript, TypeScript, React, and modern web technologies (HTML5, CSS3, responsive design)\nProven ability to build scalable web applications using React.js and TypeScript for large user bases\nStrong understanding of state management, component architecture, and API integration (RESTful/GraphQL)\nExperience improving performance through optimisation techniques such as code-splitting\nSkilled in translating design assets (e.g., Figma) into responsive and accessible user interfaces, including reusable component libraries\nExperience with testing frameworks such as Jest and Cypress to enhance product quality\nFamiliarity with frameworks and tools such as Next.js, Vue.js, Tailwind CSS, Webpack, Vite, npm/yarn, and version control systems (Git)\nAbility to modernise legacy systems using React hooks and TypeScript for improved maintainability\nStrong knowledge of the software development lifecycle, including development, testing, integration, and deployment\nNot a perfect fit?\nConcerned you may not meet every requirement? Vodafone is committed to creating an inclusive workplace where everyone can thrive. If you are excited about this role but your experience does not align exactly with every aspect of the job description, you are encouraged to apply. You may be the right candidate for this or another opportunity, and the recruitment team will support you in exploring where your skills fit best.\nWhat's In It For You\nHybrid way of working: 2 days per week/ 8 per month\nMedical and dental services\nLife and hospitalization insurance\nDedicated employee phone subscription\nTake control of your benefits and choose any of the below options: meal tickets/private pension/vacation vouchers/cultural vouchers within the budget\nSpecial discounts for gyms and retailers\nAnnual Company Bonus\nOngoing Education – we continuously invest in you to ensure you have everything needed to excel on the job and enhance your skills\nYou get to work with tried and trusted web-technology\nWe let you write your own story by planning vacations: go for a trip, experience new things, have fun and enjoy your 23 days off\nSpecial Paternal Program - 4 months of paid paternity leave\nWhat Skills You Will Learn\nAdvanced performance optimisation techniques for enterprise-level web applications\nBuilding scalable and reusable frontend architectures\nStrengthening expertise in modern frameworks such as React, Next.js, and Vue.js\nEnhancing testing strategies and automation practices\nCross-team collaboration in distributed, global development environments\nVOIS Equal Opportunity Employer Commitment\nVodafone recognises and celebrates the value of diversity in building a workforce that reflects the customers and communities it serves. No form of discrimination is tolerated. This includes, but is not limited to, discrimination based on race, colour, age, veteran status, gender identity, gender expression, sexual orientation, pregnancy, maternity or parental status, ethnicity, disability, religion or belief, political affiliation, trade union membership, nationality, citizenship, indigenous status, medical condition, HIV status, neurodiversity, social origin, cultural background, marital or civil partnership status, or socio-economic background.\nJoin Us\nAt Vodafone, we’re working hard to build a better future. A more connected, inclusive and sustainable world. As a dynamic global community, it's our human spirit, together with technology, that empowers us to achieve this.\nWe challenge and innovate in order to connect people, businesses, and communities across the world. Delighting our customers and earning their loyalty drive us, and we experiment, learn fast and get it done, together.\nWith us, you can truly be yourself and belong, share inspiration, embrace new opportunities, thrive, and make a real difference.\nAlert\nApply for Vodafone jobs only through the official Vodafone Careers website to avoid job scams and fraud.\n#JDEnhancedByTARA\nFollow us on social media\nLinkedIn: VOIS LinkedIn\nFacebook: VOIS Facebook\nInstagram: VOIS Instagram"
-    },
-    {
-      "id": "4500438745",
-      "company": "Deutsche Bank",
-      "title": "Frontend Software Engineer (f/m/x)",
-      "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/frontend-software-engineer-f-m-x-at-deutsche-bank-4500438745?position=3&pageNum=0&refId=RYN6z84QJfkJPunpCNXReg%3D%3D&trackingId=U05OItVUbEaCejzsuCWg2g%3D%3D",
-      "source": "linkedin",
-      "description": "Position Overview\nDB Global Technology is Deutsche Bank’s technology center in Central and Eastern Europe. Opened in January 2014, the Bucharest office is constantly expanding.\nThe team is made up of enthusiastic professionals that work in an international environment, learning new technologies as part of Deutsche Banks’ businesses.\nChanging the Bank is a challenging endeavor that we tackle every day and enjoy our success when our efforts fundamentally change how Deutsche Bank works.\nPrivate Bank (PB), operating through two distinct business units of Private Bank Germany (PBG) and the International Private Bank (IPB), covers private, wealth and commercial clients across more than 60 countries.\nPBG is Germany’s leading retail bank with two highly complementary brands, Deutsche Bank and Postbank, serving approximately 19 million clients. We target clients who are seeking advisory solutions with Deutsche Bank offerings and those looking for convenience through the Postbank offerings. In cooperation with Deutsche Post DHL AG, we also offer postal and parcel services in the Postbank branches.\nIPB is an international Private Bank with a diversified business mix. Our core scalable business is in continental Europe, but we also have a profitable and fast-growing presence in Asia and the Middle East and we operate one of the leading UHNW franchises in the United States. Under IPB’s Personal Banking segment, we serve around three million clients, primarily in Italy and Spain.\nPrivate Bank’s combined revenues are €8.2bn (FY 2021). Collectively the business units have €553bn assets under management and a €254bn loan book.\nWhat will you do:\nWork independently and suggest architecture and design improvements to existing implementations;\nCollaborate with our engineering team across all stages of the product lifecycle;\nWork on an Agile team with a modern CI/CD environment;\nUnderstand and apply software design concepts like security, availability, and scalability;\nCreate clean, modern, and testable code with good documentations;\nWrite unit and integration tests and integrate them into the automated development pipeline;\nProvide accurate estimates of development time and aid in implementing business requirements for project;\nMentor and support junior team members through code review, pair programming, and collaboration;\nCollaborate with business analysts, users, and UI designers to jointly develop effective solutions;\nVoracious learner. You’re quick to share tips and tools you’ve picked up and you’re open to learning new things from your co-workers;\nRequirements:\n5+ years of frontend development experience;\nIn-depth knowledge of the development of web-based user interfaces with React.js, Javascript, and Typescript;\nPractical knowledge of REST endpoints and APIs;\nDemonstrate a passion for building high-quality software;\nExperience with Google Cloud would be a plus;\nBe a proactive communicator who enjoys working closely with creative and technical peers;\nWork in a dynamic Agile/Scrum-based environment.\nProven ability to leverage AI tools to enhance productivity, optimise workflows to solve business problems, while applying critical judgment to ensure responsible and ethical use of data and AI outputs.\nWell-being & Benefits\nEmotionally and mentally balanced:\nWe support you in dealing with life crises, maintaining stability through illness, and maintaining good mental health.\nEmpowering managers who value your ideas and decisions. Show your positive attitude, determination, and open-mindedness.\nA professional, passionate, and fun workplace.\nA modern office with fun and relaxing areas to boost creativity.\nContinuous learning culture with coaching and support from team experts.\nA culture where you can openly speak about mental health.\nPhysically thriving:\nWe support you in managing your physical health by taking appropriate preventive measures and providing a workplace that helps you thrive. For example, Private healthcare and life insurance with premium benefits for you and discounts for your loved ones, healthier ways of working and check-ups.\nSocially connected:\nWe strongly believe in collaboration, inclusion and feeling connected to open up new perspectives and strengthen our self-confidence and well-being.\n24 days holiday, loyalty days, and bank holidays (including weekdays for weekend bank holidays).\nHybrid working model with 40% remote work.\nOptions for flexible working hours.\nEnjoy retailer discounts, cultural and CSR activities, workshops, and more.\nFinancially secure:\nWe support you in meeting personal financial goals during your active career and for the future.\nCompetitive income, performance-based promotions, and a sense of purpose.\nMeal vouchers, bonuses for referrals\nInterested in more: discover what our employees value in the Well-being & Benefits hub !\nWe strive for a culture in which we are empowered to excel together every day. This includes acting responsibly, thinking commercially, taking initiative and working collaboratively.\nTogether we share and celebrate the successes of our people. Together we are Deutsche Bank Group.\nWe welcome applications from all people and promote a positive, fair and inclusive work environment."
-    },
-    {
-      "id": "4500026850",
-      "company": "Software Mind",
-      "title": "Senior Front-end Software Engineer (React)",
-      "location": "Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-front-end-software-engineer-react-at-software-mind-4500026850?position=2&pageNum=0&refId=RYN6z84QJfkJPunpCNXReg%3D%3D&trackingId=Mh3e0qGyXG2cjF0Nmd3Ecg%3D%3D",
-      "source": "linkedin",
-      "description": ""
-    },
-    {
-      "id": "4493874594",
-      "company": "Extia",
-      "title": "Senior Frontend Developer",
-      "location": "Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-frontend-developer-at-extia-4493874594?position=10&pageNum=0&refId=RYN6z84QJfkJPunpCNXReg%3D%3D&trackingId=t8Oz0LI5OuWqvGWCVKXJZg%3D%3D",
-      "source": "linkedin",
-      "description": "📣 Are you a senior Front-End Developer passionate about Design Systems, UI craft, and bridging the gap between design and engineering at enterprise scale?\nIf you enjoy building accessible component libraries with React and TypeScript, working with design tokens, and empowering hundreds of designers and thousands of developers, this role is for you.\nOur philosophy is “First who, then what.”\n📍 This role is\nhybrid\n(3 days/week on-site in Bucharest).\n🚀 First who?\n8+ years of front-end development experience, including 2–3 years working within a dedicated Design System team.\nStrong expertise in React, TypeScript/JavaScript, HTML, and modern CSS (pre/post-processors are a plus).\nProven experience building and maintaining scalable UI component libraries and translating Figma designs into production code (Penpot is a plus).\nSolid hands-on experience implementing WCAG 2.1 AA accessibility standards and working with design tokens for multi-brand theming.\nStrong UI culture and eye for visual detail, paired with the ability to structure, rationalize, and document code for wide adoption.\nCollaborative mindset with experience facilitating workshops and working closely with designers and multidisciplinary contributors.\nFluent in English (minimum C1 level); professional proficiency in French is a plus.\n🚀 Then what?\nYou’ll help drive the evolution and transformation of a core enterprise digital Design System adopted by 300+ designers and 2,000+ developers.\nYou’ll operate within a lean central product team (in Agile-Kanban) while collaborating with a broader guild of 30+ contributors across the organization.\nYou’ll act as a technical reference for UI quality, accessibility, and scalable component architecture across web and desktop technologies.\n📌 Your mission\nDesign, develop, evolve, and maintain reusable, high-quality UI components in React and TypeScript\nImplement and advance design token architectures to support theming and a single source of truth between design and code\nEnsure all components and patterns meet at least WCAG 2.1 AA accessibility and visual consistency standards\nTranslate complex Figma libraries, variants, and guidelines into clean, well-documented implementation packages\nCollaborate with designers, stakeholders, and the contributor guild to align on patterns and drive system adoption\nStructure, rationalize, and maintain comprehensive technical documentation for engineering teams across the organization\n⚙️ Your toolbox\nTechnical Skills\nReact & TypeScript / JavaScript\nHTML5 & Modern CSS (pre/post-processors - plus)\nDesign Systems & Component Library Architecture\nDesign Tokens & Multi-Theme Systems\nAccessibility Standards (WCAG 2.1 AA minimum)\nFigma (design-to-code workflows; Penpot - plus)\nCollaborative IDE environments & Agile / Kanban workflows\nUX Design Methodologies (user research, usability testing) - plus\nGeneral Skills\nSharp eye for UI detail, visual consistency, and code quality\nSystemic, structured approach to documentation and scalability\nInspiring, flexible technical leadership and community-building mindset\nAutonomous, curious, and comfortable navigating evolving product contexts\nStrong communication across multidisciplinary design and engineering teams\nEnglish C1 minimum (mandatory); French - plus\n🚀 Do you recognize yourself in the\nFirst who\nand see yourself thriving in the\nThen what?\n👉 Apply now and let’s talk."
-    },
-    {
-      "id": "4501378488",
-      "company": "Ascendion",
-      "title": "Senior Frontend Engineer",
-      "location": "Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-frontend-engineer-at-ascendion-4501378488?position=7&pageNum=0&refId=RYN6z84QJfkJPunpCNXReg%3D%3D&trackingId=Dk0DYcgpAZkVMqUGDTpuSA%3D%3D",
-      "source": "linkedin",
-      "description": ""
-    },
-    {
-      "id": "4494532934",
-      "company": "Ding",
-      "title": "Senior Frontend Engineer",
-      "location": "Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-frontend-engineer-at-ding-4494532934?position=5&pageNum=0&refId=RYN6z84QJfkJPunpCNXReg%3D%3D&trackingId=Ko4pgLFU9r7EkVeA5V3Ckw%3D%3D",
-      "source": "linkedin",
-      "description": ""
-    },
-    {
-      "id": "4493840847",
-      "company": "Trading 212",
-      "title": "Senior Frontend Engineer",
-      "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-frontend-engineer-at-trading-212-4493840847?position=8&pageNum=0&refId=RYN6z84QJfkJPunpCNXReg%3D%3D&trackingId=CCQzsmAXFkQ%2BwapJ8K150A%3D%3D",
-      "source": "linkedin",
-      "description": ""
-    },
-    {
-      "id": "4496476472",
-      "company": "In The Pocket",
-      "title": "Senior React Front-End Engineer",
-      "location": "Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-react-front-end-engineer-at-in-the-pocket-4496476472?position=9&pageNum=0&refId=RYN6z84QJfkJPunpCNXReg%3D%3D&trackingId=MK1S2QNCuDF%2BcukXo7%2BWuA%3D%3D",
-      "source": "linkedin",
-      "description": ""
-    },
-    {
-      "id": "4498690937",
-      "company": "Corsearch",
-      "title": "Staff Frontend Engineer",
-      "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/staff-frontend-engineer-at-corsearch-4498690937?position=6&pageNum=0&refId=RYN6z84QJfkJPunpCNXReg%3D%3D&trackingId=vUxqagEhr7vv%2FwPgnrNWxg%3D%3D",
-      "source": "linkedin",
-      "description": ""
     }
   ],
-  "scraped_at": "2026-12-13T17:48:42+00:00",
+  "scraped_at": "2026-12-14T19:20:55+00:00",
   "query": {
     "title": "React developer",
     "city": "Bucharest"
