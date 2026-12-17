@@ -1,226 +1,172 @@
 {
-  "total_jobs_found": 44,
+  "total_jobs_found": 67,
   "sources_summary": {
-    "bestjobs": 17,
-    "linkedin": 27
+    "linkedin": 67
   },
   "failed_sources": [
+    "bestjobs",
     "ejobs"
   ],
   "jobs": [
     {
-      "id": "52076278",
-      "company": "Poland and Central-Eastern Europe",
-      "title": "Full stack engineer - React, Kotlin, Python - Remote",
-      "location": "Remote",
-      "href": "https://www.bestjobs.eu/locuri-de-munca/full-stack-engineer-react-kotlin-python-remote/52076278",
-      "source": "bestjobs",
-      "description": ""
+      "id": "4476635173",
+      "company": "NTT DATA Europe & Latam",
+      "title": "AI Engineer (Python)",
+      "location": "Bucharest, Bucharest, Romania",
+      "href": "https://ro.linkedin.com/jobs/view/ai-engineer-python-at-ntt-data-europe-latam-4476635173?position=2&pageNum=4&refId=8o2Hq1%2BfTJxhWLZ5RRrcxw%3D%3D&trackingId=o7O29MCcNCP%2BA8jRuDYKlA%3D%3D",
+      "source": "linkedin",
+      "description": "Who We Are\nWe are looking for Artificial Intelligence Engineering Experts to lead the design, industrialization, and continuous improvement of production AI capabilities for our platform. The role will provide deep hands-on expertise across machine learning, generative AI, data and model pipelines, evaluation, deployment, MLOps or LLMOps, observability, security, and operational reliability.\nThe experts will work with Product, Architecture, Data, Engineering, Cybersecurity, Compliance, Quality Assurance, DevOps, and business stakeholders to identify viable use cases and convert experimentation into governed, measurable, maintainable services. They will establish technical standards, challenge weak assumptions, manage AI-specific risks, and mentor teams in sound engineering and scientific practices.\nWhat You'll Be Doing\nAssess proposed AI use cases for technical feasibility, data readiness, expected value, operational constraints, risk, and appropriate build, buy, or reuse options\nDefine AI engineering reference architectures, reusable components, lifecycle standards, guardrails, and decision criteria for machine-learning and generative-AI solutions\nLead solution design across data preparation, feature or context engineering, model selection, experimentation, training or fine-tuning, evaluation, serving, integration, and monitoring\nDevelop and optimize production AI components, including predictive models, retrieval pipelines, embeddings, vector search, generative workflows, tool use, and agentic orchestration where justified\nEstablish reproducible experimentation, source control, dataset and model versioning, metadata capture, benchmark management, and clear promotion criteria\nDesign and implement MLOps or LLMOps pipelines for automated testing, packaging, security checks, deployment, rollback, model or prompt promotion, and environment consistency\nCreate rigorous evaluation frameworks covering task performance, robustness, groundedness, hallucination, safety, bias, explainability, latency, scalability, and cost as applicable\nDefine production monitoring for model and data quality, drift, usage, errors, safety events, service performance, resource consumption, and business outcomes\nApply security, privacy, responsible-AI, and regulatory-by-design controls, including data minimization, access control, provenance, human oversight, misuse prevention, and auditable records\nLead technical reviews, proofs of value, architecture decisions, technology assessments, and root-cause analyses for material AI incidents or performance degradation\nCollaborate with application engineers to expose AI capabilities through reliable APIs, services, event flows, and user experiences with appropriate fallback behavior\nDocument data assumptions, model choices, experiments, limitations, evaluation evidence, dependencies, operational procedures, risks, and technical decisions\nMentor AI, data, and software engineers, promote knowledge sharing, and raise engineering maturity across delivery teams\nTrack relevant AI engineering developments and recommend adoption only when evidence demonstrates value, feasibility, and acceptable risk\nWhat You'll Bring Along\nDeep knowledge of machine-learning engineering, model development lifecycles, statistics, supervised and unsupervised learning, deep learning, and production inference\nStrong hands-on Python experience and familiarity with frameworks such as scikit-learn, PyTorch, TensorFlow, Hugging Face, or equivalent technologies\nAdvanced understanding of generative-AI engineering, large language models, embeddings, retrieval-augmented generation, vector stores, prompt or context engineering, tool calling, and agent orchestration\nExperience with data preparation, feature engineering, data quality, lineage, distributed processing, SQL or NoSQL stores, and secure access to enterprise information\nExperience with MLOps or LLMOps practices, experiment tracking, model registries, pipeline orchestration, containerization, cloud AI services, and automated deployment\nStrong knowledge of model evaluation, benchmarking, error analysis, drift detection, explainability, robustness, safety testing, and human-in-the-loop validation\nUnderstanding of AI security, privacy, responsible-AI, governance, intellectual-property, and regulatory control considerations\nAbility to design reliable distributed services, APIs, batch or streaming pipelines, observability, capacity models, and production-support processes for AI workloads\nStrong scientific reasoning, systems thinking, technical leadership, documentation, and communication skills\nAbility to explain complex AI trade-offs to engineering, product, risk, compliance, and executive stakeholders\nProfessional working proficiency in English to understand technical and scientific documentation and communicate effectively with international teams\nProven expert-level track record designing, delivering, and operating production machine-learning or generative-AI systems\nExperience working with AI assistant platforms and CLI tools\nDemonstrable ability to move from experimentation to reliable, monitored, secure, and maintainable production services\nExperience providing technical leadership across data, AI, Agent development, software engineering, architecture, platform, security, and governance stakeholders\nStrong hands-on engineering capability; profiles limited to research, strategy, or demonstrations without production ownership will not be sufficient\nAbility to make evidence-based decisions under uncertainty and to define measurable acceptance and operational criteria for AI behavior\nProactive, rigorous, collaborative, and continuous-improvement mindset with strong ownership of AI quality and operational risk\nRelevant AI, machine-learning, cloud, data, security, or architecture certifications are desirable but not mandatory"
     },
     {
-      "id": "52069001",
-      "company": "Poland and Middle-Eastern Europe",
-      "title": "Full-stack Engineer (Python + GSP)",
-      "location": "Remote",
-      "href": "https://www.bestjobs.eu/locuri-de-munca/full-stack-engineer-python-gsp/52069001",
-      "source": "bestjobs",
-      "description": ""
-    },
-    {
-      "id": "51998818",
-      "company": "Atlantic House Group",
-      "title": "Junior Python Developer - Fonduri de Investitii",
-      "location": "Remote",
-      "href": "https://www.bestjobs.eu/locuri-de-munca/junior-python-developer-fonduri-de-investitii/51998818",
-      "source": "bestjobs",
-      "description": ""
-    },
-    {
-      "id": "52078371",
-      "company": "TEZAUR INVESTMENT GROUP",
-      "title": "Mid-Level Full-Stack Developer — Django, React și dezvoltare asistată de AI @ TEZAUR",
+      "id": "4492920337",
+      "company": "Luxoft",
+      "title": "AI Quality Assurance Automation Engineer (python&AI)",
       "location": "Bucharest, Romania",
-      "href": "job.sp7am.tezaur@recruitee-inbox.com",
-      "source": "bestjobs",
-      "description": ""
+      "href": "https://ro.linkedin.com/jobs/view/ai-quality-assurance-automation-engineer-python-ai-at-luxoft-4492920337?position=9&pageNum=24&refId=BHDyf2iNRpFEDqSDKtN6Fw%3D%3D&trackingId=HKJu0kRrQHsOe83nxikXWA%3D%3D",
+      "source": "linkedin",
+      "description": "Project description\nJoin our Development Center in Bucharest, and become a member of our open-minded, progressive and professional team. In this role you will be working on projects for one our world-famous clients.\nYou will have a chance to grow your technical and soft skills and build a thorough expertise of the industry of our client. On top of attractive salary and benefits package, Luxoft will invest into your professional training, and allow you to grow your professional career.\nWe have a robust, hands-on engineering culture dedicated to continuous learning, knowledge-sharing, technical skill development and networking. We are an essential part of the Bank’s technology platform and develop applications for many important business areas.\nWe are looking for a highly motivated Senior QA Engineer who combines strong manual testing expertise with advanced automation skills. In this role, you will work closely with Product Owners, Designers, Developers, and QA Engineers throughout the entire software development lifecycle to ensure the delivery of high-quality mobile banking solutions across both iOS and Android platforms.\nYou will play a key role in validating new features, implementing automated test coverage, improving our QA processes, driving accessibility testing, and contributing to the evolution of our existing automation framework.\nResponsibilities\nDesign, build, and maintain automated testing frameworks for our AI-powered solutions built on Google’s Gemini platform and CX Agent Studio systems.\nYou’ll play a critical role in automated validation of conversational AI experiences, complex backend data flows, and customer experience automation workflows.\nDesign, build, and maintain automated test suites for Gemini API integrations, validating multi-turn conversations, context handling, and CX Agent Studio automation scenarios across various customer touchpoints.\nEstablish frameworks capable of tracking automated use case processing through the technical stack, leveraging GCP Logs Explorer, BigQuery, and PostgreSQL to pinpoint bugs.\nIdentify and raise highly detailed, well-documented defects, with the technical ability to find approximately where the issue is coming from.\nDevelop testing frameworks to assess probabilistic outcomes, natural language understanding accuracy, entity extraction, and sentiment analysis within CX workflows.\nIntegrate automated test suites into CI/CD pipelines (such as GitHub Actions) to run continuous regressions.\nStrictly follow established QA methodologies and design patterns to maintain high-quality code and testing pipelines.\nCollaborate with AI developers, data engineers, and business experts to define robust automation benchmarks and acceptance criteria.\nThrive in a fast-paced environment with weekly release cadences, taking ownership of regression testing, smoke testing, performance testing, security testing and ongoing test suite maintenance to ensure high-quality deployments.\nTake complete ownership of what is deployed to production.\nSkills\nMust have\n3+ years of experience in software QA automation, specifically with Python, focusing on API test automation and testing AI/ML systems.\nDegree in a financial or technical field\nDeep understanding of testing probabilistic systems, large language models (LLMs), prompt engineering, and generative AI evaluation.\nHands-on experience testing Google Gemini models or similar LLMs (GPT, Claude, etc.).\nDirect experience with CX Agent Studio or comparable conversational AI platforms.\nKnowledge of automation frameworks and multi-agent testing strategies.\nExperience with AI safety testing, content moderation, and responsible AI practices.\nPerformance testing and security testing\nLLTechnical Stack:\nStrong programming experience in Python.\nExperience with Google Cloud Platform (GCP), with a focus on Logs Explorer, BigQuery, and PostgreSQL, vertexAI and SCRAPI.\nExperience with CI/CD tools like GitHub Actions.\nQA Standards: In-depth knowledge of software QA methodologies, tools, and processes, with a commitment to following them strictly.\nAgile: Strong experience working within Agile/Scrum software development methodologies.\nNice to have\nGerman language is a plus"
     },
     {
-      "id": "52007221",
-      "company": "CELLTECH MOBILE SERVICES",
-      "title": "Programator Python",
-      "location": "Buftea, Romania",
-      "href": "https://www.bestjobs.eu/locuri-de-munca/programator-python-14/52007221",
-      "source": "bestjobs",
-      "description": ""
-    },
-    {
-      "id": "52009104",
-      "company": "SBA Total",
-      "title": "Programator Python, AI & GIS-Automatizare",
-      "location": "Bucharest România",
-      "href": "https://www.bestjobs.eu/locuri-de-munca/programator-python-ai-gis-automatizare/52009104",
-      "source": "bestjobs",
-      "description": ""
-    },
-    {
-      "id": "52028239",
-      "company": "Circle Recruiting",
-      "title": "Python Backend Developer - Banking",
-      "location": "Remote",
-      "href": "https://www.bestjobs.eu/locuri-de-munca/python-backend-developer-banking/52028239",
-      "source": "bestjobs",
-      "description": ""
-    },
-    {
-      "id": "52076907",
-      "company": "Intetics",
-      "title": "Senior AI-Augmented Software Engineer (PHP/Python)",
-      "location": "Remote",
-      "href": "https://www.bestjobs.eu/locuri-de-munca/senior-ai-augmented-software-engineer-php-python/52076907",
-      "source": "bestjobs",
-      "description": ""
-    },
-    {
-      "id": "52077780",
-      "company": "GoReel",
-      "title": "Senior Automation QA Engineer (Python)",
+      "id": "4493619585",
+      "company": "Luxoft",
+      "title": "AI Quality Assurance Automation Engineer (python)",
       "location": "Bucharest, Romania",
-      "href": "https://www.bestjobs.eu/locuri-de-munca/senior-automation-qa-engineer-python/52077780",
-      "source": "bestjobs",
-      "description": ""
+      "href": "https://ro.linkedin.com/jobs/view/ai-quality-assurance-automation-engineer-python-at-luxoft-4493619585?position=6&pageNum=21&refId=VzOHQ3P3Wb2yufMys5BjnA%3D%3D&trackingId=XnQohvluQWX%2BVvLm41xLqg%3D%3D",
+      "source": "linkedin",
+      "description": "Project description\nJoin our Development Center in Bucharest, and become a member of our open-minded, progressive and professional team. In this role you will be working on projects for one our world-famous clients.\nYou will have a chance to grow your technical and soft skills and build a thorough expertise of the industry of our client. On top of attractive salary and benefits package, Luxoft will invest into your professional training, and allow you to grow your professional career.\nWe have a robust, hands-on engineering culture dedicated to continuous learning, knowledge-sharing, technical skill development and networking. We are an essential part of the Bank’s technology platform and develop applications for many important business areas.\nWe are looking for a highly motivated Senior QA Engineer who combines strong manual testing expertise with advanced automation skills. In this role, you will work closely with Product Owners, Designers, Developers, and QA Engineers throughout the entire software development lifecycle to ensure the delivery of high-quality mobile banking solutions across both iOS and Android platforms.\nYou will play a key role in validating new features, implementing automated test coverage, improving our QA processes, driving accessibility testing, and contributing to the evolution of our existing automation framework.\nResponsibilities\nDesign, build, and maintain automated testing frameworks for our AI-powered solutions built on Google’s Gemini platform and CX Agent Studio systems.\nYou’ll play a critical role in automated validation of conversational AI experiences, complex backend data flows, and customer experience automation workflows.\nDesign, build, and maintain automated test suites for Gemini API integrations, validating multi-turn conversations, context handling, and CX Agent Studio automation scenarios across various customer touchpoints.\nEstablish frameworks capable of tracking automated use case processing through the technical stack, leveraging GCP Logs Explorer, BigQuery, and PostgreSQL to pinpoint bugs.\nIdentify and raise highly detailed, well-documented defects, with the technical ability to find approximately where the issue is coming from.\nDevelop testing frameworks to assess probabilistic outcomes, natural language understanding accuracy, entity extraction, and sentiment analysis within CX workflows.\nIntegrate automated test suites into CI/CD pipelines (such as GitHub Actions) to run continuous regressions.\nStrictly follow established QA methodologies and design patterns to maintain high-quality code and testing pipelines.\nCollaborate with AI developers, data engineers, and business experts to define robust automation benchmarks and acceptance criteria.\nThrive in a fast-paced environment with weekly release cadences, taking ownership of regression testing, smoke testing, performance testing, security testing and ongoing test suite maintenance to ensure high-quality deployments.\nTake complete ownership of what is deployed to production.\nSkills\nMust have\n3+ years of experience in software QA automation, specifically with Python, focusing on API test automation and testing AI/ML systems.\nDegree in a financial or technical field\nDeep understanding of testing probabilistic systems, large language models (LLMs), prompt engineering, and generative AI evaluation.\nHands-on experience testing Google Gemini models or similar LLMs (GPT, Claude, etc.).\nDirect experience with CX Agent Studio or comparable conversational AI platforms.\nKnowledge of automation frameworks and multi-agent testing strategies.\nExperience with AI safety testing, content moderation, and responsible AI practices.\nPerformance testing and security testing\nLLTechnical Stack:\nStrong programming experience in Python.\nExperience with Google Cloud Platform (GCP), with a focus on Logs Explorer, BigQuery, and PostgreSQL, vertexAI and SCRAPI.\nExperience with CI/CD tools like GitHub Actions.\nQA Standards: In-depth knowledge of software QA methodologies, tools, and processes, with a commitment to following them strictly.\nAgile: Strong experience working within Agile/Scrum software development methodologies.\nNice to have\nGerman language is a plus"
     },
     {
-      "id": "52082185",
-      "company": "Helpware",
-      "title": "Senior Backend Developer (Python)",
-      "location": "Remote",
-      "href": "https://www.bestjobs.eu/locuri-de-munca/senior-backend-developer-python-2/52082185",
-      "source": "bestjobs",
-      "description": ""
-    },
-    {
-      "id": "52057486",
-      "company": "Proxify",
-      "title": "Senior Backend Developer (Python)",
-      "location": "Remote",
-      "href": "https://www.bestjobs.eu/locuri-de-munca/senior-backend-developer-python-1/52057486",
-      "source": "bestjobs",
-      "description": ""
-    },
-    {
-      "id": "52076112",
-      "company": "Deutsche Bank",
-      "title": "Senior Data Engineer – Python & BigQuery (f/m/x)",
+      "id": "4493624413",
+      "company": "Luxoft",
+      "title": "AI Quality Assurance Automation Engineer (python)",
       "location": "Bucharest, Romania",
-      "href": "https://www.bestjobs.eu/locuri-de-munca/senior-data-engineer-python-bigquery-f-m-x/52076112",
-      "source": "bestjobs",
-      "description": ""
+      "href": "https://ro.linkedin.com/jobs/view/ai-quality-assurance-automation-engineer-python-at-luxoft-4493624413?position=7&pageNum=21&refId=VzOHQ3P3Wb2yufMys5BjnA%3D%3D&trackingId=Rh27qtMoixQW7rB4StgCqw%3D%3D",
+      "source": "linkedin",
+      "description": "Project description\nJoin our Development Center in Bucharest, and become a member of our open-minded, progressive and professional team. In this role you will be working on projects for one our world-famous clients.\nYou will have a chance to grow your technical and soft skills and build a thorough expertise of the industry of our client. On top of attractive salary and benefits package, Luxoft will invest into your professional training, and allow you to grow your professional career.\nWe have a robust, hands-on engineering culture dedicated to continuous learning, knowledge-sharing, technical skill development and networking. We are an essential part of the Bank’s technology platform and develop applications for many important business areas.\nWe are looking for a highly motivated Senior QA Engineer who combines strong manual testing expertise with advanced automation skills. In this role, you will work closely with Product Owners, Designers, Developers, and QA Engineers throughout the entire software development lifecycle to ensure the delivery of high-quality mobile banking solutions across both iOS and Android platforms.\nYou will play a key role in validating new features, implementing automated test coverage, improving our QA processes, driving accessibility testing, and contributing to the evolution of our existing automation framework.\nResponsibilities\nDesign, build, and maintain automated testing frameworks for our AI-powered solutions built on Google’s Gemini platform and CX Agent Studio systems.\nYou’ll play a critical role in automated validation of conversational AI experiences, complex backend data flows, and customer experience automation workflows.\nDesign, build, and maintain automated test suites for Gemini API integrations, validating multi-turn conversations, context handling, and CX Agent Studio automation scenarios across various customer touchpoints.\nEstablish frameworks capable of tracking automated use case processing through the technical stack, leveraging GCP Logs Explorer, BigQuery, and PostgreSQL to pinpoint bugs.\nIdentify and raise highly detailed, well-documented defects, with the technical ability to find approximately where the issue is coming from.\nDevelop testing frameworks to assess probabilistic outcomes, natural language understanding accuracy, entity extraction, and sentiment analysis within CX workflows.\nIntegrate automated test suites into CI/CD pipelines (such as GitHub Actions) to run continuous regressions.\nStrictly follow established QA methodologies and design patterns to maintain high-quality code and testing pipelines.\nCollaborate with AI developers, data engineers, and business experts to define robust automation benchmarks and acceptance criteria.\nThrive in a fast-paced environment with weekly release cadences, taking ownership of regression testing, smoke testing, performance testing, security testing and ongoing test suite maintenance to ensure high-quality deployments.\nTake complete ownership of what is deployed to production.\nSkills\nMust have\n3+ years of experience in software QA automation, specifically with Python, focusing on API test automation and testing AI/ML systems.\nDegree in a financial or technical field\nDeep understanding of testing probabilistic systems, large language models (LLMs), prompt engineering, and generative AI evaluation.\nHands-on experience testing Google Gemini models or similar LLMs (GPT, Claude, etc.).\nDirect experience with CX Agent Studio or comparable conversational AI platforms.\nKnowledge of automation frameworks and multi-agent testing strategies.\nExperience with AI safety testing, content moderation, and responsible AI practices.\nPerformance testing and security testing\nLLTechnical Stack:\nStrong programming experience in Python.\nExperience with Google Cloud Platform (GCP), with a focus on Logs Explorer, BigQuery, and PostgreSQL, vertexAI and SCRAPI.\nExperience with CI/CD tools like GitHub Actions.\nQA Standards: In-depth knowledge of software QA methodologies, tools, and processes, with a commitment to following them strictly.\nAgile: Strong experience working within Agile/Scrum software development methodologies.\nNice to have\nGerman language is a plus"
     },
     {
-      "id": "52057485",
-      "company": "Proxify",
-      "title": "Senior Django Developer",
-      "location": "Remote",
-      "href": "https://www.bestjobs.eu/locuri-de-munca/senior-django-developer/52057485",
-      "source": "bestjobs",
-      "description": ""
-    },
-    {
-      "id": "52053977",
-      "company": "Proxify",
-      "title": "Senior Python AI Engineer",
-      "location": "Remote",
-      "href": "https://www.bestjobs.eu/locuri-de-munca/senior-python-ai-engineer/52053977",
-      "source": "bestjobs",
-      "description": ""
-    },
-    {
-      "id": "52066392",
-      "company": "CODA INTELLIGENCE",
-      "title": "Software Engineer (Backend) Python + Django",
+      "id": "4502176738",
+      "company": "BairesDev",
+      "title": "Backend Engineer (Python & Kafka) - Remote Work",
       "location": "Bucharest, Romania",
-      "href": "https://www.bestjobs.eu/locuri-de-munca/software-engineer-backend-python-django-1/52066392",
-      "source": "bestjobs",
-      "description": ""
+      "href": "https://ro.linkedin.com/jobs/view/backend-engineer-python-kafka-remote-work-at-bairesdev-4502176738?position=2&pageNum=1&refId=cgy6mUaPKTKcLBfExtyb4w%3D%3D&trackingId=n%2Faprvi0KBmK3%2BNw639m3Q%3D%3D",
+      "source": "linkedin",
+      "description": "At BairesDev®, we've been leading the way in technology projects for over 15 years. We deliver cutting-edge solutions to giants like Google and the most innovative startups in Silicon Valley.\nOur diverse 4,000+ team, composed of the world's Top 1% of tech talent, works remotely on roles that drive significant impact worldwide.\nWhen you apply for this position, you're taking the first step in a process that goes beyond the ordinary. We aim to align your passions and skills with our vacancies, setting you on a path to exceptional career development and success.\nBackend Engineer (Python & Kafka) at BairesDev\nIn this role, you'll build and maintain Python services in production and work on event-driven systems with Kafka. You'll integrate APIs and third-party services and help evolve existing systems while building new ones. This is a chance to sharpen your craft alongside senior engineers on systems that matter.\nWhat You'll Do:\n- Build and maintain Python services in production.\n- Develop event-driven systems with Kafka, applying idempotency, retries, dead-letter queues, and eventual consistency.\n- Design and integrate APIs and services, including third-party integrations.\n- Help migrate existing systems step by step and build new ones from scratch.\n- Write tests and add observability to the services you deliver.\n- Contribute to CI/CD pipelines and team engineering standards.\nWhat we are looking for:\n- 3+ years of experience in Python backend development, with services running in production.\n- Experience with Kafka and event-driven architecture, including idempotency, retries, dead-letter queues, and eventual consistency.\n- Experience designing and integrating APIs and services, including third-party integrations.\n- Experience working on existing systems and building new ones from scratch.\n- Good habits in testing, observability, and CI/CD.\n- Advanced proficiency in English.\nHow we do make your work (and your life) easier:\n- 100% remote work (from anywhere).\n- Excellent compensation in USD or your local currency if preferred\n- Hardware and software setup for you to work from home.\n- Flexible hours: create your own schedule.\n- Paid parental leaves, vacations, and holidays.\n- Innovative and multicultural work environment: collaborate and learn from the global Top 1% of talent.\n- Supportive environment with mentorship, promotions, skill development, and diverse growth opportunities.\nApply now and become part of a global team where your unique talents can truly thrive!"
     },
     {
-      "id": "52019003",
-      "company": "CODA INTELLIGENCE",
-      "title": "Software Engineer - Python",
+      "id": "4495187252",
+      "company": "IBM",
+      "title": "Data Engineer Python Spark",
+      "location": "Bucharest, Bucharest, Romania",
+      "href": "https://ro.linkedin.com/jobs/view/data-engineer-python-spark-at-ibm-4495187252?position=9&pageNum=4&refId=LF%2BQEmltUn4Oq2093h07ig%3D%3D&trackingId=adeo8KSSoBw3JmXkKfMNMQ%3D%3D",
+      "source": "linkedin",
+      "description": "Introduction\nA career in IBM Consulting is built on long-term client relationships and close collaboration worldwide. As a Python Team Lead – Data Engineer, you'll work with leading companies across industries, helping them build modern data platforms that power their hybrid cloud and AI journeys. Our strategic partners, IBM technology and Red Hat give you the tools to lead your team in delivering scalable, data-driven solutions that make a real difference for clients. At IBM Consulting, curiosity fuels success. You'll be encouraged to challenge the norm, explore new technologies and guide your team toward innovative engineering solutions that deliver real results. Our culture of growth and empathy focuses on your long-term career development, as both a technical expert and a leader, while valuing your unique skills and experiences.\nYour Role And Responsibilities\nAs a Lead Data Engineer with Python, you will join the Data Platform Core team responsible for designing, implementing, and running cloud-native data solutions. You will either integrate the core team of experienced data, cloud or DevOps engineers to build industrialised patterns or core infrastructure component or you will join one of our Data Domain oriented to service business needs on specialized use cases.\nKey Accountabilities\nAs a Data Engineer, you will have to:\nIndustrialise our ingestion patterns on our Azure Cloud / Databricks solution, using state-of-the art technologies (Spark, Docker, Azure Pipelines, Python)\nhelp with the onboarding of new product squads directly on the new cloud Data Platform or participate to one those\nmonitor and enhance the performance and utilization of clusters and FinOps, ensuring efficient resource management and cost optimization.\ndesign, build and maintain common patterns such as CI/CD Pipelines, shared libraries (data pipeline development, data quality, data lineage) and shared services (API’s, data viz, monitoring, scheduler),\nsupport a community of data engineers and data scientists by understanding their problems and answering their questions and help them write the solutions on the Data Platform\nparticipate to the data onboarding of third-party data providers such as Bloomberg or internal applications\nYou will get a better understanding of the development cycle of/on big data platform shared by many teams and learn how to find efficient solutions to their common challenges.\nPreferred Education\nBachelor's Degree\nRequired Technical And Professional Expertise\nAdvanced Python development for distributed data processing.\nStrong Spark and Databricks platform implementation experience.\nAzure Data Factory, Azure Functions, and Azure cloud services.\nData modeling, ETL pipelines, and analytics platform delivery.\nKubernetes, Docker, Git, and Azure DevOps CI/CD.\nExperience in leading and coordinating roles.\nPreferred Technical And Professional Experience\nAzure Cloud –Data Factory, Azure functions\nOther language experience like Rust, Scala is a plus"
+    },
+    {
+      "id": "4495404711",
+      "company": "IBM",
+      "title": "Data Engineer Python Spark",
+      "location": "Bucharest, Bucharest, Romania",
+      "href": "https://ro.linkedin.com/jobs/view/data-engineer-python-spark-at-ibm-4495404711?position=6&pageNum=23&refId=VORHxwdL%2BOfAalHvZMXkDg%3D%3D&trackingId=fB7XibyPufE1rDuZEwcZLw%3D%3D",
+      "source": "linkedin",
+      "description": "Introduction\nA career in IBM Consulting is built on long-term client relationships and close collaboration worldwide. As a Python Team Lead – Data Engineer, you'll work with leading companies across industries, helping them build modern data platforms that power their hybrid cloud and AI journeys. Our strategic partners, IBM technology and Red Hat give you the tools to lead your team in delivering scalable, data-driven solutions that make a real difference for clients. At IBM Consulting, curiosity fuels success. You'll be encouraged to challenge the norm, explore new technologies and guide your team toward innovative engineering solutions that deliver real results. Our culture of growth and empathy focuses on your long-term career development, as both a technical expert and a leader, while valuing your unique skills and experiences.\nYour Role And Responsibilities\nAs a Data Engineer with Python, you will join the Data Platform Core team responsible for designing, implementing, and running cloud-native data solutions. You will either integrate the core team of experienced data, cloud or DevOps engineers to build industrialised patterns or core infrastructure component or you will join one of our Data Domain oriented to service business needs on specialized use cases.\nKey Accountabilities\nAs a Data Engineer, you will have to:\nIndustrialise our ingestion patterns on our Azure Cloud / Databricks solution, using state-of-the art technologies (Spark, Docker, Azure Pipelines, Python)\nhelp with the onboarding of new product squads directly on the new cloud Data Platform or participate to one those\nmonitor and enhance the performance and utilization of clusters and FinOps, ensuring efficient resource management and cost optimization.\ndesign, build and maintain common patterns such as CI/CD Pipelines, shared libraries (data pipeline development, data quality, data lineage) and shared services (API’s, data viz, monitoring, scheduler),\nsupport a community of data engineers and data scientists by understanding their problems and answering their questions and help them write the solutions on the Data Platform\nparticipate to the data onboarding of third-party data providers such as Bloomberg or internal applications\nYou will get a better understanding of the development cycle of/on big data platform shared by many teams and learn how to find efficient solutions to their common challenges.\nPreferred Education\nBachelor's Degree\nRequired Technical And Professional Expertise\nSpark (preferably on Databricks)\nStrong experience in Python\nExperience working with data of various formats (np. Avro, Parquet, JSON, CSV)\nExperience in designing and building APIs + API management is a plus\nData Modelling\nKubernetes / Docker\nGit + CI/CD (preferably on Azure DevOps)\nCloud computing practices: Infra as Code, security (preferably on Azure)\nPreferred Technical And Professional Experience\nAzure Cloud – Data Factory, Azure functions\nOther language experience like Rust, Scala is a plus"
+    },
+    {
+      "id": "4495420121",
+      "company": "IBM",
+      "title": "Data Engineer Python Spark",
+      "location": "Bucharest, Bucharest, Romania",
+      "href": "https://ro.linkedin.com/jobs/view/data-engineer-python-spark-at-ibm-4495420121?position=7&pageNum=23&refId=VORHxwdL%2BOfAalHvZMXkDg%3D%3D&trackingId=Evf0Wf2by5B0zoqyIzc0Tw%3D%3D",
+      "source": "linkedin",
+      "description": "Introduction\nA career in IBM Consulting is built on long-term client relationships and close collaboration worldwide. You'll work with leading companies across industries, helping them shape their hybrid cloud and AI journeys. With support from our strategic partners, robust IBM technology, and Red Hat, you'll have the tools to drive meaningful change and accelerate client impact. At IBM Consulting, curiosity fuels success. You'll be encouraged to challenge the norm, explore new ideas, and create innovative solutions that deliver real results. Our culture of growth and empathy focuses on your long-term career development while valuing your unique skills and experiences.\nYour Role And Responsibilities\nAs a Data Engineer with Python, you will join the Data Platform Core team responsible for designing, implementing, and running cloud-native data solutions. You will either integrate the core team of experienced data, cloud or DevOps engineers to build industrialised patterns or core infrastructure component or you will join one of our Data Domain oriented to service business needs on specialized use cases.\nKey Accountabilities\nAs a Data Engineer, you will have to:\nIndustrialise our ingestion patterns on our Azure Cloud / Databricks solution, using state-of-the art technologies (Spark, Docker, Azure Pipelines, Python)\nhelp with the onboarding of new product squads directly on the new cloud Data Platform or participate to one those\nmonitor and enhance the performance and utilization of clusters and FinOps, ensuring efficient resource management and cost optimization.\ndesign, build and maintain common patterns such as CI/CD Pipelines, shared libraries (data pipeline development, data quality, data lineage) and shared services (API’s, data viz, monitoring, scheduler),\nsupport a community of data engineers and data scientists by understanding their problems and answering their questions and help them write the solutions on the Data Platform\nparticipate to the data onboarding of third-party data providers such as Bloomberg or internal applications\nYou will get a better understanding of the development cycle of/on big data platform shared by many teams and learn how to find efficient solutions to their common challenges.\nPreferred Education\nBachelor's Degree\nRequired Technical And Professional Expertise\nSpark (preferably on Databricks)\nStrong experience in Python\nExperience working with data of various formats (np. Avro, Parquet, JSON, CSV)\nExperience in designing and building APIs + API management is a plus\nData Modelling\nKubernetes / Docker\nGit + CI/CD (preferably on Azure DevOps)\nCloud computing practices: Infra as Code, security (preferably on Azure)\nPreferred Technical And Professional Experience\nAzure Cloud – Data Factory, Azure functions\nOther language experience like Rust, Scala is a plus"
+    },
+    {
+      "id": "4482174796",
+      "company": "DevelopA",
+      "title": "DevelopA recrute : 2 Stagiaires Développeurs Django / React - REF : DR610",
+      "location": "Sector 2, Bucharest, Romania",
+      "href": "https://ro.linkedin.com/jobs/view/developa-recrute-2-stagiaires-d%C3%A9veloppeurs-django-react-ref-dr610-at-developa-4482174796?position=10&pageNum=24&refId=BHDyf2iNRpFEDqSDKtN6Fw%3D%3D&trackingId=6JIZO35O3xwRpE5vtcY%2FYA%3D%3D",
+      "source": "linkedin",
+      "description": ">\nCarrière\n>\nRecrutements\n>\nDevelopA recrute : 2 Stagiaires Développeurs Django / React - REF : DR610\nDevelopA recrute : 2 Stagiaires Développeurs Django / React - REF : DR610\n21/10/2026\nNous recherchons deux jeunes diplômés passionnés par le génie logiciel, avec de solides bases techniques et l'envie de contribuer à des projets concrets au sein d'une équipe expérimentée.\n🎯\nProfil recherché\nDiplômé(e) d'une formation académique en génie logiciel ou équivalent, de niveau Bac+3 minimum, sans soutenance en attente.\nTrès bonne culture du développement web.\nTrès bonnes bases en Python et Javascript.\nBonnes bases en Django et React\nMaîtrise des outils Git et des workflows collaboratifs.\nMaitrise de la méthodologie Scrum.\nMaîtrise de la conteneurisation d’applications.\nAisance dans l'utilisation des agents IA de codage.\nBonne culture UX et sensibilité à l'expérience utilisateur.\nAisance relationnelle, esprit d'équipe et bonne communication.\nDisponibilité immédiate.\nCe que nous offrons\nUn accompagnement personnalisé et un suivi technique régulier par un développeur senior expérimenté.\nUne participation active à des projets concrets, en conditions réelles de production.\nUne montée en compétences progressive grâce à des missions stimulantes et formatrices.\nUne possibilité d’embauche à l’issue du stage, selon les performances et les besoins de l’entreprise.\nCandidature\nLes Candidatures Sont à Déposer Exclusivement Via Ce Lien\nhttps://public.developa.net/recruitment/stagiaires-developpeurs-django-react\nRejoignez notre écosystème et donnez une nouvelle dimension à votre carrière.\n#D evelopA #Recrutement #Stage #D jango #React #D éveloppementWeb #Madagascar\nPostuler\nVoir toutes les annonces"
+    },
+    {
+      "id": "4501938988",
+      "company": "Luxoft",
+      "title": "Expert QA Automation Engineer (Python & Networking)",
       "location": "Bucharest, Romania",
-      "href": "https://www.bestjobs.eu/locuri-de-munca/software-engineer-python-10/52019003",
-      "source": "bestjobs",
-      "description": ""
-    },
-    {
-      "id": "52070237",
-      "company": "Uvation",
-      "title": "Software Engineer Backend(Django)",
-      "location": "Remote",
-      "href": "https://www.bestjobs.eu/locuri-de-munca/software-engineer-backend-django/52070237",
-      "source": "bestjobs",
-      "description": ""
+      "href": "https://ro.linkedin.com/jobs/view/expert-qa-automation-engineer-python-networking-at-luxoft-4501938988?position=4&pageNum=21&refId=VzOHQ3P3Wb2yufMys5BjnA%3D%3D&trackingId=3A0w1BNrpUKacqu18xdQpw%3D%3D",
+      "source": "linkedin",
+      "description": "Expert QA Automation Engineer (Python & Networking) 🌐🐍\nBucharest – Romania\n|\nTest Automation, Networking (L1–L7) & AI-Assisted QA\n|\nReq. VR-126116\nPassionate about\nPython test automation frameworks, L1–L7 networking validation, and agentic AI workflows\n? Join a team of networking enthusiasts in\nBucharest\nworking on a flagship\nL1–L7 Traffic Generator Solution\nfor a global leader in networking testing and validation equipment. As the\nsingle point of technical accountability for automation\nwithin our delivery team (~50% hands-on framework & test engineering, ~50% technical direction, PR governance, and coaching), you’ll shape automation quality, regression health, and daily\nClaude Code + MCP\ntesting workflows.\nWhat You’ll Do\nAutomation ownership & quarterly roadmap:\nOwn the quarterly automation plan (tech debt, new coverage, framework evolution) in alignment with the customer’s QA Automation Architect and QA RTE—translating architecture decisions into hands-on framework, harness (API, CLI, MCP), and shared library implementations.\nDaily regression health & CI triage:\nRun daily CI failure triage so every failure receives root-cause classification (product/test/lab), an owner, and a fix within 1 working day while keeping flaky test rates below threshold.\nPR governance & shift-left quality:\nDefine and enforce GitLab merge standards (MR templates, CODEOWNERS, review checklists), review automation PRs, and drive shift-left automation by tagging and automating new test-plan candidates within the same release.\nAI-assisted QA workflow:\nBuild, document, and continuously optimize the team’s AI workflow (\nClaude Code\nskills, slash commands, subagents,\nMCP\n-backed tools) for test generation, code review, and failure triage—measuring time savings against baselines.\nCoaching, scale testing & metrics:\nCoach engineers on framework practices, support performance/scale/convergence validation, and generate traceable automation metrics from Jira, GitLab, and CI for weekly reports and release gates.\nMust-Have\nExperience & leadership:\n8–10+ years\noverall QA background, including\n5+ years\nin networking-domain testing,\n5+ years\nin Agile API/CLI test automation framework design, and\n2+ years\nleading technically without formal line management\nPython & frameworks:\nStrong\nPython (pytest)\nskills—capable of evolving test harnesses from the ground up and reviewing peers' code critically\nCI/CD & regression governance:\nHands-on experience with\nGitLab\nand\nJenkins\npipelines, PR/code-review workflows, CI failure triage, flaky-test management, and\nJira / Confluence\nreporting\nDay-to-day AI tooling:\nPractical experience applying AI tools (\nClaude Code\n,\nMCP\n, agentic workflows) to code/test generation, review, and failure triage with measurable productivity gains\nValidation & communication:\nExperience with performance, scale, and convergence testing, paired with clear communication across customer architects, dev, product, and solution engineering teams\nNice-to-Have\nBuilding\nMCP servers\n, evaluation harnesses, or automated CI failure-triage jobs\nVirtualization & Linux knowledge (\nVMware vCenter/NSX\n,\nOpenStack\n,\nUbuntu\n,\nCentOS\n,\nKVM\n)\nBackground in\nnetwork security\n,\nwireless (5G / RAN)\n, or\ntraffic-generation testing\nAutomated reporting/dashboards built on Jira, GitLab, and CI data, or networking/testing certifications\n📍\nLocation:\nBucharest, Romania\n💻\nCore Stack & Domain:\nPython (pytest), Networking (L1–L7), API/CLI Automation, GitLab, Jenkins, Claude Code & MCP, Linux/Virtualization\n🔖\nReq ID:\nVR-126116"
     },
     {
       "id": "4501365715",
       "company": "Capgemini",
       "title": "Full Stack Developer (Javascript + Python)",
       "location": "Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/full-stack-developer-javascript-%2B-python-at-capgemini-4501365715?position=4&pageNum=3&refId=lA2AeA4LYshx4K4A3yam1Q%3D%3D&trackingId=lpX%2BSPv933W6SXVwjYyIyA%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/full-stack-developer-javascript-%2B-python-at-capgemini-4501365715?position=2&pageNum=3&refId=ViExOxJzp7m4yRcSRqmHyQ%3D%3D&trackingId=vUXFYV6Kt2soPdpigdBkdA%3D%3D",
       "source": "linkedin",
-      "description": "Choosing Capgemini means choosing a company where you will be empowered to shape your career the way you want, supported and inspired by a collaborative global community, and able to reimagine what’s possible.\nJoin us and help the world’s leading organizations unlock the value of technology and build a more sustainable, inclusive future.\nWe are looking for a Full Stack Developer- to join international development team. The role focuses on developing first-class applications for client businesses.\nYOUR ROLE\nPlan, develop, and implement projects as part of the development team.\nSolve complex technical and delivery challenges, from solution design to end-to-end service improvement.\nDevelop solutions that improve system performance and scalability.\nApply company development guidelines and processes, while proposing improvements where relevant.\nAnalyze, evaluate, and implement technical solutions for allocated projects or support areas.\nDeliver scalable end-to-end solutions by integrating strong frontend user experience with robust backend systems.\nYOUR PROFILE\n5 + years full stack development experience with\nPython\n(backend) and\nJavaScript\n(frontend).\nHands-on experience with\nFastAPI\nfor building REST APIs.\nHands-on experience with\nReact and Next.js\n(SSR/SSG, routing, state management).\nUnderstanding of\nRESTful API design,\nauthentication (JWT/OAuth2), and security best practices.\nDatabase expertise - ideally in\nPostgreSQL and Snowflake\n– schema design, query optimization, and performance tuning.\nWorking knowledge of\nKubernetes\n(deployments, services, ingress, config/secrets, scaling, debugging pods).\nProficiency with\nDocker\nand containerization best practices.\nStrong Git workflow knowledge (branching strategies, pull requests, conflict resolution).\nExperience with CI/CD tools (GitHub Actions, GitLab CI).\nExperience performing code reviews on large, long-lived codebases.\nVerry good communication skills in Romanian and English.\nLove tackling complex technical challenges and owning problems end-to-end.\nKeen and self-driven to learn and adopt new technologies.\nNice-to-Have:\nExperience with Flask.\nBroader AWS services (IAM, S3, RDS, Lambda) and Azure fundamentals.\nObservability tooling (Prometheus, Grafana, CloudWatch, or similar logging/monitoring stacks).\nWHAT YOU'LL LOVE ABOUT WORKING HERE:\nFlexible and dynamic work environment involving teams spread across different global locations;\nCommunities with shared interests and identities, all working together to advance diversity, equity and inclusion within the workplace and society;\nDo you want to learn more? You will have access to various training programs and platforms (e.g.: content provided by Pluralsight, Harvard and Coursera);\nAttractive benefits package (meal tickets, medical services, Benefit online, Employee Share Option Plan).\nCapgemini is an equal opportunity employer. We promote equality and dignity in all aspects of recruitment and employment, and all offers of employment and promotions are made on the basis of performance, competence and ability.\nAbout Us\nCapgemini is an AI-powered global business and technology transformation partner, delivering tangible business value. We imagine the future of organizations and make it real with AI, technology and people. With our strong heritage of nearly 60 years, we are a responsible and diverse group of 420,000 team members in more than 50 countries. We deliver end-to-end services and solutions with our deep industry expertise and strong partner ecosystem, leveraging our capabilities across strategy, technology, design, engineering and business operations. The Group reported 2024 global revenues of €22.1 billion.\nMake it real | www.capgemini.com"
+      "description": ""
+    },
+    {
+      "id": "4502199301",
+      "company": "Undelucram.ro",
+      "title": "Full Stack Developer (Javascript + Python)",
+      "location": "Bucharest, Bucharest, Romania",
+      "href": "https://ro.linkedin.com/jobs/view/full-stack-developer-javascript-%2B-python-at-undelucram-ro-4502199301?position=8&pageNum=3&refId=ViExOxJzp7m4yRcSRqmHyQ%3D%3D&trackingId=81qbYxm8ki7wDmjOAvmhPw%3D%3D",
+      "source": "linkedin",
+      "description": "Undelucram.ro on behalf of:\nCapgemini Romania\nChoosing Capgemini means choosing a company where you will be empowered to shape your career the way you want, supported and inspired by a collaborative global community, and able to reimagine what’s possible.\nJoin us and help the world’s leading organizations unlock the value of technology and build a more sustainable, inclusive future.\nWe are looking for a Full Stack Developer to join an international development team. The role focuses on developing first-class applications for client businesses.\nYOUR ROLE\nPlan, develop, and implement projects as part of the development team.\nSolve complex technical and delivery challenges, from solution design to end-to-end service improvement.\nDevelop solutions that improve system performance and scalability.\nApply company development guidelines and processes, while proposing improvements where relevant.\nAnalyze, evaluate, and implement technical solutions for allocated projects or support areas.\nDeliver scalable end-to-end solutions by integrating strong frontend user experience with robust backend systems.\nYOUR PROFILE\n5+ years of full stack development experience with Python (backend) and JavaScript (frontend).\nHands-on experience with FastAPI for building REST APIs.\nHands-on experience with React and Next.js (SSR/SSG, routing, state management).\nUnderstanding of RESTful API design, authentication (JWT/OAuth2), and security best practices.\nDatabase expertise, ideally in PostgreSQL and Snowflake, including schema design, query optimization, and performance tuning.\nWorking knowledge of Kubernetes (deployments, services, ingress, config/secrets, scaling, debugging pods).\nProficiency with Docker and containerization best practices.\nStrong Git workflow knowledge (branching strategies, pull requests, conflict resolution).\nExperience with CI/CD tools (GitHub Actions, GitLab CI).\nExperience performing code reviews on large, long-lived codebases.\nVery good communication skills in Romanian and English.\nLove tackling complex technical challenges and owning problems end-to-end.\nKeen and self-driven to learn and adopt new technologies.\nNice-to-Have:\nExperience with Flask.\nBroader AWS services (IAM, S3, RDS, Lambda) and Azure fundamentals.\nObservability tooling (Prometheus, Grafana, CloudWatch, or similar logging/monitoring stacks).\nWHAT YOU'LL LOVE ABOUT WORKING HERE:\nFlexible and dynamic work environment involving teams spread across different global locations;\nCommunities with shared interests and identities, all working together to advance diversity, equity and inclusion within the workplace and society;\nDo you want to learn more? You will have access to various training programs and platforms (e.g.: content provided by Pluralsight, Harvard and Coursera);\nAttractive benefits package (meal tickets, medical services, Benefit online, Employee Share Option Plan).\nCapgemini is an equal opportunity employer. We promote equality and dignity in all aspects of recruitment and employment, and all offers of employment and promotions are made on the basis of performance, competence and ability.\nAbout Us\nCapgemini is an AI-powered global business and technology transformation partner, delivering tangible business value. We imagine the future of organizations and make it real with AI, technology and people. With our strong heritage of nearly 60 years, we are a responsible and diverse group of 420,000 team members in more than 50 countries. We deliver end-to-end services and solutions with our deep industry expertise and strong partner ecosystem, leveraging our capabilities across strategy, technology, design, engineering and business operations. The Group reported 2024 global revenues of €22.1 billion.\nMake it real | www.capgemini.com"
+    },
+    {
+      "id": "4502176998",
+      "company": "BairesDev",
+      "title": "Full Stack Engineer (React & Python) - Remote Work",
+      "location": "Bucharest, Romania",
+      "href": "https://ro.linkedin.com/jobs/view/full-stack-engineer-react-python-remote-work-at-bairesdev-4502176998?position=5&pageNum=13&refId=WdJf6o3gMrErSzN9I%2FBuhA%3D%3D&trackingId=WePqKUmnyLJgzl74QVFNBQ%3D%3D",
+      "source": "linkedin",
+      "description": ""
     },
     {
       "id": "4441524528",
       "company": "Arcadis",
       "title": "Oracle Python Kubernetes Developer",
       "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/oracle-python-kubernetes-developer-at-arcadis-4441524528?position=1&pageNum=3&refId=lA2AeA4LYshx4K4A3yam1Q%3D%3D&trackingId=CDNNMuISvOYOn%2FzU73Xr9w%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/oracle-python-kubernetes-developer-at-arcadis-4441524528?position=10&pageNum=2&refId=A3XiiA4qL0zPF7YW55h61w%3D%3D&trackingId=wnOO5ScIWv2I%2FJddayoJuQ%3D%3D",
       "source": "linkedin",
-      "description": "Arcadis is the world's leading company delivering sustainable design, engineering, and consultancy solutions for natural and built assets.\nWe are more than 36,000 people, in over 70 countries, dedicated to improving quality of life. Everyone has an important role to play. With the power of many curious minds, together we can solve the world’s most complex challenges and deliver more impact together.\nRole description:\nPurpose: Helps to ensure stable and well-performing Oracle solutions that meet business demand.\nRole Responsibilities:\nProactively engages with Key Business Users to receive feedback, gauge satisfaction with system integrations, and address issues or concerns.\nCollaborates with OTE Application & Extension Manager to gather requirements and prioritize data transformation projects.\nCollaborates with OTE Team to deliver efficient and well-run processes. Design and implement microservices with well-defined interfaces and modular architecture.\nWrite clean, reusable, and maintainable code that supports scalability and performance.\nAdminister and manage Kubernetes clusters, including deployment, scaling, monitoring, and troubleshooting.\nDevelop and integrate services with Oracle technologies such as Oracle Cloud Infrastructure (OCI), Oracle Autonomous Database, Oracle Integration Cloud (OIC), and Oracle REST Data Services (ORDS).\nAutomate CI/CD pipelines and manage service lifecycle using DevOps tools.\nCollaborate with cross-functional teams to integrate services into enterprise systems.\nMaintain technical documentation for services, APIs, and infrastructure components. Coordinates with 3rd parties who provide support for product enhancements, upgrades, patches and application monitoring.\nKey Shared Accountability:\nPartnership with other Technical Towers, Lanes, and teams to achieve goals and exceed business expectations.\nPartnership with Data Tower.\nOracle SOP and KBA development with OTE team.\nOracle service disruptions announcements and EU communications with OTE team.\nRelease Management with OEA teams and Tech CAB\nQualifications\n:\nMinimum of 8 years’ experience developing cloud based microservices, at least 4 of which with Oracle Cloud application services.\nDemonstrated experience successfully planning and implementing Cloud application services in a global company with a multi-national, multi-vendor environment.\nProven track record of achieving service excellence, including maintaining positive stakeholder relationships and coordinating multi-disciplinary teams with internal and external resources.\nPrimary: Python, Oracle Python SDK, Oracle Database 12c & 19c Development, Oracle Kubernetes Engine, Oracle Object Storage, Oracle Cloud Infrastructure\nSecondary: Java, Spring Boot, Kotlin\nWhy Arcadis?\nWe can only achieve our goals when everyone is empowered to be their best. We believe everyone's contribution matters. It’s why we are pioneering a skills-based approach, where you can harness your unique experience and expertise to carve your career path and maximize the impact we can make together.\nYou’ll do meaningful work, and no matter what role, you’ll be helping to deliver sustainable solutions for a more prosperous planet. Make your mark, on your career, your colleagues, your clients, your life and the world around you.\nTogether, we can create a lasting legacy.\nJoin Arcadis. Create a Legacy.\nOur Commitment to Equality, Diversity, Inclusion & Belonging\nWe want you to be able to bring your best self to work every day which is why equality and inclusion is at the forefront of all our activities. Our ambition is to be an employer of choice and provide a great place to work for all our people. We are an equal opportunity employer; women, minorities, and people with disabilities are strongly encouraged to apply. We are dedicated to a policy of non-discrimination in employment on any basis including race, caste, creed, colour, religion, sex, age, disability, marital status, sexual orientation, and gender identity."
+      "description": ""
     },
     {
       "id": "4483082158",
       "company": "Allianz Services",
       "title": "Pricing Developer (with Python) (m/f/d)",
       "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/pricing-developer-with-python-m-f-d-at-allianz-services-4483082158?position=8&pageNum=2&refId=0k8Cru1qtuiQBDPiwZGUhQ%3D%3D&trackingId=cEhjpKTf57d0ln5phWbdEA%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/pricing-developer-with-python-m-f-d-at-allianz-services-4483082158?position=7&pageNum=2&refId=A3XiiA4qL0zPF7YW55h61w%3D%3D&trackingId=lHuVsLjOabSUGyOTHulhBw%3D%3D",
       "source": "linkedin",
-      "description": "30 years of trust. One team shaping what's next. Allianz Group is one of the world's leading insurers and asset managers - built on over a century of stability, expertise, and financial strength. Allianz Services is where that legacy meets the future. 8,500+ people. Twelve countries. Four continents. We deliver specialized services to clients within Allianz Group, powered by AI, advanced analytics, and a mindset that refuses to stand still. From core insurance operations to engineering and consulting services, we reimagine how insurance works. What truly sets us apart are our people and the trusted partnerships we build, anchored in our values of expertise, integrity, and empowerment. We don't support the business. We shape it.\nJob role\nThe Pricing Technology team is a recently formed unit within the Global Pricing department at AGCS. The team is responsible for maintaining and further developing the pricing tool system landscape. You will join an international department located across London, Munich, Bucharest, Chicago and New York.\nAGCS is implementing a major expansion of its technical pricing capabilities. As part of this, work has been initiated to modernize the pricing tool deployment across a number of tools, including Python, Hx Renew, the WTW Radar suite and other technologies.\nIn this role, you will report to the Head of Pricing Technology and support him and other senior team members to drive forward the pricing development efforts of the Pricing Technology team. This will involve collaborating with the line of business and the underwriter units to deliver new pricing tools and enhancements to our existing pricing tools. It is a fantastic opportunity to shape the pricing direction at AGCS whilst having exposure to a spread of pricing technologies.\nWhat You Will Do\nImplement, maintain and enhance our pricing tools across various platforms;\nAdhere to the AGCS Hx Renew build and testing standards;\nWork closely with third party providers delivering supplementary development;\nWork together with AGCS Pricing and Underwriting teams to understand and ensure accurate delivery of their requirements;\nCollaborate effectively with IT on the integration of our pricing tools with the AGCS IT landscape;\nMaintain our pricing tool design principles and contribute to their development;\nDeliver pricing updates with a focus on quality, ensuring they’re peer reviewed and tested comprehensively;\nEstablish an excellent working relationship with all stakeholders to ensure their long-term support for our pricing tools;\nSuccessfully collaborate across the Global Pricing team and all AGCS departments.\nWhat You Bring\nEither: Hands-on experience in Python and/or Hx Renew development, with a minimum of 2 years designing and building solutions for production environments. Demonstrated familiarity with a broad range of platform features and capabilities; Or: Solid development background in procedural or object-oriented programming languages (e.g. C++) with demonstrable experience building production-grade solutions. Proven ability to transition quickly between programming languages and adapt to new technology stacks.\nPrevious experience in the insurance industry is a strong advantage;\nWe highly welcome candidates with a genuine interest and affinity for Information Technology (IT) and Generative Artificial Intelligence (GenAI), as these attributes are considered valuable assets to our team.\nYou have\nStrong understanding of mathematical techniques. Actuarial background is an advantage;\nProblem solving mentality;\nExposure to data visualization and/or wider user interface design an advantage;\nHigh attention to detail with a focus on building systematic controls to ensure quality of delivery;\nAbility to build strong working relationships with peers, management and the business areas.\nExperience of successfully working in close partnership with Pricing, Underwriting and IT teams an advantage;\nExperienced in discussing technical information to a non-technical audience;\nAbility to work in an international / virtual environment.\nWhat We Offer\nWe support your well-being\nAccess dedicated counseling services, mental health resources, and well-being sessions designed to keep you feeling your best\nEnjoy a personalized benefits package through a monthly budget on the Benefit platform, covering medical subscriptions, meal tickets, private pension plans, life insurance, Allianz Tiriac exclusive insurance discounts, and many more.\nPrioritize what truly matters with time off on your birthday, additional vacation days for each year with Allianz (up to five extra days), Paid leave on December 24th and 31st, plus the flexibility to swap weekend holidays for extra days off, and special allowances for significant life events.\nWe invest in your growth\nTake advantage of an extensive learning curriculum tailored to support your career growth and meet your professional needs, with access to a wide range of technical and soft skills trainings, international certifications (including Agile, Lean Six Sigma, PRINCE2, ITIL, IFOA, ACCA, IACCM, and more), learning resources from LinkedIn and Allianz platforms, language development opportunities (German, French, English), and our dedicated Leadership Program to help you reach the next level.\nWe value you and your work\nWe acknowledge and recognize your work through performance-based rewards to celebrate your achievements, team, and individual recognition programs to celebrate your contributions and internal referral bonuses.\nYour personal information, including sensitive data, may be shared with Hiring Managers to evaluate your suitability for the role. Only candidates who meet the criteria will be contacted, and all applications will be treated with strict confidentiality.\nAllianz Group is one of the most trusted insurance and asset management companies in the world. Caring for our employees, their ambitions, dreams and challenges is what makes us a unique employer.\nWe are united by a shared commitment: to put our customers first and at the center of everything we do. Their needs inspire our thinking and guide our actions.\nTogether, we can build an environment where everyone feels empowered and confident to explore, grow and shape a better future – for our customers and for the world around us. At Allianz, we stand for unity: we believe that a united world is a more prosperous world, and we are dedicated to consistently advocating for equal opportunities for all. The foundation for this is our inclusive workplace, where people and performance both matter, and where integrity, fairness, inclusion and trust are at the heart of our culture.\nWe therefore welcome applications regardless of ethnicity or cultural Internal background, age, gender, nationality, religion, social class, disability or sexual orientation, or any other characteristics protected under applicable local laws and regulations.\nJoin us.\nLet's care for tomorrow."
+      "description": ""
     },
     {
       "id": "4492809399",
       "company": "GlobalLogic",
       "title": "Principal Python Engineer (with AI) IRC308850",
       "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/principal-python-engineer-with-ai-irc308850-at-globallogic-4492809399?position=10&pageNum=1&refId=AGCZJsWORYsXwVRwaM25FQ%3D%3D&trackingId=0c1zda4Mv7aNxwUQnQzpAw%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/principal-python-engineer-with-ai-irc308850-at-globallogic-4492809399?position=1&pageNum=2&refId=A3XiiA4qL0zPF7YW55h61w%3D%3D&trackingId=tgEftTyzYmZlOBzu0%2BAU1w%3D%3D",
       "source": "linkedin",
-      "description": "Description\nWe are partnering with a leading Nordic financial services group to transform their compliance operations through Generative AI. Collaborating directly with the client’s Compliance department, our team builds intelligent knowledge retrieval systems and autonomous AI agents that streamline regulatory analysis and risk workflows within a high-security banking environment.\nRequirements\nCore Engineering: Strong proficiency in Python, API development, containerized deployments, and modern MLOps/LLMOps practices. GenAI & Cloud Expertise: 4+ years in software/AI engineering with hands-on experience deploying production LLM solutions on Google Cloud Vertex AI.\nRAG & Agentic Systems: Proven experience building RAG / Knowledge Engineering architectures (vector databases, semantic search) and AI Agent frameworks (orchestration, memory, function calling).\nJob responsibilities\nVertex AI Engineering: Design, deploy, and scale production GenAI applications on Google Cloud’s Vertex AI, focusing on reliability, latency, and enterprise security.\nRAG & Knowledge Engineering: Architect end-to-end Retrieval-Augmented Generation (RAG) pipelines—including document parsing, chunking, embeddings, and hybrid search—to ground AI outputs in complex regulatory documentation.\nAI Agent Development: Build and orchestrate autonomous and human-in-the-loop AI agents capable of multi-step reasoning, tool integration, and automated compliance task execution.\nWhat we offer\nEmpowering Projects:\nWith 500+ clients spanning diverse industries and domains, we provide an exciting opportunity to contribute to groundbreaking projects that leverage cutting-edge technologies. As a team, we engineer digital products that positively impact people’s lives.\nEmpowering Growth:\nWe foster a culture of continuous learning and professional development. Our dedication is to provide timely and comprehensive assistance for every consultant through our dedicated Learning & Development team, ensuring their continuous growth and success.\nDE&I Matters:\nAt GlobalLogic, we deeply value and embrace\ndiversity\n. We are dedicated to providing\nequal\nopportunities for all individuals, fostering an\ninclusive\nand empowering work environment.\nCareer Development:\nOur corporate culture places a strong emphasis on career development, offering abundant opportunities for growth. Regular interactions with our teams ensure their engagement, motivation, and recognition. We empower our team members to pursue their career goals with confidence and enthusiasm.\nComprehensive Benefits:\nIn addition to equitable compensation, we provide a comprehensive benefits package that prioritizes the overall well-being of our consultants. We genuinely care about their health and strive to create a positive work environment.\nFlexible Opportunities:\nAt GlobalLogic, we prioritize work-life balance by offering flexible opportunities tailored to your lifestyle. Explore relocation and rotation options for diverse cultural and professional experiences in different countries with our company.\nAbout GlobalLogic\nGlobalLogic, a Hitachi Group Company, is a trusted digital engineering partner to the world’s largest and most forward-thinking companies. Since 2000, we’ve been at the forefront of the digital revolution – helping create some of the most innovative and widely used digital products and experiences. Today we continue to collaborate with clients in transforming businesses and redefining industries through intelligent products, platforms, and services."
+      "description": ""
     },
     {
       "id": "4495809941",
       "company": "Schwarz Digits Romania",
       "title": "Python & Cloud Native Software Engineer (m/f/d)",
       "location": "Bucharest Metropolitan Area",
-      "href": "https://ro.linkedin.com/jobs/view/python-cloud-native-software-engineer-m-f-d-at-schwarz-digits-romania-4495809941?position=5&pageNum=2&refId=0k8Cru1qtuiQBDPiwZGUhQ%3D%3D&trackingId=fS%2BKWmBVxzFGbJHOclT%2FNw%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/python-cloud-native-software-engineer-m-f-d-at-schwarz-digits-romania-4495809941?position=4&pageNum=2&refId=A3XiiA4qL0zPF7YW55h61w%3D%3D&trackingId=Gcqg30AA5ZQh83rXMRsscw%3D%3D",
       "source": "linkedin",
-      "description": "Company Overview\nSchwarz Digits creates the technological foundation for digital sovereignty in Europe. As the IT and digital division of the Schwarz Group, we develop and manage the IT infrastructures for the retail divisions Lidl and Kaufland, as well as Schwarz Production and PreZero. At the same time, we operate as an independent provider in the external market to support companies across Europe in their digital transformation. We bundle our core services in the areas of Cloud, Cyber Security, Data & AI, Communication, and Workspace.\nThe Impact You Will Create\nYou develop innovative features for our\nPLM platform\n(Product Lifecycle Management).\nYou actively shape the\narchitectural design of our cloud-native infrastructure\n.\nYou support the\ncontinuous development of our systems\nwith your expertise.\nYou\nwork closely with our service providers\n.\nExperience And Skills You Will Need\nCore Python & Frameworks\n: Strong proficiency in\nPython\n3.x (OOP) and experience with web/backend frameworks such as\nFlask\n,\nDash\n, or\nRESTful architectures\n.\nExperience with React, CSS.\nIntegration & Scripting\n: Experience in building\nREST APIs\n,\nautomation\nscripts, and\ndatabase\nconnections (SQL, ORM).\nContainerization & Orchestration\n: Practical experience with\nDocker\nand container platforms like\nKubernetes\nor\nRed Hat OpenShift\n.\nCloud Environments\n: Hands-on expertise with\ncloud platforms\n(e.g., AWS or Azure).\nDevOps & APIs:\nFamiliarity with building\nCI/CD pipelines\n(e.g., GitLab CI / GitHub Actions) and working with REST/OpenAPI architectures.\nPLM & Industrial Context\n: Understanding of\nProduct Lifecycle Management (PLM)\nand integrations with systems like SAP or CAD.\nAgile Practices\n: Comfortable working in agile setups with strong technical documentation skills.\nNice to have\nPlatform Expertise\n: Prior experience with the\nCONTACT Elements\nFramework or similar platforms for backend customization or workflow development, and low-code/Python extensions is a strong plus.\nOur Offer\n25 days annual leave + 1 day annual leave after 5 years in the company\nMeal tickets\nAdditional health insurance\nA good work life balance with flexible working time\nA pleasant and diverse environment with regular events, team buildings and stimulating activities\nA huge array of tools & technologies available on the spot and ready for a steady personal development\nVariety of opportunities with one of the strongest and largest retail companies in the world\nYou will be part of an international team composed of people from different countries and backgrounds\nOnboarding and support/mentoring"
+      "description": ""
     },
     {
-      "id": "4498603707",
-      "company": "Stefanini EMEA",
-      "title": "Python AWS Developer",
-      "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/python-aws-developer-at-stefanini-emea-4498603707?position=2&pageNum=2&refId=0k8Cru1qtuiQBDPiwZGUhQ%3D%3D&trackingId=tVzQHvajLRc0WlpDpr%2FDAw%3D%3D",
-      "source": "linkedin",
-      "description": "Job Description\nAs a Python (and Java) AWS Developer, you will be integrated into the Foundation squad, and you will be in charge of the implementation/maintenance of services (application code and infrastructure as code) for different features linked to companies and risk on them (notification/notepad/company synthesis). You will also be in charge of managing & supervising the services in production.\nJob Responsibilities:\nImplement features following best practices and ensure compliance with the architecture and security guidelines;\nAbility to work closely with your team members and the other development teams but also to work autonomously;\nAbility to deploy, run and monitor the applications;\nOn-call duty on a reasonable basis.\nJob Requirements\nAt least 4 years of experience;\nApplication Architecture and Design Principles;\nLanguages: Python (80%), C, Java (20%) / TypeScript, Terraform;\nFrameworks & Technologies: Swagger, Gitlab (VCS, CI/CD), Spring Boot, Grafana, Prometheus, Dynatrace, Terraform;\nCloud Platforms and AWS Services: ALB, DynamoDB, ECS, EMR, Fargate, Kinesis, Lambdas, RDS, SNS, SQS, SFN;\nStructured, analytical mindset, team player, communication;\nFamiliar with Agile methods (Scrum, Kanban);\nAdvanced English language skills are mandatory;\nFrench language is nice to have.\nThis job description outlines the general nature and level of work performed by employees within this classification and is not intended to be a comprehensive inventory of all duties and responsibilities. Additionally, the responsibility to possess the necessary employment documents for this country rests with the candidate.\nWhat We Offer\nYou will find here not only an environment where you can do meaningful work and feel supported, but also a benefits package designed to foster your growth and well-being:\nSoft skills and technical training for current and emerging products and technologies;\nMentoring programs that connect you with mentors from around the world;\nEmployee Assistance Programs to support your well-being, both personally and professionally;\nCareer development opportunities to grow within the team;\nSpecial referral bonuses for recommending friends;\nA friendly team eager to welcome you.\nAbout Us\nStefanini is a Brazilian multinational company with 39 years of experience and presence in 41 countries. With more than 35,000 employees, we co-create solutions for a better future, driving digital transformation with a focus on real results.\nWe operate in an integrated way through 7 specialized business units: Consulting (Technology and Business Agility), Analytics & AI, Banking & Payments, Cybersecurity, Manufacturing 4.0, and Digital Marketing. We are a group that breathes collaboration and offers a dynamic environment where you will learn by doing, grow alongside the team, and have space to contribute with ideas and projects.\nIf you are looking for a place to develop, innovate, and be part of something bigger, then Stefanini is your place.\nOur Commitment To Inclusion And Fairness\nAt Stefanini, we are fostering a workplace where it is safe to express oneself, and everyone is treated with dignity, respect, and fairness. We welcome people of all backgrounds, regardless of race, ethnicity, color, nationality, gender, gender identity or expression, sexual orientation, age, religion, belief, and disability.\nEvery individual is encouraged to be their authentic self, as diverse perspectives strengthen our teams, drive innovation, and contribute to our success.\nOur recruitment process is designed to be fair, consistent, and inclusive. We act in a transparent and fair manner in our employment practices, ensuring that all employees receive equitable compensation for their contributions, regardless of their background.\nWhat's Next\nIt's best to apply today because job postings can be taken down, and we wouldn't want you to miss this opportunity. In case you need further information, just send us a message at recruitmentEMEA@stefanini.com, and we'll be happy to assist!"
-    },
-    {
-      "id": "4490664258",
-      "company": "SIBS ROMANIA",
-      "title": "Python Backend Developer",
-      "location": "Bucharest Metropolitan Area",
-      "href": "https://ro.linkedin.com/jobs/view/python-backend-developer-at-sibs-romania-4490664258?position=4&pageNum=0&refId=bsmXWm6I0LYXOW2ef9BqBw%3D%3D&trackingId=MsqLDieP9wlCDBbWVgVoqQ%3D%3D",
+      "id": "4486161038",
+      "company": "Luxoft",
+      "title": "Python AI Engineer | LLMs & AI Automation | Bucharest, Romania",
+      "location": "Bucharest, Romania",
+      "href": "https://ro.linkedin.com/jobs/view/python-ai-engineer-llms-ai-automation-bucharest-romania-at-luxoft-4486161038?position=6&pageNum=13&refId=WdJf6o3gMrErSzN9I%2FBuhA%3D%3D&trackingId=V4wgfQdBQpecfnKtAQiaJA%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -229,7 +175,16 @@
       "company": "Undelucram.ro",
       "title": "Python Backend Developer",
       "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/python-backend-developer-at-undelucram-ro-4482940486?position=7&pageNum=0&refId=bsmXWm6I0LYXOW2ef9BqBw%3D%3D&trackingId=BQ4TgZKUHe5RBCwA3nvSbw%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/python-backend-developer-at-undelucram-ro-4482940486?position=6&pageNum=0&refId=NluvZMdqyUGqZA9%2FpcVEbw%3D%3D&trackingId=%2FMB0GQKsnoGp7Sv0lWCuXA%3D%3D",
+      "source": "linkedin",
+      "description": ""
+    },
+    {
+      "id": "4483832554",
+      "company": "Undelucram.ro",
+      "title": "Python Backend Developer",
+      "location": "Bucharest, Bucharest, Romania",
+      "href": "https://ro.linkedin.com/jobs/view/python-backend-developer-at-undelucram-ro-4483832554?position=1&pageNum=23&refId=VORHxwdL%2BOfAalHvZMXkDg%3D%3D&trackingId=SEgBdd6Qr9GTVY8PshBPBQ%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -238,7 +193,7 @@
       "company": "Luxoft",
       "title": "Python Developer",
       "location": "Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/python-developer-at-luxoft-4499236482?position=10&pageNum=2&refId=0k8Cru1qtuiQBDPiwZGUhQ%3D%3D&trackingId=plL1sJ40Mdgswh1Rarf83g%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/python-developer-at-luxoft-4499236482?position=9&pageNum=2&refId=A3XiiA4qL0zPF7YW55h61w%3D%3D&trackingId=uEsxMfsBQhnFr8ukWFqLfQ%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -247,7 +202,16 @@
       "company": "Raiffeisen Tech Romania",
       "title": "Python Developer",
       "location": "Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/python-developer-at-raiffeisen-tech-romania-4490445981?position=2&pageNum=0&refId=bsmXWm6I0LYXOW2ef9BqBw%3D%3D&trackingId=V0XoSvKTUjyhCaIFVNKOlg%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/python-developer-at-raiffeisen-tech-romania-4490445981?position=2&pageNum=0&refId=NluvZMdqyUGqZA9%2FpcVEbw%3D%3D&trackingId=a%2B0Mv0JJn2ks0QxjbBBwjQ%3D%3D",
+      "source": "linkedin",
+      "description": ""
+    },
+    {
+      "id": "4499966056",
+      "company": "Bertrandt Group",
+      "title": "Python Developer for Test Automation in Automotive",
+      "location": "Bucharest, Romania",
+      "href": "https://ro.linkedin.com/jobs/view/python-developer-for-test-automation-in-automotive-at-bertrandt-group-4499966056?position=5&pageNum=4&refId=8o2Hq1%2BfTJxhWLZ5RRrcxw%3D%3D&trackingId=0Y1xXJrbt0QAuS45a2HymQ%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -256,7 +220,52 @@
       "company": "Phi Partners",
       "title": "Python Developer – Risk Platform",
       "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/python-developer-%E2%80%93-risk-platform-at-phi-partners-4288020517?position=9&pageNum=0&refId=bsmXWm6I0LYXOW2ef9BqBw%3D%3D&trackingId=dbNIgWTaYnYmbfqxfb2mcA%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/python-developer-%E2%80%93-risk-platform-at-phi-partners-4288020517?position=8&pageNum=0&refId=NluvZMdqyUGqZA9%2FpcVEbw%3D%3D&trackingId=w21%2F6yxuLfKYBXKkZpmEfg%3D%3D",
+      "source": "linkedin",
+      "description": ""
+    },
+    {
+      "id": "4495834150",
+      "company": "Luxoft",
+      "title": "Python Test Automation Engineer – Robot Framework & Automotive (Bucharest)",
+      "location": "Bucharest, Bucharest, Romania",
+      "href": "https://ro.linkedin.com/jobs/view/python-test-automation-engineer-%E2%80%93-robot-framework-automotive-bucharest-at-luxoft-4495834150?position=6&pageNum=24&refId=BHDyf2iNRpFEDqSDKtN6Fw%3D%3D&trackingId=rQ3qLB378vQzTkAbxw%2Bj2Q%3D%3D",
+      "source": "linkedin",
+      "description": ""
+    },
+    {
+      "id": "4500431359",
+      "company": "Luxoft",
+      "title": "QA Automation (Python) with Networking",
+      "location": "Bucharest Metropolitan Area",
+      "href": "https://ro.linkedin.com/jobs/view/qa-automation-python-with-networking-at-luxoft-4500431359?position=7&pageNum=19&refId=ElWtHFxb%2BIbSU8I0nsbGbQ%3D%3D&trackingId=yPpgD6ayHEjolaSJyExxZg%3D%3D",
+      "source": "linkedin",
+      "description": ""
+    },
+    {
+      "id": "4496463891",
+      "company": "Luxoft",
+      "title": "QA Automation Engineer (Python & Networking)",
+      "location": "Bucharest, Romania",
+      "href": "https://ro.linkedin.com/jobs/view/qa-automation-engineer-python-networking-at-luxoft-4496463891?position=6&pageNum=20&refId=wVyq9rdM1YCpEKve055T2g%3D%3D&trackingId=Fw1WifQnu7cAD4CcxsCNpw%3D%3D",
+      "source": "linkedin",
+      "description": ""
+    },
+    {
+      "id": "4494645426",
+      "company": "Luxoft",
+      "title": "Regular Automotive Test Engineer with Python",
+      "location": "Bucharest Metropolitan Area",
+      "href": "https://ro.linkedin.com/jobs/view/regular-automotive-test-engineer-with-python-at-luxoft-4494645426?position=1&pageNum=21&refId=VzOHQ3P3Wb2yufMys5BjnA%3D%3D&trackingId=gRg4%2FdhSBouefbkSi%2FcXnw%3D%3D",
+      "source": "linkedin",
+      "description": ""
+    },
+    {
+      "id": "4493651278",
+      "company": "Luxoft",
+      "title": "Senior AI Quality Assurance Automation Engineer with Python",
+      "location": "Bucharest Metropolitan Area",
+      "href": "https://ro.linkedin.com/jobs/view/senior-ai-quality-assurance-automation-engineer-with-python-at-luxoft-4493651278?position=10&pageNum=20&refId=wVyq9rdM1YCpEKve055T2g%3D%3D&trackingId=hE%2FtrBZQFlMMV%2FjXWIIUvw%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -265,7 +274,25 @@
       "company": "Kake",
       "title": "Senior AI/LLM Engineer (Python) - Remote",
       "location": "Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-ai-llm-engineer-python-remote-at-kake-4488524748?position=7&pageNum=3&refId=lA2AeA4LYshx4K4A3yam1Q%3D%3D&trackingId=MuAJBu%2FrHVbwjLnFgv8BsA%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/senior-ai-llm-engineer-python-remote-at-kake-4488524748?position=5&pageNum=3&refId=ViExOxJzp7m4yRcSRqmHyQ%3D%3D&trackingId=kRADPRmn0ibJu901NoTgRQ%3D%3D",
+      "source": "linkedin",
+      "description": ""
+    },
+    {
+      "id": "4492615503",
+      "company": "Luxoft",
+      "title": "Senior Automotive Python Test Engineer - Test Coordinator_Bucharest",
+      "location": "Bucharest Metropolitan Area",
+      "href": "https://ro.linkedin.com/jobs/view/senior-automotive-python-test-engineer-test-coordinator-bucharest-at-luxoft-4492615503?position=10&pageNum=19&refId=ElWtHFxb%2BIbSU8I0nsbGbQ%3D%3D&trackingId=%2BzYo6N%2FpRRt7%2FzMMBo2WGA%3D%3D",
+      "source": "linkedin",
+      "description": ""
+    },
+    {
+      "id": "4502168897",
+      "company": "BairesDev",
+      "title": "Senior Backend Engineer (Python & Kafka) - Remote Work",
+      "location": "Bucharest, Romania",
+      "href": "https://ro.linkedin.com/jobs/view/senior-backend-engineer-python-kafka-remote-work-at-bairesdev-4502168897?position=4&pageNum=1&refId=cgy6mUaPKTKcLBfExtyb4w%3D%3D&trackingId=3x%2F4MBnRBPq8rIfAE03X0w%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -274,7 +301,97 @@
       "company": "Kake",
       "title": "Senior Backend Engineer (TypeScript/Python/C#) - Remote",
       "location": "Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-backend-engineer-typescript-python-c%23-remote-at-kake-4484354960?position=6&pageNum=3&refId=lA2AeA4LYshx4K4A3yam1Q%3D%3D&trackingId=4hvpP62z28MZgUF3R8HiYw%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/senior-backend-engineer-typescript-python-c%23-remote-at-kake-4484354960?position=4&pageNum=3&refId=ViExOxJzp7m4yRcSRqmHyQ%3D%3D&trackingId=gYjjwKXBbUx3WuG54R%2Fd3A%3D%3D",
+      "source": "linkedin",
+      "description": ""
+    },
+    {
+      "id": "4498126433",
+      "company": "Adecco",
+      "title": "Senior Data Engineer (AWS/Azure, Snowflake, Python)",
+      "location": "Bucharest, Romania",
+      "href": "https://ro.linkedin.com/jobs/view/senior-data-engineer-aws-azure-snowflake-python-at-adecco-4498126433?position=6&pageNum=9&refId=yZyZyan48xvLYloMuEL7YA%3D%3D&trackingId=1orHFdCmayzuojjP0%2FU%2BAQ%3D%3D",
+      "source": "linkedin",
+      "description": ""
+    },
+    {
+      "id": "4492441552",
+      "company": "Luxoft",
+      "title": "Senior Data Engineer (SQL, Python & Cloud)",
+      "location": "Bucharest, Romania",
+      "href": "https://ro.linkedin.com/jobs/view/senior-data-engineer-sql-python-cloud-at-luxoft-4492441552?position=2&pageNum=17&refId=D5EgebuTJgkAHkDcVVEYFA%3D%3D&trackingId=vrGwekbXn7IQ77cx%2B1idVg%3D%3D",
+      "source": "linkedin",
+      "description": ""
+    },
+    {
+      "id": "4492452299",
+      "company": "Luxoft",
+      "title": "Senior Data Engineer (SQL, Python & Cloud)",
+      "location": "Bucharest, Romania",
+      "href": "https://ro.linkedin.com/jobs/view/senior-data-engineer-sql-python-cloud-at-luxoft-4492452299?position=1&pageNum=17&refId=D5EgebuTJgkAHkDcVVEYFA%3D%3D&trackingId=CffPzk4bnY70Og26k5JxnQ%3D%3D",
+      "source": "linkedin",
+      "description": ""
+    },
+    {
+      "id": "4492789869",
+      "company": "Luxoft",
+      "title": "Senior Data Engineer (SQL, Python & Cloud)",
+      "location": "Bucharest, Romania",
+      "href": "https://ro.linkedin.com/jobs/view/senior-data-engineer-sql-python-cloud-at-luxoft-4492789869?position=4&pageNum=17&refId=D5EgebuTJgkAHkDcVVEYFA%3D%3D&trackingId=l9Q2%2FZe2HOBWYksGhh7wvg%3D%3D",
+      "source": "linkedin",
+      "description": ""
+    },
+    {
+      "id": "4499239529",
+      "company": "Luxoft",
+      "title": "Senior Data Engineer (SQL, Python & Cloud)",
+      "location": "Bucharest, Romania",
+      "href": "https://ro.linkedin.com/jobs/view/senior-data-engineer-sql-python-cloud-at-luxoft-4499239529?position=8&pageNum=17&refId=D5EgebuTJgkAHkDcVVEYFA%3D%3D&trackingId=x37f4kDLkwSBUsRBuYPAcw%3D%3D",
+      "source": "linkedin",
+      "description": ""
+    },
+    {
+      "id": "4500672674",
+      "company": "Luxoft",
+      "title": "Senior Data Engineer (SQL, Python & Cloud)",
+      "location": "Bucharest Metropolitan Area",
+      "href": "https://ro.linkedin.com/jobs/view/senior-data-engineer-sql-python-cloud-at-luxoft-4500672674?position=5&pageNum=17&refId=D5EgebuTJgkAHkDcVVEYFA%3D%3D&trackingId=7Z6Z35ZxEUZ2AEHu9aMrlQ%3D%3D",
+      "source": "linkedin",
+      "description": ""
+    },
+    {
+      "id": "4484055936",
+      "company": "Luxoft",
+      "title": "Senior Data Engineer | Python, PySpark & SQL",
+      "location": "Bucharest Metropolitan Area",
+      "href": "https://ro.linkedin.com/jobs/view/senior-data-engineer-python-pyspark-sql-at-luxoft-4484055936?position=8&pageNum=16&refId=PSt9pahltmM2vD8ksQOgBw%3D%3D&trackingId=7lfA%2F7yheQlHKUQx%2BWdTeQ%3D%3D",
+      "source": "linkedin",
+      "description": ""
+    },
+    {
+      "id": "4473280084",
+      "company": "Luxoft",
+      "title": "Senior Data Engineer | Python, SQL & Google Cloud (1 day/ week from the office)",
+      "location": "Bucharest, Romania",
+      "href": "https://ro.linkedin.com/jobs/view/senior-data-engineer-python-sql-google-cloud-1-day-week-from-the-office-at-luxoft-4473280084?position=6&pageNum=17&refId=D5EgebuTJgkAHkDcVVEYFA%3D%3D&trackingId=CZROs0jE8FHGcbtgN%2B2ANw%3D%3D",
+      "source": "linkedin",
+      "description": ""
+    },
+    {
+      "id": "4492293928",
+      "company": "Deutsche Bank",
+      "title": "Senior Data Engineer – Python & BigQuery (f/m/x)",
+      "location": "Bucharest, Bucharest, Romania",
+      "href": "https://ro.linkedin.com/jobs/view/senior-data-engineer-%E2%80%93-python-bigquery-f-m-x-at-deutsche-bank-4492293928?position=6&pageNum=16&refId=PSt9pahltmM2vD8ksQOgBw%3D%3D&trackingId=2gX0GKW4XtOUoMCVg%2Ft0Fg%3D%3D",
+      "source": "linkedin",
+      "description": ""
+    },
+    {
+      "id": "4502178786",
+      "company": "BairesDev",
+      "title": "Senior Full Stack Engineer (React & Python) - Remote Work",
+      "location": "Bucharest, Romania",
+      "href": "https://ro.linkedin.com/jobs/view/senior-full-stack-engineer-react-python-remote-work-at-bairesdev-4502178786?position=8&pageNum=13&refId=WdJf6o3gMrErSzN9I%2FBuhA%3D%3D&trackingId=7cb9NgNmlBt1rdlqQxxggw%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -283,7 +400,16 @@
       "company": "Procter & Gamble",
       "title": "Senior Full Stack Software Engineer (React & Python)",
       "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-full-stack-software-engineer-react-python-at-procter-gamble-4486233187?position=10&pageNum=3&refId=lA2AeA4LYshx4K4A3yam1Q%3D%3D&trackingId=L%2F5DYCDZ7KKFYGBKV3ilww%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/senior-full-stack-software-engineer-react-python-at-procter-gamble-4486233187?position=9&pageNum=3&refId=ViExOxJzp7m4yRcSRqmHyQ%3D%3D&trackingId=iy8X%2BA03VxuDGUkIo95PGw%3D%3D",
+      "source": "linkedin",
+      "description": ""
+    },
+    {
+      "id": "4487629079",
+      "company": "Undelucram.ro",
+      "title": "Senior Full Stack Software Engineer (React & Python)",
+      "location": "Bucharest, Bucharest, Romania",
+      "href": "https://ro.linkedin.com/jobs/view/senior-full-stack-software-engineer-react-python-at-undelucram-ro-4487629079?position=7&pageNum=13&refId=WdJf6o3gMrErSzN9I%2FBuhA%3D%3D&trackingId=9kiCJUvv3DFm2U6UlpCIaQ%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -292,16 +418,7 @@
       "company": "Luxoft",
       "title": "Senior Python AI Developer",
       "location": "Bucharest Metropolitan Area",
-      "href": "https://ro.linkedin.com/jobs/view/senior-python-ai-developer-at-luxoft-4448853704?position=4&pageNum=2&refId=0k8Cru1qtuiQBDPiwZGUhQ%3D%3D&trackingId=jtF66mV3%2BJPxTT%2FD544x7w%3D%3D",
-      "source": "linkedin",
-      "description": ""
-    },
-    {
-      "id": "4410729880",
-      "company": "Deutsche Bank",
-      "title": "Senior Python AI Engineer - Credit Risk technology (f/m/x)",
-      "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-python-ai-engineer-credit-risk-technology-f-m-x-at-deutsche-bank-4410729880?position=2&pageNum=3&refId=lA2AeA4LYshx4K4A3yam1Q%3D%3D&trackingId=Ls8dy5u8KxXrulOEfGiWNA%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/senior-python-ai-developer-at-luxoft-4448853704?position=3&pageNum=2&refId=A3XiiA4qL0zPF7YW55h61w%3D%3D&trackingId=TnhIU1c55tPeoZLEnMApZA%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -310,7 +427,7 @@
       "company": "Accenture Romania",
       "title": "Senior Python Developer",
       "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-python-developer-at-accenture-romania-4489585880?position=1&pageNum=0&refId=bsmXWm6I0LYXOW2ef9BqBw%3D%3D&trackingId=Vl1bq2cuUtXVzNckPOg2nA%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/senior-python-developer-at-accenture-romania-4489585880?position=1&pageNum=0&refId=NluvZMdqyUGqZA9%2FpcVEbw%3D%3D&trackingId=Zx2cW48D9nbZqEh9eLHXuw%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -319,7 +436,7 @@
       "company": "nShift",
       "title": "Senior Python Developer",
       "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-python-developer-at-nshift-4472794466?position=3&pageNum=0&refId=bsmXWm6I0LYXOW2ef9BqBw%3D%3D&trackingId=QmR4a8mI6XhEAKYBcn165Q%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/senior-python-developer-at-nshift-4472794466?position=3&pageNum=0&refId=NluvZMdqyUGqZA9%2FpcVEbw%3D%3D&trackingId=Qrm03Izl8R6kHmg8YdU4OQ%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -328,7 +445,7 @@
       "company": "Cegeka",
       "title": "Senior Python Developer (B2B Romania)",
       "location": "Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-python-developer-b2b-romania-at-cegeka-4500715746?position=6&pageNum=0&refId=bsmXWm6I0LYXOW2ef9BqBw%3D%3D&trackingId=bVnlBL6C%2Br9zI6CGLQwtYg%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/senior-python-developer-b2b-romania-at-cegeka-4500715746?position=5&pageNum=0&refId=NluvZMdqyUGqZA9%2FpcVEbw%3D%3D&trackingId=bni%2Fw2gQBFPt6MGDtgyrXA%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -337,7 +454,7 @@
       "company": "Fliff Inc",
       "title": "Senior Python Engineer, Integration",
       "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-python-engineer-integration-at-fliff-inc-4476515105?position=3&pageNum=1&refId=AGCZJsWORYsXwVRwaM25FQ%3D%3D&trackingId=%2FqmGEl07SScmMmFispxZzA%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/senior-python-engineer-integration-at-fliff-inc-4476515105?position=1&pageNum=1&refId=cgy6mUaPKTKcLBfExtyb4w%3D%3D&trackingId=PUDc8QqVS9EowQiJsQFwwA%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -346,7 +463,52 @@
       "company": "VOIS",
       "title": "Senior Python Software Developer",
       "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-python-software-developer-at-vois-4497415226?position=8&pageNum=0&refId=bsmXWm6I0LYXOW2ef9BqBw%3D%3D&trackingId=KMZFE9TbgQTLkpGrHrWYvw%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/senior-python-software-developer-at-vois-4497415226?position=7&pageNum=0&refId=NluvZMdqyUGqZA9%2FpcVEbw%3D%3D&trackingId=YKHPMpa0jZS6567fE3a45A%3D%3D",
+      "source": "linkedin",
+      "description": ""
+    },
+    {
+      "id": "4495859339",
+      "company": "Luxoft",
+      "title": "Senior Python/Golang with Kubernetes Developer",
+      "location": "Bucharest Metropolitan Area",
+      "href": "https://ro.linkedin.com/jobs/view/senior-python-golang-with-kubernetes-developer-at-luxoft-4495859339?position=2&pageNum=14&refId=%2FyGuUP4VqBMqcXMaBc1MCQ%3D%3D&trackingId=IPr63Ho03JPnne1ZeajxUg%3D%3D",
+      "source": "linkedin",
+      "description": ""
+    },
+    {
+      "id": "4501366407",
+      "company": "Luxoft",
+      "title": "Senior Python/Golang with Kubernetes Developer",
+      "location": "Bucharest, Romania",
+      "href": "https://ro.linkedin.com/jobs/view/senior-python-golang-with-kubernetes-developer-at-luxoft-4501366407?position=1&pageNum=14&refId=%2FyGuUP4VqBMqcXMaBc1MCQ%3D%3D&trackingId=GIzqdhWSHamkNGtImyyFcg%3D%3D",
+      "source": "linkedin",
+      "description": ""
+    },
+    {
+      "id": "4503060651",
+      "company": "QualityAI",
+      "title": "Senior QA Automation Engineer - Python & Playwright",
+      "location": "Bucharest, Bucharest, Romania",
+      "href": "https://ro.linkedin.com/jobs/view/senior-qa-automation-engineer-python-playwright-at-qualityai-4503060651?position=1&pageNum=25&refId=%2FTC9jIiQkOqTuvJw3TudzA%3D%3D&trackingId=W2d6qEVPcePbYqSbDGbcGg%3D%3D",
+      "source": "linkedin",
+      "description": ""
+    },
+    {
+      "id": "4494121730",
+      "company": "Luxoft",
+      "title": "Senior QA Automation Lead | Python | Networking | AI",
+      "location": "Bucharest, Romania",
+      "href": "https://ro.linkedin.com/jobs/view/senior-qa-automation-lead-python-networking-ai-at-luxoft-4494121730?position=10&pageNum=22&refId=Bjxm%2FL2SB9gZdZspgz%2BToQ%3D%3D&trackingId=%2Fd59h%2F%2BZArTJjsvR28qH7g%3D%3D",
+      "source": "linkedin",
+      "description": ""
+    },
+    {
+      "id": "4489637345",
+      "company": "Canonical",
+      "title": "Senior Software Engineer - Python/Golang - Kubernetes",
+      "location": "Bucharest, Bucharest, Romania",
+      "href": "https://ro.linkedin.com/jobs/view/senior-software-engineer-python-golang-kubernetes-at-canonical-4489637345?position=9&pageNum=13&refId=WdJf6o3gMrErSzN9I%2FBuhA%3D%3D&trackingId=OW7x3R9PqeLde%2FhEAMVPKg%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -355,7 +517,7 @@
       "company": "Canonical",
       "title": "Senior Software Engineer - Python/MongoDB",
       "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-software-engineer-python-mongodb-at-canonical-4489647097?position=2&pageNum=1&refId=AGCZJsWORYsXwVRwaM25FQ%3D%3D&trackingId=tTkziocnNR3zRp%2FpI4osqg%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/senior-software-engineer-python-mongodb-at-canonical-4489647097?position=10&pageNum=0&refId=NluvZMdqyUGqZA9%2FpcVEbw%3D%3D&trackingId=SPf6%2BdNE3yuESlKmWW5hzw%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -364,16 +526,25 @@
       "company": "YouGov",
       "title": "Senior Software Engineer, Python (Remote)",
       "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-software-engineer-python-remote-at-yougov-4481707212?position=4&pageNum=1&refId=AGCZJsWORYsXwVRwaM25FQ%3D%3D&trackingId=b05jc3iHaBj68nDALxMM%2BQ%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/senior-software-engineer-python-remote-at-yougov-4481707212?position=7&pageNum=1&refId=cgy6mUaPKTKcLBfExtyb4w%3D%3D&trackingId=LC5oZmNqz5a6ByLc9pTFLA%3D%3D",
       "source": "linkedin",
       "description": ""
     },
     {
-      "id": "4501130912",
-      "company": "𝐊𝐞𝐲 𝐓𝐚𝐥𝐞𝐧𝐭𝐬",
-      "title": "Software Engineer (Data Integrations) with Python (hybrid, Bucharest))(CIM only)",
-      "location": "Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/software-engineer-data-integrations-with-python-hybrid-bucharest-cim-only-at-%F0%9D%90%8A%F0%9D%90%9E%F0%9D%90%B2-%F0%9D%90%93%F0%9D%90%9A%F0%9D%90%A5%F0%9D%90%9E%F0%9D%90%A7%F0%9D%90%AD%F0%9D%90%AC-4501130912?position=1&pageNum=1&refId=AGCZJsWORYsXwVRwaM25FQ%3D%3D&trackingId=KkuujJi6A%2BNfyCxgWcQjSw%3D%3D",
+      "id": "4495507219",
+      "company": "Luxoft",
+      "title": "Senior-Regular Automotive Test Engineer with Python",
+      "location": "Bucharest Metropolitan Area",
+      "href": "https://ro.linkedin.com/jobs/view/senior-regular-automotive-test-engineer-with-python-at-luxoft-4495507219?position=9&pageNum=19&refId=ElWtHFxb%2BIbSU8I0nsbGbQ%3D%3D&trackingId=ew1oxQ6VL0SN7B5qL9gJvw%3D%3D",
+      "source": "linkedin",
+      "description": ""
+    },
+    {
+      "id": "4468314952",
+      "company": "Telnyx",
+      "title": "Software Engineer (Python) — Programmable Networking",
+      "location": "Bucharest Metropolitan Area",
+      "href": "https://ro.linkedin.com/jobs/view/software-engineer-python-%E2%80%94-programmable-networking-at-telnyx-4468314952?position=6&pageNum=1&refId=cgy6mUaPKTKcLBfExtyb4w%3D%3D&trackingId=Bu5pVskYXEnNix9DcUe6cw%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -382,7 +553,7 @@
       "company": "Telnyx",
       "title": "Software Engineer (Python) — Programmable Networking",
       "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/software-engineer-python-%E2%80%94-programmable-networking-at-telnyx-4468329226?position=6&pageNum=1&refId=AGCZJsWORYsXwVRwaM25FQ%3D%3D&trackingId=4HSFNQLGWi3NrH2mwoKYPw%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/software-engineer-python-%E2%80%94-programmable-networking-at-telnyx-4468329226?position=5&pageNum=1&refId=cgy6mUaPKTKcLBfExtyb4w%3D%3D&trackingId=j%2FCiCD1w2KIR%2BZM0JOWQGw%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -391,7 +562,7 @@
       "company": "Bertrandt Group",
       "title": "Software Python Developer",
       "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/software-python-developer-at-bertrandt-group-4501252431?position=5&pageNum=1&refId=AGCZJsWORYsXwVRwaM25FQ%3D%3D&trackingId=B0EGWN9oKlr%2FD14DDF0yww%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/software-python-developer-at-bertrandt-group-4501252431?position=3&pageNum=1&refId=cgy6mUaPKTKcLBfExtyb4w%3D%3D&trackingId=%2BGHRkglekHn0yXSof13%2FqA%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -400,12 +571,48 @@
       "company": "Lenovo",
       "title": "Sr. Full Stack Engineer (Python&JavaScript)",
       "location": "Bucharest, Bucharest, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/sr-full-stack-engineer-python-javascript-at-lenovo-4497321845?position=3&pageNum=3&refId=lA2AeA4LYshx4K4A3yam1Q%3D%3D&trackingId=dTbSOE1myQnSgSg8bRcrBw%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/sr-full-stack-engineer-python-javascript-at-lenovo-4497321845?position=1&pageNum=3&refId=ViExOxJzp7m4yRcSRqmHyQ%3D%3D&trackingId=ITnvj%2Bb0Zn%2BQz1k7DB9QEg%3D%3D",
+      "source": "linkedin",
+      "description": ""
+    },
+    {
+      "id": "4486390993",
+      "company": "Bertrandt Group",
+      "title": "Test Automation Engineer (Python)",
+      "location": "Bucharest, Bucharest, Romania",
+      "href": "https://ro.linkedin.com/jobs/view/test-automation-engineer-python-at-bertrandt-group-4486390993?position=6&pageNum=25&refId=%2FTC9jIiQkOqTuvJw3TudzA%3D%3D&trackingId=xjLoL8pS%2FK3f9kXe8FCz2w%3D%3D",
+      "source": "linkedin",
+      "description": ""
+    },
+    {
+      "id": "4496463076",
+      "company": "Bertrandt Group",
+      "title": "Test Automation Engineer (Python)",
+      "location": "Bucharest, Romania",
+      "href": "https://ro.linkedin.com/jobs/view/test-automation-engineer-python-at-bertrandt-group-4496463076?position=7&pageNum=22&refId=Bjxm%2FL2SB9gZdZspgz%2BToQ%3D%3D&trackingId=brm2RtIV%2FnUJicWkZv%2FQHA%3D%3D",
+      "source": "linkedin",
+      "description": ""
+    },
+    {
+      "id": "4500719535",
+      "company": "Bertrandt Group",
+      "title": "Test Automation Engineer (Python)",
+      "location": "Bucharest, Romania",
+      "href": "https://ro.linkedin.com/jobs/view/test-automation-engineer-python-at-bertrandt-group-4500719535?position=3&pageNum=24&refId=BHDyf2iNRpFEDqSDKtN6Fw%3D%3D&trackingId=PFJ9Fx1YxIN5IcvQSHd2nw%3D%3D",
+      "source": "linkedin",
+      "description": ""
+    },
+    {
+      "id": "4455949461",
+      "company": "Faculty of Technical Sciences, University of Novi Sad",
+      "title": "Пракса – Python QA Automation Engineer",
+      "location": "Sector 6, Bucharest, Romania",
+      "href": "https://ro.linkedin.com/jobs/view/%D0%BF%D1%80%D0%B0%D0%BA%D1%81%D0%B0-%E2%80%93-python-qa-automation-engineer-at-faculty-of-technical-sciences-university-of-novi-sad-4455949461?position=5&pageNum=25&refId=%2FTC9jIiQkOqTuvJw3TudzA%3D%3D&trackingId=R%2F9jxLnQuZB7TNKBRJZ8CQ%3D%3D",
       "source": "linkedin",
       "description": ""
     }
   ],
-  "scraped_at": "2026-12-16T14:26:05+00:00",
+  "scraped_at": "2026-12-17T09:54:37+00:00",
   "query": {
     "title": "Python developer",
     "city": "Bucharest"
