@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-23T10:05:55+00:00",
+  "generated": "2026-12-24T10:26:09+00:00",
   "queries": [
     {
       "title": "Angular developer",
       "city": "Bucharest",
       "slug": "angular-developer-bucharest",
-      "total": 72,
-      "scrapedAt": "2026-12-23T10:05:55+00:00",
+      "total": 73,
+      "scrapedAt": "2026-12-24T10:26:09+00:00",
       "failedSources": [
         "ejobs"
       ]
@@ -15,8 +15,8 @@
       "title": "React developer",
       "city": "Bucharest",
       "slug": "react-developer-bucharest",
-      "total": 73,
-      "scrapedAt": "2026-12-23T10:05:55+00:00",
+      "total": 75,
+      "scrapedAt": "2026-12-24T10:26:09+00:00",
       "failedSources": [
         "ejobs"
       ]
@@ -25,8 +25,8 @@
       "title": "Java developer",
       "city": "Cluj-Napoca",
       "slug": "java-developer-cluj-napoca",
-      "total": 48,
-      "scrapedAt": "2026-12-23T10:05:55+00:00",
+      "total": 47,
+      "scrapedAt": "2026-12-24T10:26:09+00:00",
       "failedSources": [
         "ejobs"
       ]
@@ -35,8 +35,8 @@
       "title": "Python developer",
       "city": "Bucharest",
       "slug": "python-developer-bucharest",
-      "total": 71,
-      "scrapedAt": "2026-12-23T10:05:55+00:00",
+      "total": 70,
+      "scrapedAt": "2026-12-24T10:26:09+00:00",
       "failedSources": [
         "ejobs"
       ]
@@ -46,7 +46,7 @@
       "city": "Iasi",
       "slug": "qa-engineer-iasi",
       "total": 23,
-      "scrapedAt": "2026-12-23T10:05:55+00:00",
+      "scrapedAt": "2026-12-24T10:26:09+00:00",
       "failedSources": [
         "ejobs"
       ]
@@ -56,7 +56,7 @@
       "city": "Timisoara",
       "slug": "devops-engineer-timisoara",
       "total": 32,
-      "scrapedAt": "2026-12-23T10:05:55+00:00",
+      "scrapedAt": "2026-12-24T10:26:09+00:00",
       "failedSources": [
         "ejobs"
       ]
