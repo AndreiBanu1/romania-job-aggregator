@@ -1,14 +1,13 @@
 {
-  "generated": "2026-12-27T10:20:16+00:00",
+  "generated": "2026-12-28T11:35:13+00:00",
   "queries": [
     {
       "title": "Angular developer",
       "city": "Bucharest",
       "slug": "angular-developer-bucharest",
-      "total": 35,
-      "scrapedAt": "2026-12-27T10:20:16+00:00",
+      "total": 54,
+      "scrapedAt": "2026-12-28T11:35:13+00:00",
       "failedSources": [
-        "bestjobs",
         "ejobs"
       ]
     },
@@ -16,10 +15,9 @@
       "title": "React developer",
       "city": "Bucharest",
       "slug": "react-developer-bucharest",
-      "total": 33,
-      "scrapedAt": "2026-12-27T10:20:16+00:00",
+      "total": 73,
+      "scrapedAt": "2026-12-28T11:35:13+00:00",
       "failedSources": [
-        "bestjobs",
         "ejobs"
       ]
     },
@@ -27,10 +25,9 @@
       "title": "Java developer",
       "city": "Cluj-Napoca",
       "slug": "java-developer-cluj-napoca",
-      "total": 23,
-      "scrapedAt": "2026-12-27T10:20:16+00:00",
+      "total": 47,
+      "scrapedAt": "2026-12-28T11:35:13+00:00",
       "failedSources": [
-        "bestjobs",
         "ejobs"
       ]
     },
@@ -38,10 +35,9 @@
       "title": "Python developer",
       "city": "Bucharest",
       "slug": "python-developer-bucharest",
-      "total": 51,
-      "scrapedAt": "2026-12-27T10:20:16+00:00",
+      "total": 67,
+      "scrapedAt": "2026-12-28T11:35:13+00:00",
       "failedSources": [
-        "bestjobs",
         "ejobs"
       ]
     },
@@ -49,10 +45,9 @@
       "title": "QA engineer",
       "city": "Iasi",
       "slug": "qa-engineer-iasi",
-      "total": 5,
-      "scrapedAt": "2026-12-27T10:20:16+00:00",
+      "total": 21,
+      "scrapedAt": "2026-12-28T11:35:13+00:00",
       "failedSources": [
-        "bestjobs",
         "ejobs"
       ]
     },
@@ -60,10 +55,9 @@
       "title": "DevOps engineer",
       "city": "Timisoara",
       "slug": "devops-engineer-timisoara",
-      "total": 8,
-      "scrapedAt": "2026-12-27T10:20:16+00:00",
+      "total": 32,
+      "scrapedAt": "2026-12-28T11:35:13+00:00",
       "failedSources": [
-        "bestjobs",
         "ejobs"
       ]
     }

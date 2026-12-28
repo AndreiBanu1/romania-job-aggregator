@@ -1,19 +1,235 @@
 {
-  "total_jobs_found": 23,
+  "total_jobs_found": 47,
   "sources_summary": {
+    "bestjobs": 24,
     "linkedin": 23
   },
   "failed_sources": [
-    "bestjobs",
     "ejobs"
   ],
   "jobs": [
+    {
+      "id": "52069291",
+      "company": "",
+      "title": "Backend Security Engineer Remote",
+      "location": "Remote",
+      "href": "https://jobs.micro1.ai/post/6818a81f-b736-4734-8700-aa3375ab5cc4?referralCode=098d1da7-bf47-4b1a-aa3e-cd7f37db66d3&utm_source=referral&utm_medium=share&utm_campaign=job_referral",
+      "source": "bestjobs",
+      "description": ""
+    },
+    {
+      "id": "52082767",
+      "company": "BROADRIDGE",
+      "title": "Full Stack Developer (Java & C#)",
+      "location": "Cluj-Napoca, Romania",
+      "href": "https://www.bestjobs.eu/locuri-de-munca/full-stack-developer-java-c/52082767",
+      "source": "bestjobs",
+      "description": ""
+    },
+    {
+      "id": "52013659",
+      "company": "Moscu",
+      "title": "Java Developer / Integration Consultant",
+      "location": "Remote",
+      "href": "https://www.bestjobs.eu/locuri-de-munca/java-developer-integration-consultant-2/52013659",
+      "source": "bestjobs",
+      "description": ""
+    },
+    {
+      "id": "52076740",
+      "company": "Fairsource",
+      "title": "Java Fullstack Developer",
+      "location": "Remote",
+      "href": "https://www.bestjobs.eu/locuri-de-munca/java-fullstack-developer-23/52076740",
+      "source": "bestjobs",
+      "description": ""
+    },
+    {
+      "id": "52076712",
+      "company": "Dripify",
+      "title": "Java Team Lead",
+      "location": "Remote",
+      "href": "https://www.bestjobs.eu/locuri-de-munca/java-team-lead-25/52076712",
+      "source": "bestjobs",
+      "description": ""
+    },
+    {
+      "id": "52018866",
+      "company": "Vest Integrated Solutions",
+      "title": "Junior Java Developer",
+      "location": "Remote",
+      "href": "https://www.bestjobs.eu/locuri-de-munca/junior-java-developer-101/52018866",
+      "source": "bestjobs",
+      "description": ""
+    },
+    {
+      "id": "52077659",
+      "company": "BROADRIDGE",
+      "title": "Lead Full Stack Java Developer",
+      "location": "Cluj-Napoca, Romania",
+      "href": "https://www.bestjobs.eu/locuri-de-munca/lead-full-stack-java-developer-1/52077659",
+      "source": "bestjobs",
+      "description": ""
+    },
+    {
+      "id": "52078072",
+      "company": "Elastic",
+      "title": "Principal Java Engineer - Distributed Systems, Serverless - Elasticsearch",
+      "location": "Remote",
+      "href": "https://www.bestjobs.eu/locuri-de-munca/principal-java-engineer-distributed-systems-serverless-elasticsearch/52078072",
+      "source": "bestjobs",
+      "description": ""
+    },
+    {
+      "id": "52028239",
+      "company": "Circle Recruiting",
+      "title": "Python Backend Developer - Banking",
+      "location": "Remote",
+      "href": "https://www.bestjobs.eu/locuri-de-munca/python-backend-developer-banking/52028239",
+      "source": "bestjobs",
+      "description": ""
+    },
+    {
+      "id": "52081476",
+      "company": "Nagarro",
+      "title": "Senior Backend Developer (Golang)",
+      "location": "Remote",
+      "href": "https://www.bestjobs.eu/locuri-de-munca/senior-backend-developer-golang/52081476",
+      "source": "bestjobs",
+      "description": ""
+    },
+    {
+      "id": "52053374",
+      "company": "Proxify",
+      "title": "Senior Backend Developer (Node.js / Nest.js)",
+      "location": "Remote",
+      "href": "https://www.bestjobs.eu/locuri-de-munca/senior-backend-developer-node-js-nest-js/52053374",
+      "source": "bestjobs",
+      "description": ""
+    },
+    {
+      "id": "52057486",
+      "company": "Proxify",
+      "title": "Senior Backend Developer (Python)",
+      "location": "Remote",
+      "href": "https://www.bestjobs.eu/locuri-de-munca/senior-backend-developer-python-1/52057486",
+      "source": "bestjobs",
+      "description": ""
+    },
+    {
+      "id": "52081599",
+      "company": "GamDom",
+      "title": "Senior Backend Engineer",
+      "location": "Remote",
+      "href": "https://www.bestjobs.eu/locuri-de-munca/senior-backend-engineer-63/52081599",
+      "source": "bestjobs",
+      "description": ""
+    },
+    {
+      "id": "52078021",
+      "company": "Creative Chaos",
+      "title": "Senior Backend Engineer (Go / AWS Streaming)",
+      "location": "Remote",
+      "href": "https://www.bestjobs.eu/locuri-de-munca/senior-backend-engineer-go-aws-streaming/52078021",
+      "source": "bestjobs",
+      "description": ""
+    },
+    {
+      "id": "52072334",
+      "company": "Qiagen",
+      "title": "Senior Backend Software Engineer (Java)",
+      "location": "Cluj-Napoca, Romania",
+      "href": "https://www.bestjobs.eu/locuri-de-munca/senior-backend-software-engineer-java-1/52072334",
+      "source": "bestjobs",
+      "description": ""
+    },
+    {
+      "id": "52082755",
+      "company": "Wavestone Consulting",
+      "title": "Senior Java Developer / Software Architect (all genders)",
+      "location": "Remote",
+      "href": "https://www.bestjobs.eu/locuri-de-munca/senior-java-developer-software-architect-all-genders/52082755",
+      "source": "bestjobs",
+      "description": ""
+    },
+    {
+      "id": "52078073",
+      "company": "Elastic",
+      "title": "Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch",
+      "location": "Remote",
+      "href": "https://www.bestjobs.eu/locuri-de-munca/senior-java-engineer-distributed-systems-serverless-elasticsearch/52078073",
+      "source": "bestjobs",
+      "description": ""
+    },
+    {
+      "id": "52073637",
+      "company": "Qiagen",
+      "title": "Senior Software Engineer (Java/Scala)",
+      "location": "Cluj-Napoca, Romania",
+      "href": "https://www.bestjobs.eu/locuri-de-munca/senior-software-engineer-java-scala-1/52073637",
+      "source": "bestjobs",
+      "description": ""
+    },
+    {
+      "id": "52066037",
+      "company": "Kraken",
+      "title": "Senior Software Engineer - Rust - Backend - Pro",
+      "location": "Remote",
+      "href": "https://www.bestjobs.eu/locuri-de-munca/senior-software-engineer-rust-backend-pro/52066037",
+      "source": "bestjobs",
+      "description": ""
+    },
+    {
+      "id": "52060289",
+      "company": "CRESTA",
+      "title": "Senior Software Engineer, Backend (Cluj)",
+      "location": "Remote",
+      "href": "https://www.bestjobs.eu/locuri-de-munca/senior-software-engineer-backend-cluj/52060289",
+      "source": "bestjobs",
+      "description": ""
+    },
+    {
+      "id": "52070002",
+      "company": "Sectigo",
+      "title": "Software Engineer (Java)",
+      "location": "Remote",
+      "href": "https://www.bestjobs.eu/locuri-de-munca/software-engineer-java-20/52070002",
+      "source": "bestjobs",
+      "description": ""
+    },
+    {
+      "id": "52070237",
+      "company": "Uvation",
+      "title": "Software Engineer Backend(Django)",
+      "location": "Remote",
+      "href": "https://www.bestjobs.eu/locuri-de-munca/software-engineer-backend-django/52070237",
+      "source": "bestjobs",
+      "description": ""
+    },
+    {
+      "id": "52077220",
+      "company": "BROADRIDGE",
+      "title": "Sr Full Stack Java Developer",
+      "location": "Cluj-Napoca, Romania",
+      "href": "https://www.bestjobs.eu/locuri-de-munca/sr-full-stack-java-developer/52077220",
+      "source": "bestjobs",
+      "description": ""
+    },
+    {
+      "id": "52057641",
+      "company": "CRESTA",
+      "title": "Staff Software Engineer, Backend (Bucharest)",
+      "location": "Remote",
+      "href": "https://www.bestjobs.eu/locuri-de-munca/staff-software-engineer-backend-bucharest/52057641",
+      "source": "bestjobs",
+      "description": ""
+    },
     {
       "id": "4503935177",
       "company": "Undelucram.ro",
       "title": "Développeuse / Développeur Java Angular",
       "location": "Cluj-Napoca, Cluj, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/d%C3%A9veloppeuse-d%C3%A9veloppeur-java-angular-at-undelucram-ro-4503935177?position=3&pageNum=1&refId=aAvp7oEF%2FGgAb%2FELZcF4RQ%3D%3D&trackingId=0ePVxJViUA4UBbo%2FZOD1oA%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/d%C3%A9veloppeuse-d%C3%A9veloppeur-java-angular-at-undelucram-ro-4503935177?position=3&pageNum=1&refId=cTDvcgLy6J7VWrkHxPWgMg%3D%3D&trackingId=QCl6s82535EiSs9jvQM%2B7g%3D%3D",
       "source": "linkedin",
       "description": "Undelucram.ro on behalf of:\nCapgemini Romania\nChoisir Capgemini, c'est choisir une entreprise où vous serez en mesure de façonner votre carrière selon vos aspirations. Avec le soutien et l'inspiration d'une communauté d’experts dans le monde entier, vous pourrez réécrire votre futur. Rejoignez-nous pour redéfinir les limites de ce qui est possible, contribuer à libérer la valeur de la technologie pour les plus grandes organisations et participer à la construction d’un monde plus durable et inclusif\nVos missions\nEn tant que développeuse ou développeur Full Stack sur un projet en agilité dans nos locaux ou chez nos clients directement, vos responsabilités principales seront les suivantes :\nConception et développement selon les spécifications fonctionnelles\nTests, correction des anomalies, revues de code\nParticipation aux cérémonies agile\nOptimisation des performances et qualité logicielle\nSupervision et diagnostic en production\nRédaction de documentations techniques\nSupport aux équipes fonctionnelles\nVotre profil\nÊtre titulaire d’une formation supérieure en informatique\nAvoir une expérience significative dans le domaine du développement informatique.\nÊtre à l’aise avec les technologies Java et Spring / Spring Boot / Hibernate, ainsi qu’Angular 8+ (TypeScript, RxJS, Jest, React)\nAvoir le sens du collectif, savoir  favoriser la cohésion d’équipe et aimer travailler dans un environnement bienveillant.\nÊtre à l’aise pour communiquer en anglais dans un contexte technique.\nQuelques raisons de nous rejoindre\nCommunauté d’experts : faites partie d’une communauté d’experts en ingénierie logicielle et développez votre réseau auprès de clients et dirigeants.\nProjets variés et impactants : développez votre expertise grâce à une diversité de missions, d’outils et de secteurs, avec une forte autonomie et une réelle liberté d’initiative.\nApprentissage en continu : accédez librement à des plateformes de formation et bénéficiez de programmes de certification reconnus (IA, Java, Agile…)\nFlexibilité du travail & équilibre vie pro/vie perso : Bénéficiez d’un mode de travail hybride qui vous permet de gérer avec flexibilité votre temps et votre lieu de travail.\nCapgemini est le partenaire de transformation business des entreprises à l’ère de l’IA. Nous aidons les organisations à imaginer et construire un avenir intelligent et durable, en combinant l’IA, la technologie et l’ingéniosité humaine pour transformer leur manière d’opérer, d’innover et de se développer. Grâce à nos capacités uniques couvrant la stratégie, la technologie, l’ingénierie et les opérations intelligentes, notre expertise sectorielle approfondie et nos compétences de premier plan en matière d’IA, de cloud et de data, nous transformons les ambitions de nos clients en résultats business mesurables à grande échelle. Soutenu par un solide écosystème de partenaires et près de 60 ans d’expertise, Capgemini est un groupe mondial responsable et diversifié qui compte plus de 410 000 collaborateurs dans plus de 50 pays. Le Groupe a réalisé un chiffre d’affaires de 22,5 milliards d’euros en 2025.\nMake it real* | www.capgemini.com\nRendre possible, de l’idée à la réalisation"
     },
@@ -22,7 +238,7 @@
       "company": "Broadridge",
       "title": "Full Stack Developer (Java & C#)",
       "location": "Cluj-Napoca, Cluj, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/full-stack-developer-java-c%23-at-broadridge-4503241305?position=4&pageNum=6&refId=Cp0B1M8c0TdsbeJFXVlwOQ%3D%3D&trackingId=CMWg5ToP7S45s57ksY6XWQ%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/full-stack-developer-java-c%23-at-broadridge-4503241305?position=4&pageNum=6&refId=6DCLBjPmPmEd9BoI3J5qKg%3D%3D&trackingId=7cQvGyJk7kV%2BI82%2FDvuWtQ%3D%3D",
       "source": "linkedin",
       "description": "At Broadridge, we've built a culture where the highest goal is to empower others to accomplish more. If you’re passionate about developing your career, while helping others along the way, come join the Broadridge team.\nRole Overview\nWe are looking for a Full Stack Developer with good technical skills and team spirit to join our efforts of continuously improve our trading product.\nWe highly value: code reviews, performance improvement ideas, automated testing, continuous integration/delivery practices.\nChallenges you can expect: design efficient algorithms for processing high volume market data, optimize our client/server interaction, refactoring, shorten the release cycle.\nWe have a culture in which your contribution will be recognized, appreciated and rewarded.\nResponsibilities\nImplement features from the design phase to production\nClient/server development (C# for client, Java for server)\nPerformance and memory profiling\nOptimize processing in a multithreading environment\nReactive programming\nImprove the automated tests\nDo TDD/pair/mob programming\nApply a continuous delivery mindset\nYour profile\n4+ years of experience in Java/ C# development - .Net Framework (4.8 and above) or .Net (5.0 and above)\nComputer science (or related) academic qualification\nFamiliar with OOP and/or functional programming (Scala, Kotlin) in an environment with challenging performance demands\nKnowledge in core C# Programming Concepts and experience in desktop development is an advantage. (WinForms or WP)\nGood understanding of the server components and concepts\nCapable of designing and developing new functionalities, as well as consistently supporting ongoing maintenance releases\nSelf-motivated to learn, strives for innovations that drive the technological community\nTeam player with good communication skills, with an excellent level of English proficiency\nUnderstand and help the Agile environment\nHybrid Flexible at Broadridge:\nWe are made up of high-performing teams that meet in person to learn and collaborate as needed. This role is considered hybrid.\nWe are dedicated to fostering a collaborative, engaging, and inclusive environment and are committed to providing a workplace that empowers associates to be authentic and bring their best to work. We believe that associates do their best when they feel safe, understood, and valued, and we work diligently and collaboratively to ensure Broadridge is a company—and ultimately a community—that recognizes and celebrates everyone’s unique perspective.\nUse of AI in Hiring\nAs part of the recruiting process, Broadridge may use technology, including artificial intelligence (AI)-based tools, to help review and evaluate applications. These tools are used only to support our recruiters and hiring managers, and all employment decisions include human review to ensure fairness, accuracy, and compliance with applicable laws. Please note that honesty and transparency are critical to our hiring process. Any attempt to falsify, misrepresent, or disguise information in an application, resume, assessment, or interview will result in disqualification from consideration."
     },
@@ -31,7 +247,7 @@
       "company": "NTT DATA Europe & Latam",
       "title": "Full Stack with Spring and Angular",
       "location": "Cluj-Napoca, Cluj, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/full-stack-with-spring-and-angular-at-ntt-data-europe-latam-4499152449?position=9&pageNum=0&refId=tBqdTD6CkuVInlAAglgzng%3D%3D&trackingId=wZEpt2NV8oBvGg5CF6pccQ%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/full-stack-with-spring-and-angular-at-ntt-data-europe-latam-4499152449?position=9&pageNum=0&refId=nVKEKyeQ7MnfDhtFZUbbeA%3D%3D&trackingId=1uJIwvTsyEzOnCmicGg3LA%3D%3D",
       "source": "linkedin",
       "description": "Who We Are\nWe don't have the fame, but we've got the flame. We are a distributed group of specialists within NTT DATA Romania, who make the best out of JVM-based technologies, creativity and business solutions. Referred to as Java Competence Center, we co-create and co-accelerate with key players in any field. Without being limited to any business unit, we demonstrated our deep Java development expertise by delivering SaaS platforms in various domains: Web Applications in e-Commerce, Automotive, Telco, Insurance, Banking and Public sector, even Big Data and scientific applications.\nWe are looking for a Java Fullstack Developer (Spring Boot & Angular) to join a team working on innovative digital solutions in the legal and tax consultancy sector, developing and enhancing a platform that connects users with legal and tax professionals through advanced search, partner management, geolocation, and feedback services.\nThe project is fully owned and delivered from Romania, where our team has earned the client’s trust to drive architecture, key technical decisions, and to grow the team ourselves by selecting colleagues we believe will thrive alongside us.\nWhat You'll Be Doing\nDevelopment of microservices and integration with the existing platform\nImplement a Java application using Spring Boot on backend side and Angular on frontend side, ensuring seamless compatibility, scalability, and fault tolerance\nImplement data models, APIs, and microservices to integrate with existing systems and databases, enabling seamless data exchange and real-time updates\nDevelop algorithms and implement forecasting models to predict production volumes based on historical data, market demand, and other relevant factors\nCreate intuitive user interfaces to facilitate data input, visualization, and analysis, enabling production planners to make informed decisions\nCollaborate with the testing team to ensure proper functionality, performance, and reliability of the application, conducting thorough unit and integration testing\nOptimize application performance by identifying and resolving bottlenecks, fine-tuning code, and implementing caching mechanisms where applicable\nDocument the development process, including design decisions, technical specifications, and user guides, to ensure knowledge transfer and facilitate future maintenance\nCollaborate on the design and implementation of AI-driven features to improve data processing, decision-making, and user interaction\nImplement and maintain CI/CD pipelines using GitHub Actions, ensuring efficient and automated build, test, and deployment processes\nWork with modern development tools and environments (e.g., Java/Spring Boot ecosystem, cloud-native and containerized setups)\nWhat You'll Bring Along\nA University degree or advanced diploma in a software engineering-related discipline, preferably in Computer Science, or equivalent experience\nAt least 5 years of experience in a similar position\nStrong application development experience with Java and Spring Boot\nExperience with frontend-related frameworks and tools such as Angular is a must\nSolid experience with microservices architecture\nExperience with unit testing and test automation\nWorking experience with Maven or similar build tools\nExperience with messaging technologies (RabbitMQ, Kafka)\nFamiliarity with Docker, Kubernetes, or other containerization frameworks\nExperience with Shell scripting and Git\nWorking experience with databases: Oracle, PostgreSQL, MongoDB\nFamiliarity with build and deployment automation, including GitHub Actions\nExposure to cloud-based systems is a plus\nExcellent verbal and written communication skills in English\nNice to have: good written and understanding skills in German"
     },
@@ -40,7 +256,7 @@
       "company": "BMW TechWorks Romania",
       "title": "Java Developer",
       "location": "Cluj-Napoca, Cluj, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/java-developer-at-bmw-techworks-romania-4486597804?position=4&pageNum=0&refId=tBqdTD6CkuVInlAAglgzng%3D%3D&trackingId=i5sj5ZUn0FMYCwinmhvzIw%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/java-developer-at-bmw-techworks-romania-4486597804?position=4&pageNum=0&refId=nVKEKyeQ7MnfDhtFZUbbeA%3D%3D&trackingId=xFw7kujl92tSktaipChorw%3D%3D",
       "source": "linkedin",
       "description": "Who we are\nEverything at BMW TechWorks Romania begins with passion. It transforms a job into a calling. It motivates us to continually reinvent mobility and bring new ideas to life and onto the roads. Passion for collaborative projects turns a team into a strong unit where every viewpoint is appreciated.\nWhatever You Aspire To, At BMW TechWorks Romania We Live And Breathe Software And We Offer a Wide Variety Of Departments And Fields Where You Can Share Your Professional Passion With Us. By Delivering Software All The Way From The Idea To The Final Product, We Lead BMW Into The Future Of Digitalization And Mobility. And This Also Means\nWe search for excellence\nWe get involved\nWe keep it simple\nWe share trust\nJoin BMW TechWorks Romania on our journey of innovation and excellence as we redefine the future of motion, one product at a time. Our engineers are vital to the innovation and digitalization of BMW Group's driving machines, production, sales and banking processes, and you could be part of our evolving teams.\nWhat awaits you\nDesign, develop, and deploy Java-based applications, ensuring high performance, responsiveness, and scalability\nImplement API integrations with various external systems using RESTful and SOAP protocols, ensuring seamless communication and data exchange\nDeveloping business logic based on JEE using applications servers\nOptimize application performance, troubleshoot issues, and ensure efficient utilization of resources in cloud environments\nImplement security best practices and standards to protect data and systems against potential threats and vulnerabilities\nWrite clean, well-documented code and adhere to coding standards and guidelines\nDefine and document data models for the applications\nUsing test driven development techniques\nUsing and maintaining a CI/CD pipeline\nDeploying the application to a Kubernetes cluster\nWorking in an Agile team using Scrum/Kanban methodology and their derivatives\nParticipate in code reviews, sprint planning, and other Agile/Scrum ceremonies to ensure high-quality deliverables and on-time project completion\nEnd-to-end responsibility for application development\nStay updated with emerging technologies, industry trends, and best practices to continuously improve skills and contribute to the team's success\nTransform business requirements into structured technical specifications\nCollaborate with Product Owners, Business Analysts, Architects, and QA engineers to refine requirements\nWhat should you bring along\nUniversity Degree in Engineering, Computer Science, Business or a related field\nAt least 3-5 years of experience on a similar Java Developer role is required\nMandatory skills: MCP + Skills + Agents, PostgreSQL or similar, Data Mapping, VSCode + Github or similar IDE\nExperience in development with Java SE 11+\nJUnit experience and knowledge\nRelational Database concepts and usage (PostgreSQL or other), NoSQL concepts and usage (MongoDB or other), Migration tools (e.g. Flyway)\nFamiliarity with DevOps practices and tools for CI/CD, automated testing, and deployment (Jenkins, Git, Docker, Kubernetes, etc.)\nNice to have: AWS/Azure, Terraform\nGood understanding of software design principles, design patterns, and best practices\nExcellent problem-solving skills and attention to detail\nExcellent English verbal and written skills\nGerman communication skills will be a plus\nWhat do we offer?\nChallenging projects with which we are shaping the mobility of tomorrow\nGreat team spirit within an international team\nState-of-the-art global IT landscape and processes\n100% implementation of the Agile Working Model methodology\nWide range of personal & professional development opportunities\nHigh level of job security\nWork-Life-Balance and flexible working hours\nDynamic and highly-motivating work environment\nAt BMW TechWorks Romania, we view diversity and inclusion in all its forms as a cornerstone of our team's strength. Equal opportunities are a priority, and fair treatment of all applicants and employees is a fundamental principal of our corporate policy. Our recruitment decisions ensure a balanced and inclusive approach, valuing our people’s different personalities and skills, experience and viewpoints, regardless of sexual orientation, national origin or citizenship, gender identity, age, race, color, ethnicity, religion, or disability.\nYou can find our Candidate Privacy Policy: https://www.bmwtechworks.ro/en/policies/candidate-notice\nJoin BMW TechWorks Romania and be part of the team redefining the future of motion, one product at a time."
     },
@@ -49,7 +265,7 @@
       "company": "Garmin Cluj",
       "title": "Java Software Engineer | Garmin Connect Team",
       "location": "Cluj-Napoca, Cluj, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/java-software-engineer-garmin-connect-team-at-garmin-cluj-4489464903?position=1&pageNum=0&refId=tBqdTD6CkuVInlAAglgzng%3D%3D&trackingId=ZWDw6CAFcapp3HOCs%2By2%2BQ%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/java-software-engineer-garmin-connect-team-at-garmin-cluj-4489464903?position=1&pageNum=0&refId=nVKEKyeQ7MnfDhtFZUbbeA%3D%3D&trackingId=wL8BOtzySQmR3uNNb%2BSLNA%3D%3D",
       "source": "linkedin",
       "description": "At Garmin we create products that are designed indoors for outdoor activities. We do this to enable our customers to make the most of their time spent pursuing their passions.\nWe recognize the value of flexibility in supporting employee well-being, work-life balance, and effective collaboration. Associates may work from home up to four days per month, or one day per week, while remaining connected to the teams and culture that help us do our best work.\nOur roles are primarily office-based because we believe the best ideas, innovation, and strongest professional relationships are built through in-person collaboration, making regular team interaction an important part of our culture and future success.\nWe are a global company with offices in the US, Europe and Asia. In these centers, we carry out the various stages of product development, from initial concept to mass production of ready-to-sell units. We embrace a vertically integrated business model with strategic design, manufacturing, distribution, sales and support centers around the world to maximize our value to customers.\nWe're looking for a passionate\nJava engineer\neager to bring expertise in an end-to-end product development environment across a range of impactful projects.\nGarmin Connect\nis our flagship app, powering the health, wellness, and fitness experiences of users around the world. It brings together data from smartwatches, fitness trackers, cycling computers, and other Garmin devices into a single, connected experience. You'll work on features that span multiple sports and activities, helping users better understand their performance, track their progress, stay motivated, and get more value from every workout, adventure, and healthy habit.\nAlongside Garmin Connect, we build\nspecialized applications\nfor communities passionate about activities such as archery, diving, and golf, creating focused experiences tailored to their unique needs. We also develop core services that support Garmin's sports and lifestyle ecosystem, including platforms for media and content management. This gives engineers the opportunity to work on both customer-facing experiences and the foundational systems that enable them at scale.\nResponsibilities:\nDevelop and enhance software solutions for Garmin Applications\nApply software engineering best practices throughout the development lifecycle\nUnderstand business needs and translate them to technical solutions\nAdd value through participation in peer code reviews, providing comments and suggestions\nHelp ensure resiliency and high availability of the applications owned by your team.\nHelp set up monitoring for the new features being developed\nTroubleshoot software issues\nWrite and maintain technical documentation.\nRequirements\nStrong knowledge of Java and OOP principles\nProven experience in designing, enhancing and developing complex Java microservices using Spring Boot (experience in cloud-native application development is a plus)\nStrong understanding of Spring Framework\nGood knowledge of web services (REST)\nKnowledgeable about relational or non-relational databases\nGood knowledge of unit testing\nGood understanding of design patterns\nGood usage skills of development tools (source control, development environment, issue tracking)\nGood knowledge of building tools and continuous delivery\n4+ years of relevant work experience\nExcellent English speaking and writing skills\nBenefits\nBenefits to enhance your experience:\n24 days off each year plus extra vacation days based on years at Garmin and compensation for legal holidays\nHealth package subscription and yearly budget for glasses\nMonthly budget for sports and wellbeing activities\nLocal and global career development programs (training, mentorship, technical and leadership development, and more)\nAccess to e-learning platforms and support for technical conferences attendance\nLoyalty bonus within the company, plus other special bonuses (for holidays and personal life events)\nMeal tickets\nYours exclusively when part of our team:\nSignificant discount for Garmin products\nEmployee stock purchase plan\nContribution to the retirement plan (Pillar 3)\nGarmin products available for testing and borrowing\nA comprehensive event series championing wellbeing, sports, and community tailored to foster holistic health (featuring sports events, classes, hackathons, parties, and more)\nOther benefits which we invite you to discover along the recruitment process\nGarmin Cluj is an equal opportunity employer. Qualified applicants will receive consideration for employment without regard to race, religion, national origin, sex, age or disability."
     },
@@ -58,7 +274,7 @@
       "company": "Garmin Cluj",
       "title": "Java Software Engineer | Marine Cloud",
       "location": "Cluj-Napoca, Cluj, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/java-software-engineer-marine-cloud-at-garmin-cluj-4471872927?position=2&pageNum=0&refId=tBqdTD6CkuVInlAAglgzng%3D%3D&trackingId=dTy56t%2F0ypWjhtqfTuk%2B4g%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/java-software-engineer-marine-cloud-at-garmin-cluj-4471872927?position=2&pageNum=0&refId=nVKEKyeQ7MnfDhtFZUbbeA%3D%3D&trackingId=nu1b1MwguufZ9kfoVX7eMg%3D%3D",
       "source": "linkedin",
       "description": "At Garmin we create products that are designed indoors for outdoor activities. We do this to enable our customers to make the most of their time spent pursuing their passions.\nWe recognize the value of flexibility in supporting employee well-being, work-life balance, and effective collaboration. Associates may work from home up to four days per month, or one day per week, while remaining connected to the teams and culture that help us do our best work.\nOur roles are primarily office-based because we believe the best ideas, innovation, and strongest professional relationships are built through in-person collaboration, making regular team interaction an important part of our culture and future success.\nWe are a global company with offices in the US, Europe and Asia. In these centers, we carry out the various stages of product development, from initial concept to mass production of ready-to-sell units. We embrace a vertically integrated business model with strategic design, manufacturing, distribution, sales and support centers around the world to maximize our value to customers.\nCurrently we have an opening for the following project:\nGarmin Marine Cloud\n: Our team develops software solutions for Garmin Marine, the platform for tracking, monitoring, and navigating marine environments using data gathered from our advanced marine devices. The Marine ecosystem relies on complex technical solutions with multiple microservices working together to process, categorize, and utilize information provided by marine chartplotters, fishfinders, autopilot systems, radar, marine charts, and other marine electronics. These solutions ensure seamless integration and performance, empowering users to navigate safely and efficiently while enjoying their time on the water. Our innovative products and solutions have been recognized with multiple awards from the National Marine Electronics Association (NMEA), underscoring our commitment to excellence and leadership in marine technology.\nJoining this team, you will:\nDevelop software for Garmin products and/or applications consistently following Garmin's coding standards and in accordance with applicable software development methodology and release processes\nUtilize software engineering tools such as configuration management systems, build processes, and debuggers in the software development process\nCreate and execute designs for small sets of new functionalities as part of a software project\nCollaborate and add value through participation in peer code reviews, providing comments and suggestions\nProvide reliable solutions to a variety of problems using sound problem solving techniques\nRequirements\nStrong knowledge of Java and OOP principles\nProficiency experience in designing, enhancing and developing complex Java microservices (Spring Boot) or cloud-native applications\nSkilled in Spring Framework\nGood knowledge of web services (REST)\nKnowledgeable about relational or non-relational databases\nGood understanding of design patterns\nSkilled in unit testing\nGood usage skills of development tools (source control, development environment, issue tracking)\nGood knowledge of building tools and continuous delivery\n5+ years of relevant work experience\nExcellent English speaking and writing skills\nWould be a plus, if you:\nHave experience with .NET, JS\nKnowledge and experience with AKS/Kubernetes\nFamiliar with Azure or AWS\nBenefits\nBenefits to enhance your experience:\n24 days off each year plus extra vacation days based on years at Garmin and compensation for legal holidays\nHealth package subscription and yearly budget for glasses\nMonthly budget for sports and wellbeing activities\nLocal and global career development programs (training, mentorship, technical and leadership development, and more)\nAccess to e-learning platforms and support for technical conferences attendance\nLoyalty bonus within the company, plus other special bonuses (for holidays and personal life events)\nMeal tickets\nYours exclusively when part of our team:\nSignificant discount for Garmin products\nEmployee stock purchase plan\nContribution to the retirement plan (Pillar 3)\nGarmin products available for testing and borrowing\nA comprehensive event series championing wellbeing, sports, and community tailored to foster holistic health (featuring sports events, classes, hackathons, parties, and more)\nOther benefits which we invite you to discover along the recruitment process\nGarmin Cluj is an equal opportunity employer. Qualified applicants will receive consideration for employment without regard to race, religion, national origin, sex, age or disability."
     },
@@ -67,61 +283,61 @@
       "company": "NTT DATA Europe & Latam",
       "title": "Java Team Leader",
       "location": "Cluj-Napoca, Cluj, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/java-team-leader-at-ntt-data-europe-latam-4498310227?position=6&pageNum=6&refId=Cp0B1M8c0TdsbeJFXVlwOQ%3D%3D&trackingId=DHB5eQTdmf3sU9gb%2FTY%2Fmg%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/java-team-leader-at-ntt-data-europe-latam-4498310227?position=6&pageNum=6&refId=6DCLBjPmPmEd9BoI3J5qKg%3D%3D&trackingId=cJQ9G0tLvEiNducxEleiww%3D%3D",
       "source": "linkedin",
-      "description": "Who We Are\nWe are looking for a\nJava Back-End Developer\nwith strong\ncoordination and leadership capabilities\n. The role will combine hands-on development with team coordination, technical leadership and process improvement responsibilities.\nWhat You'll Be Doing\nTeam coordination: Take an active role in coordinating day-to-day team activities, facilitating collaboration and ensuring effective communication across the team\nWork planning and delegation: Lead ticket refinement, support requirements analysis, coordinate task allocation and delegate activities where appropriate\nWays of Working (WoW): Help define, challenge and improve the team's technical and non-technical ways of working, driving greater efficiency and collaboration\nStakeholder management: Work closely with the Product Owner and other stakeholders to align priorities, clarify requirements and address delivery challenges\nProcess improvement: Support the team in transitioning towards a more balanced and collaborative operating model, reducing unnecessary dependencies and bottlenecks\nLeadership and influencing: Demonstrate confidence in challenging existing practices constructively, identifying where changes are needed and exercising sound judgement on which issues are worth escalating\nHands-on approach: Be comfortable combining development responsibilities with coordination, analysis and administrative activities\nWhat You'll Bring Along\nBachelor's degree in Computer Science, Software Engineering, or a related technical field\nStrong Java backend development experience, with hands-on expertise in Java 17/21 and Spring Boot\nProven team leadership experience, including mentoring developers, coordinating activities, and driving technical decisions\nStrong problem-solving, communication, and collaboration skills\nSolid experience with microservices, REST APIs, software architecture, and design patterns\nGood knowledge of SQL, relational databases, and JPA/Hibernate\nExperience with unit and integration testing (JUnit, Mockito)\nFamiliarity with Git, Docker, CI/CD pipelines, and Agile methodologies\nAWS cloud experience is a plus"
+      "description": ""
     },
     {
       "id": "4501941042",
       "company": "Banca Transilvania",
       "title": "Java Technical Lead (Cluj-Napoca / Bucuresti)",
       "location": "Cluj-Napoca, Cluj, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/java-technical-lead-cluj-napoca-bucuresti-at-banca-transilvania-4501941042?position=7&pageNum=1&refId=aAvp7oEF%2FGgAb%2FELZcF4RQ%3D%3D&trackingId=p%2Fr39CUqVzmbK%2F2VEyfZ6A%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/java-technical-lead-cluj-napoca-bucuresti-at-banca-transilvania-4501941042?position=7&pageNum=1&refId=cTDvcgLy6J7VWrkHxPWgMg%3D%3D&trackingId=i%2FLyoItkZYOZrR6h43fwVw%3D%3D",
       "source": "linkedin",
-      "description": "We are looking for a\nJava Technical Lead\nwho can both build high‑quality backend services and provide technical leadership in a cloud‑native, OpenShift‑based environment. You will work on mission‑critical systems, contribute to architecture and design decisions, and help drive engineering best practices across the team.\nIf you’ll join our team, you will be challenged to:\nDesign, build, and evolve Java backend services with a strong focus on scalability, performance, and reliability.\nContribute to technical design and architecture, including API design, data modeling, and integration patterns.\nLead by example through clean, testable, and maintainable code, code reviews, and technical guidance.\nBuild and operate containerized applications deployed on OpenShift, following cloud‑native principles.\nCollaborate closely with product, QA, and DevOps to deliver end‑to‑end features.\nDiagnose and resolve complex production issues in high‑availability systems.\nSupport continuous improvement by evaluating technologies, patterns, and development.\nTo perform as Java technical Lead, we would like you to have:\n7+ years of experience in Java backend development (enterprise / distributed systems).\nStrong knowledge of Java, OOP, design patterns, and API‑driven development (REST).\nSolid experience with relational databases, SQL, and ORM frameworks (JPA / Hibernate).\nExperience building high‑throughput, low‑latency systems.\nProficiency with Git and modern development workflows.\nExperience with event‑driven or streaming platforms (e.g. Kafka).\nA collaborative mindset and strong problem‑solving skills.\nNice to have experience with:\nHands‑on experience with Docker, Kubernetes, and OpenShift.\nFamiliarity with Hexagonal / Clean Architecture.\nExperience with GraphQL and/or Oracle Database.\nExposure to CI/CD pipelines and production operations.\nCoding AI agent tools like GitHub Copilot, Cursor, and Windsurf.\nWhat we offer:\nThe opportunity to work for an innovative product;\nAttractive benefits package;\nThe chance to work with people that are passionate about innovation and business evolution, determined to change the way we do banking today;\nPersonal and professional development trainings and courses;\nWorking environment and team that will make you enjoy the time spent in the office (hybrid)\nAccess to the latest technologies;\nMultiple online and offline benefits from our partners, nationwide;\nHelpful insights for the financial system domain."
+      "description": ""
     },
     {
       "id": "4464979985",
       "company": "Mindera",
       "title": "Java Technical Lead/Staff Engineer - with Azure",
       "location": "Cluj-Napoca, Cluj, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/java-technical-lead-staff-engineer-with-azure-at-mindera-4464979985?position=2&pageNum=1&refId=aAvp7oEF%2FGgAb%2FELZcF4RQ%3D%3D&trackingId=3QZRXfeMILkBkkNwgLP7%2Fw%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/java-technical-lead-staff-engineer-with-azure-at-mindera-4464979985?position=2&pageNum=1&refId=cTDvcgLy6J7VWrkHxPWgMg%3D%3D&trackingId=sp7sE2aAR772sVhFtE2%2BGA%3D%3D",
       "source": "linkedin",
-      "description": "At Mindera, we believe that software is built by people, for people, with high-performance systems that impact users worldwide.\nWe are looking for a\nJava Technical Lead/Staff Engineer\nto join an agile, collaborative team where your voice matters as much as your code.\nAs a Staff Engineer/Technical Lead within Mindera you need to have an excellent understanding of how to lead a team into defining and delivering solutions iteratively and collaboratively. You will work closely with engineering teams to foster commercial awareness, ensure a clear understanding of how technical decisions impact business outcomes and inspire innovation.\nWe value empathy, self-organization, and a positive attitude. If you are approachable, communicate clearly, and believe that team fit is just as important as technical expertise, you'll feel right at home here.\nAt Mindera, we encourage the use of AI to assist with coding and related tasks. We find that a person's engineering and software craft skills have a big impact on long-term successful delivery, with or without AI. Our goal in the interview process is to understand the candidate's knowledge and skills in engineering. If you need to, or plan to use AI, please be transparent with us when you're using it, to avoid issues and misunderstandings that can either impact your chance of securing the role or impact your success at Mindera.\nWhen you join Mindera we welcome you into a\nfun and politics-free work culture\n, built on the principles of\nlean and self-organisation.\nNote:\nDepending on the project and our clients' needs, you may get the chance to pack your bags and take off every now and then. Typically, we estimate travel time to be between 0% and 15%.\nRequirements\nHOW YOU'LL MAKE AN IMPACT:\nBeing involved in all areas of delivery, with the technical gravitas to mentor and inspire the development team, helping your team improve by sharing your own knowledge, experience, and insights;\nTaking ownership of your code every step of the way - from development to deployment and maintenance;\nDiagnosing issues in production and devising solutions for them;\nBeing an integral part of solutions design and implementation;\nChallenging business requirements, to ensure you are continuously delivering the best possible outcome;\nHarnessing innovation and driving adoption of new technologies to deliver business value;\nContributing to shaping our online technology roadmap, influencing our future technical direction, and balancing passion with precision to deliver exceptional online service and solutions for our customers;\nConducting technical interviews for positions within your area of expertise\nYour Skills & Experience\nThe tech stack you will work with depends on the project;\nMinimum 10 years of experience with Java programming language, including latest versions (17 & 21);\nExperience in any of the popular web frameworks like Spring (boot, cloud, data flow) or Micronaut;\nCloud technology experience: Azure Cloud, Terraform, Docker, Kubernetes, Github Actions;\nKnowledge of architectural styles: Microservices, Web services, SOA and API Protocols: GraphQL Federation, REST API;\nExperience in monitoring & observability: OpenTelemetry, Dynatrace, other Observability tools;\nProficiency in using build tools: Gradle;\nExperience with unit testing, integration testing, and test-driven development;\nExperience in working with databases: MongoDB, MySQL;\nExperience working with Application Lifecycle Management Tools: JIRA, Confluence, Jenkins, NexusPro (or) similar;\nWorking practices: Knowledge and experience of agile frameworks and practices: Scrum/Kanban, user stories, BDD/TDD, DevOps, Continuous Integration & Delivery, Pair Programming etc;\nProficiency in applying design patterns effectively to develop scalable and maintainable solutions;\nPrevious experience in balancing technical priorities with business needs and aligning teams with organisational goals while maintaining technical standards;\nA strong interest in understanding market dynamics and identifying customer needs to drive strategic decision-making and business growth;\nExperience in mentoring engineering teams , fostering collaboration and providing guidance when needed;\nFluency in English\nDepending on the project, relevant experience in other areas would be necessary:\nStrong understanding of Product Information Management / Master Data Management platforms (like Stibo STEP), and background in e-commerce/retail would be appreciated;\nFor some projects Kotlin experience is nice-to-have\nWe'd love to get to know you better!\nBenefits\nTHE PERKS OF BECOMING A MINDER:\nPrivate medical subscription\nPrivate medical subscription for children\nCounseling and psychotherapy services\nReimbursement for eyeglasses\nSelf-proposal salary process\nAnnual profit distribution, subject to company performance and board decision\nMindera Unit Plan\nFlexible benefits options (sports, medical, cultural, donations)\nTrainings and learning opportunities to grow within your role\nCoaching and development guidance\n25 days holiday\nFlexibility to choose where you work from\nVacation incentive\nParties, gatherings & trips\nWHY MINDERA?\nWe're thrilled to have the opportunity to share with you what it's like to be a part of the Mindera community.\nWe're a group of friendly and talented individuals who work together to bring projects to life, in a fun, politics-free environment.\nOur culture is all about being adaptable and self-organized. We want Minders to take risks, make decisions, work together and feel free to be their most authentic selves, every single day.\nWe work closely with our clients to truly understand their products and develop high-performance, resilient, and scalable software systems that make a real impact for their users and businesses, worldwide.\nWe are proud of our work, we're always learning and growing in our Agile and collaborative environment, and we hope you'll love it here just as much as we do!\nCheck out our Handbook & get to know us better:\nhttps://mindera.com/handbook.pdf\nMindera around the world:\nPorto, Portugal | Aveiro, Portugal | Coimbra, Portugal | Leicester, UK | San Diego, USA | San Francisco, USA | Chennai, India | Bengaluru, India | Blumenau, Brazil | Cluj-Napoca, Romania | Valencia, Spain | Casablanca, Morocco | Melbourne, Victoria, Australia & Remote"
+      "description": ""
     },
     {
       "id": "4481731508",
       "company": "Broadridge",
       "title": "Lead Full Stack Java Developer",
       "location": "Cluj-Napoca, Cluj, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/lead-full-stack-java-developer-at-broadridge-4481731508?position=1&pageNum=1&refId=aAvp7oEF%2FGgAb%2FELZcF4RQ%3D%3D&trackingId=ezr8APdvoiiN8w2wy65SdQ%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/lead-full-stack-java-developer-at-broadridge-4481731508?position=1&pageNum=1&refId=cTDvcgLy6J7VWrkHxPWgMg%3D%3D&trackingId=UGwj%2BUlbRivcVySWCCf%2FZg%3D%3D",
       "source": "linkedin",
-      "description": "At Broadridge, we've built a culture where the highest goal is to empower others to accomplish more. If you’re passionate about developing your career, while helping others along the way, come join the Broadridge team.\nWe are seeking an experienced\nLead Full Stack Java Developer\nto lead the technical delivery of client-facing solutions supporting the implementation and ongoing evolution of the International Processing Engine (IPE) application.\nIn this role, you will provide hands-on technical leadership across the design, development, integration, testing, and production support of new features, enhancements, and fixes. You will set technical direction, ensure delivery quality, manage technical risks and dependencies, and work closely with delivery, product, architecture, and client stakeholders to meet critical programme deadlines.\nYou will be expected to establish and uphold high engineering standards, guide and mentor developers, drive sound architectural decisions, and promote the appropriate use of AI-assisted development tools to improve quality, productivity, and delivery outcomes.\nResponsibilities\nLead the technical design, development, and maintenance of scalable back-end services, front-end components, and RESTful APIs for the International Processing Engine (IPE) application.\nProvide technical leadership across the full delivery lifecycle, translating business requirements into robust, secure, maintainable, and scalable technical solutions.\nOwn the delivery of complex development work, strategic enhancements, high-priority production fixes, and technical remediation activities in line with client and programme deadlines.\nDefine and champion engineering standards, including coding practices, code reviews, automated testing, documentation, security controls, and release readiness.\nLead technical design discussions and make informed architectural decisions covering scalability, resilience, performance, integration, security, and operational supportability.\nMentor, coach, and provide day-to-day technical guidance to developers, supporting capability growth and consistent engineering practices across the team.\nReview solution designs, code, and test approaches to ensure quality, maintainability, and alignment with agreed technical standards.\nDrive the investigation and resolution of complex production issues, including root-cause analysis and implementation of sustainable corrective actions.\nCreate and maintain automated tests to support quality, regression coverage, and reliable releases.\nApply and oversee secure coding practices, including validation, authentication, authorization, and secure handling of application data.\nWork closely with product, delivery, quality assurance, architecture, and client stakeholders to manage technical dependencies, resolve delivery risks, and support effective sprint execution.\nSupport settlement-related workflows including trade confirmations, reporting, books and records, and collateral management.\nLead the technical delivery of solutions across the securities trade lifecycle, including Debt, Equity, and Financing Transactions.\nDrive continuous improvement across development practices, CI/CD pipelines, deployment automation, operational support, and the use of AI-assisted engineering tools.\nRequirements\n10+ years of professional software development experience, including substantial hands-on experience in Core Java, Spring, and Spring Boot.\nStrong Java and Spring expertise is essential, including the design and delivery of service-oriented or microservices-based back-end systems.\nStrong SQL skills are essential, with extensive experience working with large relational databases, including MS SQL Server and Sybase\nJavaScript experience is desirable, with the ability to contribute to and lead the delivery of front-end components\nPython experience is good to have.\nKnowledge of Docker and Kubernetes is good to have.\nProven experience operating as a Technical Lead, Lead Developer, or Senior Engineer with responsibility for technical direction, solution design, delivery quality, and developer mentoring.\nStrong full-stack development capability, with experience leading the design and delivery of both front-end components and back-end services.\nExtensive experience designing, building, governing, and integrating RESTful APIs and enterprise application integrations.\nExperience designing and supporting systems that process high data volumes and support real-time or time-sensitive workflows.\nDemonstrable experience making technical design and architectural decisions, with a strong focus on scalability, resilience, security, performance, and maintainability.\nProven ability to lead code reviews, establish engineering standards, improve development practices, and resolve complex technical and production issues.\nStrong experience with automated testing, quality engineering, and embedding testing throughout the software development lifecycle.\nExperience working with source control, development, and delivery tools including Git, Eclipse, IntelliJ, Visual Studio, JIRA, and Confluence.\nStrong communication, stakeholder-management, and leadership skills, with the ability to clearly communicate complex technical matters to technical and non-technical audiences.\nBachelor’s or Master’s degree in Engineering, Computer Science, IT, or a related field.\nPreferred\nStrong understanding of the securities trade lifecycle, including Middle Office and Back Office processes.\nKnowledge of settlements processing, trade confirmations, reporting, books and records, collateral management, and clearance/settlement workflows.\nStrong understanding of the software development lifecycle, from requirements and technical design through testing, user acceptance, release, and production support.\nExperience working in SAFe Agile delivery environments.\nFamiliarity with containerization, CI/CD pipelines, deployment automation, and modern DevOps practices.\nExperience leading technical delivery in complex, deadline-driven client environments.\nHybrid Flexible at Broadridge\nWe are made up of high-performing teams that meet in person to learn and collaborate as needed. This role is considered\nhybrid\n.\nWe are dedicated to fostering a collaborative, engaging, and inclusive environment and are committed to providing a workplace that empowers associates to be authentic and bring their best to work. We believe that associates do their best when they feel safe, understood, and valued, and we work diligently and collaboratively to ensure Broadridge is a company—and ultimately a community—that recognizes and celebrates everyone’s unique perspective.\nUse of AI in Hiring\nAs part of the recruiting process, Broadridge may use technology, including artificial intelligence (AI)-based tools, to help review and evaluate applications. These tools are used only to support our recruiters and hiring managers, and all employment decisions include human review to ensure fairness, accuracy, and compliance with applicable laws. Please note that honesty and transparency are critical to our hiring process. Any attempt to falsify, misrepresent, or disguise information in an application, resume, assessment, or interview will result in disqualification from consideration."
+      "description": ""
     },
     {
       "id": "4490883487",
       "company": "Publicis Sapient",
       "title": "Lead Java Engineer- Specialist- Financial Services",
       "location": "Cluj-Napoca, Cluj, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/lead-java-engineer-specialist-financial-services-at-publicis-sapient-4490883487?position=8&pageNum=0&refId=tBqdTD6CkuVInlAAglgzng%3D%3D&trackingId=ejZZmHlnNqXMG3MERKZZBA%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/lead-java-engineer-specialist-financial-services-at-publicis-sapient-4490883487?position=8&pageNum=0&refId=nVKEKyeQ7MnfDhtFZUbbeA%3D%3D&trackingId=kYdgRZtRA0qcD6kEqfiC%2Bw%3D%3D",
       "source": "linkedin",
-      "description": "Job Description\nWhy This Role Matters\nPublicis Sapient is looking for a Senior/Lead Software Engineer with strong expertise in Java and cloud technologies to lead the design, development, and delivery of scalable backend solutions. The ideal candidate brings extensive experience building enterprise-grade systems, a proven track record of technical leadership, and hands-on experience in the Healthcare industry. The role requires the ability to drive complex technical initiatives, influence architectural decisions, and collaborate across teams to deliver secure, reliable, and high-performing software solutions.\nThis role is an excellent opportunity for someone who would like to join an international global organization with a start-up mentality. We highly value Openness, Collaboration, Learning Mindset and partner with our clients to drive positive outcomes.\nWhere You’ll Make an Impact\nLead the design, development, testing, and deployment of scalable backend solutions using Java and modern cloud technologies.\nDrive the technical design and implementation of complex software features and critical system components.\nTranslate business requirements into clear technical designs, architecture decisions, and actionable delivery plans.\nProvide technical leadership and influence engineering decisions across multiple teams.\nCollaborate with cross-functional stakeholders to improve system architecture, performance, reliability, and scalability.\nReview code regularly, provide constructive feedback, and promote engineering best practices.\nSupport estimation activities, technical planning, and solution decomposition.\nIdentify, troubleshoot, and resolve complex technical issues, addressing root causes and mitigating risks.\nEnsure solutions meet high standards for security, quality, operational excellence, and maintainability.\nDefine and monitor operational metrics, system health indicators, and reliability standards.\nMake informed technical trade-off decisions at both feature and system levels.\nFoster knowledge sharing, mentoring, and collaboration within and across engineering teams.\nWhat You’ll Bring To The Team\nHands-on experience with Java and backend development frameworks.\nAdvanced experience working with cloud platforms; Google Cloud Platform (GCP) experience is highly preferred.\nProven experience designing and delivering enterprise-grade, distributed backend systems.\nExperience with cloud-native architectures, microservices, APIs, and event-driven systems.\nStrong understanding of software design patterns, system architecture, scalability, and performance optimization.\nExperience with CI/CD pipelines, automated testing, and DevOps practices.\nStrong knowledge of security, reliability, and operational best practices.\nDemonstrated ability to independently lead complex technical initiatives from concept to production.\nExperience collaborating with multiple teams and influencing technical direction beyond immediate project scope.\nExcellent problem-solving skills with the ability to navigate complex technical challenges.\nExperience in the Healthcare industry is required, including participation in at least two projects involving pharmaceutical systems, hospital integrations, medical records platforms, or healthcare data processing.\nStrong communication and stakeholder management skills.\nBachelor s degree in Computer Science, Software Engineering, or a related field, or equivalent practical experience.\nAdditional Information\nWhat You’ll Get in Return\nA fast-paced tech environment\nContinuous growth & learning\nOpen feedback culture\nRoom for own initiative & ideas\nTransparency about results & strategy\nRecognition & reward for hard work\nWorking with a flexible schedule\nMedical subscription\nMeal tickets\n25 vacation days\nMany others perks\nCompany Description\nAbout Publicis Sapient\nMost companies in the AI era do one of two things: they advise, or they sell you a tool. We do both. Publicis Sapient is a technology company that provides enterprise AI platforms and services, which means we build our own AI platforms\nand\nbring the strategists, product thinkers, designers and engineers who make them work inside the world s most complex businesses. It s where people and products shape the future of enterprise, and where your ideas actually reach the organizations that run the world. If you want to question how things are done, learn continuously and do the best work of your career alongside 20,000 people across 28 countries, you re in the right place. Come build with us.\nOur Commitment to Inclusive Hiring\nWe are committed to fostering and encouraging an inclusive and welcoming environment for everyone and we believe great talent comes from many different backgrounds, experiences, and perspectives. That s why we re committed to creating a hiring process where everyone has an equal opportunity to succeed and feel safe. We welcome applications from all backgrounds and identities including: race, ethnicity, nationality, gender, disability, sexual orientation, gender identity, or religion and value the diverse experiences, perspectives, and strengths they bring to our teams.\nIf there s anything we can do to make our recruitment process more accessible or comfortable for you, please let us know. We re happy to provide reasonable adjustments throughout the application and interview process. You can contact us anytime at emeahiringteam@publicissapient.com.\nYour Safety Matters To Us\nAt Publicis Sapient, we re committed to protecting candidates throughout every step of their journey with us. To help you stay safe from recruitment scams, please remember that our recruiters will only ever contact you from a Publicis Sapient email address. In some cases, we may partner with trusted, vetted recruitment agencies who will clearly identify themselves as working on behalf of Publicis Sapient. If you receive communication from any other domain claiming to represent us, please treat it with caution and contact us at emeahiringteam@publicissapient.com."
+      "description": ""
     },
     {
       "id": "4492978184",
       "company": "Capgemini Engineering",
       "title": "Python Backend Developer",
       "location": "Cluj-Napoca, Cluj, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/python-backend-developer-at-capgemini-engineering-4492978184?position=6&pageNum=4&refId=aFn1thLaFQh5czpv2MviIA%3D%3D&trackingId=b85leuJl7ibtEHKr30Ncjw%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/python-backend-developer-at-capgemini-engineering-4492978184?position=6&pageNum=4&refId=cRNXxbzUniKLNkDUnz1BDg%3D%3D&trackingId=kjRxRe0nbxQdXuSlgS5ang%3D%3D",
       "source": "linkedin",
-      "description": "At Capgemini Engineering, the world leader in engineering services, we bring together a global team of engineers, scientists, and architects to help the world's most innovative companies unleash their potential. From autonomous cars to life-saving robots, our digital and software technology experts think outside the box as they provide unique R&D and engineering services across all industries. Join us for a career full of opportunities. Where you can make a difference. Where no two days are the same.\nYour role\nAs a\nPython Backend Developer\n, you will contribute to the design, development, and maintenance of scalable backend applications and services that power business-critical platforms and digital solutions. Working alongside experienced engineers and cross-functional teams, you will help build reliable, high-performance systems with a focus on clean code, automation, and continuous improvement.\nIn this role you will play a key role in:\nDeveloping and maintaining backend applications using Python\nDesigning and implementing RESTful APIs and microservices\nBuilding scalable and secure backend solutions that support business requirements\nIntegrating applications with databases, third-party services, and internal systems\nWriting clean, maintainable, and well-tested code following software engineering best practices\nCollaborating with frontend developers, product owners, and other stakeholders to deliver end-to-end solutions\nTroubleshooting, optimizing, and enhancing existing applications and services\nContributing to CI/CD processes, automation initiatives, and cloud-based deployments\nParticipating in code reviews and supporting continuous improvement of development practices\nYour profile:\nExperience with Python development\nGood understanding of object-oriented programming and software design principles\nExperience building and consuming REST APIs\nKnowledge of SQL and relational databases\nExperience working with Git and version control workflows\nFamiliarity with backend frameworks such as FastAPI, Flask, or Django\nStrong problem-solving and analytical skills\nGood communication skills and ability to work in a collaborative environment\nWhat you will love about working here?\nScale & Impact:\nContribute to innovative digital products and enterprise solutions used by customers and businesses across global markets.\nCareer Growth:\nBenefit from structured career paths, with opportunities to expand your expertise across technologies, products, and business domains.\nLearning & Development:\nAccess continuous learning programs, technical training, certifications, and hands-on experience with modern software development and cloud technologies.\nCommunity & Support:\nJoin a global network of talented engineers, architects, and technology professionals, with a strong culture of collaboration, knowledge sharing, and mentorship.\nFlexibility & Balance:\nHybrid working policies allow you to manage your time and your work base effectively.\nCapgemini is an AI-powered global business and technology transformation partner, delivering tangible business value. We imagine the future of organizations and make it real with AI, technology and people. With our strong heritage of nearly 60 years, we are a responsible and diverse group of over 420,000 team members in more than 50 countries. We deliver end-to-end services and solutions with our deep industry expertise and strong partner ecosystem, leveraging our capabilities across strategy, technology, design, engineering and business operations.\nMake it real. | www.capgemini.com"
+      "description": ""
     },
     {
       "id": "4493221280",
       "company": "Capgemini Engineering",
       "title": "Python Backend Developer",
       "location": "Cluj-Napoca Metropolitan Area",
-      "href": "https://ro.linkedin.com/jobs/view/python-backend-developer-at-capgemini-engineering-4493221280?position=8&pageNum=4&refId=aFn1thLaFQh5czpv2MviIA%3D%3D&trackingId=RmkocmImTme5GNf3xYM%2BMQ%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/python-backend-developer-at-capgemini-engineering-4493221280?position=8&pageNum=4&refId=cRNXxbzUniKLNkDUnz1BDg%3D%3D&trackingId=yQPVaFQLEokvy3FFJQ0tGg%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -130,7 +346,7 @@
       "company": "Undelucram.ro",
       "title": "Python Backend Developer",
       "location": "Cluj-Napoca, Cluj, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/python-backend-developer-at-undelucram-ro-4482948219?position=4&pageNum=9&refId=a7CW1s2YW1260U%2BAV0X8Bg%3D%3D&trackingId=zcucdWT%2BmCStlpQ2WCbOFw%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/python-backend-developer-at-undelucram-ro-4482948219?position=4&pageNum=9&refId=M9IUIv%2BJ6vqt7B6sXxfO0w%3D%3D&trackingId=hejApodHYwD0pWPXW4%2FSXg%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -139,7 +355,7 @@
       "company": "QIAGEN",
       "title": "Senior Backend Software Engineer (Java)",
       "location": "Cluj-Napoca, Cluj, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-backend-software-engineer-java-at-qiagen-4477860146?position=5&pageNum=0&refId=tBqdTD6CkuVInlAAglgzng%3D%3D&trackingId=V2wEzaonfxT2lU1shoOjiQ%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/senior-backend-software-engineer-java-at-qiagen-4477860146?position=5&pageNum=0&refId=nVKEKyeQ7MnfDhtFZUbbeA%3D%3D&trackingId=OQPfBFXP0x0VZYx%2BEiQovw%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -148,7 +364,7 @@
       "company": "NTT DATA Europe & Latam",
       "title": "Senior Backend Software Engineer with Kotlin",
       "location": "Cluj-Napoca, Cluj, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-backend-software-engineer-with-kotlin-at-ntt-data-europe-latam-4465222836?position=5&pageNum=6&refId=Cp0B1M8c0TdsbeJFXVlwOQ%3D%3D&trackingId=7pkyUXR58273RsWUlkzPBg%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/senior-backend-software-engineer-with-kotlin-at-ntt-data-europe-latam-4465222836?position=5&pageNum=6&refId=6DCLBjPmPmEd9BoI3J5qKg%3D%3D&trackingId=h50SykvMgRPFw0V6aW196w%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -157,7 +373,7 @@
       "company": "Computacenter",
       "title": "Senior Full Stack Developer (Angular, Java & Kafka Streams)",
       "location": "Cluj, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-full-stack-developer-angular-java-kafka-streams-at-computacenter-4497673231?position=5&pageNum=1&refId=aAvp7oEF%2FGgAb%2FELZcF4RQ%3D%3D&trackingId=Fy2lUB24tuG7Y4UXhO5%2FAA%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/senior-full-stack-developer-angular-java-kafka-streams-at-computacenter-4497673231?position=5&pageNum=1&refId=cTDvcgLy6J7VWrkHxPWgMg%3D%3D&trackingId=g2N4tEt8HrUCEbJTp5YrtQ%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -166,7 +382,7 @@
       "company": "NTT DATA Europe & Latam",
       "title": "Senior Java Backend Engineer | Microservices & AWS",
       "location": "Cluj-Napoca, Cluj, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-java-backend-engineer-microservices-aws-at-ntt-data-europe-latam-4497445050?position=3&pageNum=0&refId=tBqdTD6CkuVInlAAglgzng%3D%3D&trackingId=pKgjqNF5JMq6ZxJ%2FWLOzIQ%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/senior-java-backend-engineer-microservices-aws-at-ntt-data-europe-latam-4497445050?position=3&pageNum=0&refId=nVKEKyeQ7MnfDhtFZUbbeA%3D%3D&trackingId=LCfBI0QeyDUokPSVOs7qMw%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -175,7 +391,7 @@
       "company": "LSEG",
       "title": "Senior Software Developer (Java, network programming)",
       "location": "Cluj-Napoca, Cluj, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-software-developer-java-network-programming-at-lseg-4416541542?position=10&pageNum=1&refId=aAvp7oEF%2FGgAb%2FELZcF4RQ%3D%3D&trackingId=NGVgd33TOQAG3AO3%2F%2BCkhw%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/senior-software-developer-java-network-programming-at-lseg-4416541542?position=10&pageNum=1&refId=cTDvcgLy6J7VWrkHxPWgMg%3D%3D&trackingId=OfyWxwmBTlZBrH8aljpcig%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -184,7 +400,7 @@
       "company": "QIAGEN",
       "title": "Senior Software Engineer (Java/Scala)",
       "location": "Cluj-Napoca, Cluj, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-software-engineer-java-scala-at-qiagen-4492456740?position=10&pageNum=0&refId=tBqdTD6CkuVInlAAglgzng%3D%3D&trackingId=d458X%2FNWYnKmfAXNRQVRPA%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/senior-software-engineer-java-scala-at-qiagen-4492456740?position=10&pageNum=0&refId=nVKEKyeQ7MnfDhtFZUbbeA%3D%3D&trackingId=P94kuKGg8QoAzcmbQ7fz8A%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -193,7 +409,7 @@
       "company": "Sioux Technologies",
       "title": "Senior Software Engineer -Java",
       "location": "Cluj-Napoca, Cluj, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/senior-software-engineer-java-at-sioux-technologies-4490692219?position=7&pageNum=0&refId=tBqdTD6CkuVInlAAglgzng%3D%3D&trackingId=HLutGULrcs0aebUdzVIw0A%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/senior-software-engineer-java-at-sioux-technologies-4490692219?position=7&pageNum=0&refId=nVKEKyeQ7MnfDhtFZUbbeA%3D%3D&trackingId=SadUASDod1uEpxUGEDBcDQ%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -202,7 +418,7 @@
       "company": "Broadridge",
       "title": "Sr Full Stack Java Developer",
       "location": "Cluj-Napoca, Cluj, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/sr-full-stack-java-developer-at-broadridge-4481738370?position=6&pageNum=0&refId=tBqdTD6CkuVInlAAglgzng%3D%3D&trackingId=AbBBxtBYK0eA7nb%2BNX7i5w%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/sr-full-stack-java-developer-at-broadridge-4481738370?position=6&pageNum=0&refId=nVKEKyeQ7MnfDhtFZUbbeA%3D%3D&trackingId=6ChdSzCpsJGJw%2BqZ3JhRfw%3D%3D",
       "source": "linkedin",
       "description": ""
     },
@@ -211,12 +427,12 @@
       "company": "Garmin Cluj",
       "title": "Technical/Team Lead Software Engineer | Java | Marine Cloud",
       "location": "Cluj-Napoca, Cluj, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/technical-team-lead-software-engineer-java-marine-cloud-at-garmin-cluj-4477131238?position=7&pageNum=6&refId=Cp0B1M8c0TdsbeJFXVlwOQ%3D%3D&trackingId=X8NxjzJKdl%2BihupPQbzrqw%3D%3D",
+      "href": "https://ro.linkedin.com/jobs/view/technical-team-lead-software-engineer-java-marine-cloud-at-garmin-cluj-4477131238?position=7&pageNum=6&refId=6DCLBjPmPmEd9BoI3J5qKg%3D%3D&trackingId=11ybCjFuHyzAnH23P2GlJA%3D%3D",
       "source": "linkedin",
       "description": ""
     }
   ],
-  "scraped_at": "2026-12-27T10:20:16+00:00",
+  "scraped_at": "2026-12-28T11:35:13+00:00",
   "query": {
     "title": "Java developer",
     "city": "Cluj-Napoca"
