@@ -1,8 +1,7 @@
 {
-  "total_jobs_found": 31,
+  "total_jobs_found": 24,
   "sources_summary": {
-    "bestjobs": 24,
-    "linkedin": 7
+    "bestjobs": 24
   },
   "failed_sources": [
     "ejobs"
@@ -223,72 +222,9 @@
       "href": "https://www.bestjobs.eu/locuri-de-munca/staff-devops-engineer-europe/52078004",
       "source": "bestjobs",
       "description": ""
-    },
-    {
-      "id": "4474085217",
-      "company": "SAP",
-      "title": "Cloud Automation and Innovation – IT Architecture DevOps Engineer – Development-focused",
-      "location": "Timisoara Metropolitan Area",
-      "href": "https://ro.linkedin.com/jobs/view/cloud-automation-and-innovation-%E2%80%93-it-architecture-devops-engineer-%E2%80%93-development-focused-at-sap-4474085217?position=6&pageNum=0&refId=vK3M9aa3m1pEiVv%2FJfonTg%3D%3D&trackingId=eXIHe9u8vBq09csv5j%2Bqng%3D%3D",
-      "source": "linkedin",
-      "description": ""
-    },
-    {
-      "id": "4503513154",
-      "company": "Bosch Romania",
-      "title": "DevOps Engineer Senior",
-      "location": "Timişoara, Timiş, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/devops-engineer-senior-at-bosch-romania-4503513154?position=2&pageNum=0&refId=vK3M9aa3m1pEiVv%2FJfonTg%3D%3D&trackingId=5Xpd4nTTXIpCcNz71DcsDQ%3D%3D",
-      "source": "linkedin",
-      "description": ""
-    },
-    {
-      "id": "4488928456",
-      "company": "Publicis Sapient",
-      "title": "DevOps Engineer- Senior Associate- Financial Services",
-      "location": "Timisoara Metropolitan Area",
-      "href": "https://ro.linkedin.com/jobs/view/devops-engineer-senior-associate-financial-services-at-publicis-sapient-4488928456?position=4&pageNum=0&refId=vK3M9aa3m1pEiVv%2FJfonTg%3D%3D&trackingId=KhJkIjHREsVXABjs3NRGYQ%3D%3D",
-      "source": "linkedin",
-      "description": ""
-    },
-    {
-      "id": "4487498825",
-      "company": "Publicis Sapient",
-      "title": "DevOps Engineer- Senior Associate- Public Sector",
-      "location": "Timisoara Metropolitan Area",
-      "href": "https://ro.linkedin.com/jobs/view/devops-engineer-senior-associate-public-sector-at-publicis-sapient-4487498825?position=3&pageNum=0&refId=vK3M9aa3m1pEiVv%2FJfonTg%3D%3D&trackingId=d6rXWbvZkR7Z3eYUBWuRVQ%3D%3D",
-      "source": "linkedin",
-      "description": ""
-    },
-    {
-      "id": "4485146208",
-      "company": "Undelucram.ro",
-      "title": "Ingénieur DevOps/Ingénieure DevOps",
-      "location": "Timisoara Metropolitan Area",
-      "href": "https://ro.linkedin.com/jobs/view/ing%C3%A9nieur-devops-ing%C3%A9nieure-devops-at-undelucram-ro-4485146208?position=8&pageNum=0&refId=vK3M9aa3m1pEiVv%2FJfonTg%3D%3D&trackingId=GAnWX1ikMCf5bcNb77835Q%3D%3D",
-      "source": "linkedin",
-      "description": ""
-    },
-    {
-      "id": "4501252277",
-      "company": "Continental Industry",
-      "title": "Scala DevOps engineer – Data platform | ContiTech Business Center Timisoara | CTBC |",
-      "location": "Timişoara, Timiş, Romania",
-      "href": "https://ro.linkedin.com/jobs/view/scala-devops-engineer-%E2%80%93-data-platform-contitech-business-center-timisoara-ctbc-at-continental-industry-4501252277?position=5&pageNum=0&refId=vK3M9aa3m1pEiVv%2FJfonTg%3D%3D&trackingId=0R49F4kZNeGPP5sCGy4TzQ%3D%3D",
-      "source": "linkedin",
-      "description": ""
-    },
-    {
-      "id": "4495703960",
-      "company": "NTT DATA Europe & Latam",
-      "title": "Senior AWS DevOps Engineer",
-      "location": "Timisoara Metropolitan Area",
-      "href": "https://ro.linkedin.com/jobs/view/senior-aws-devops-engineer-at-ntt-data-europe-latam-4495703960?position=1&pageNum=0&refId=vK3M9aa3m1pEiVv%2FJfonTg%3D%3D&trackingId=AMyIcWldHGHpYjUjetr5rQ%3D%3D",
-      "source": "linkedin",
-      "description": ""
     }
   ],
-  "scraped_at": "2026-12-31T10:59:19+00:00",
+  "scraped_at": "2027-01-01T11:08:38+00:00",
   "query": {
     "title": "DevOps engineer",
     "city": "Timisoara"
