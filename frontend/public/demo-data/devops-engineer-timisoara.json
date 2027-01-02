@@ -1,7 +1,8 @@
 {
-  "total_jobs_found": 24,
+  "total_jobs_found": 32,
   "sources_summary": {
-    "bestjobs": 24
+    "bestjobs": 24,
+    "linkedin": 8
   },
   "failed_sources": [
     "ejobs"
@@ -222,9 +223,81 @@
       "href": "https://www.bestjobs.eu/locuri-de-munca/staff-devops-engineer-europe/52078004",
       "source": "bestjobs",
       "description": ""
+    },
+    {
+      "id": "4474085217",
+      "company": "SAP",
+      "title": "Cloud Automation and Innovation – IT Architecture DevOps Engineer – Development-focused",
+      "location": "Timisoara Metropolitan Area",
+      "href": "https://ro.linkedin.com/jobs/view/cloud-automation-and-innovation-%E2%80%93-it-architecture-devops-engineer-%E2%80%93-development-focused-at-sap-4474085217?position=6&pageNum=0&refId=2DrQZH7mxywWJWYFWbw8Zg%3D%3D&trackingId=kWRweU3OKkpPoBixMUt34A%3D%3D",
+      "source": "linkedin",
+      "description": "Job Description\nYOUR FUTURE ROLE:\nSummary\nAs part of Enterprise Cloud Services, the mission of the ECS CAE Technology and Architecture team is to set up the ECS for the future by driving innovation, architectural best practices and industry standard concepts which will help drive SAP HANA adoption and scale as well as to provide Enterprise class cloud offerings for mission critical operations. The team is focusing on fast time-to-value at reduced cost and risk.\nThe team is responsible for creating, consolidating, and driving the ECS architecture, automation and innovation roadmap across various teams under consideration of the overall SAP business target.\nThe Role\nWorking as a developer with strong DevOps knowledge as part of the ECS CAE Technology and Architecture Cloud Automation and Innovation team to support several strategic projects and architecture initiatives to improve our BUILD and RUN processes as well as automation.\nAs many of the projects go across team boundaries and countries strong networking, communication and coordination skills are required.\nYour Profile\nExperienced DevOps Engineer with a solid track record of designing and implementing complex architecture setups across distributed systems in the context of SAP Technology or other similar software products.\nA software development background in Python, Golang or similar is a plus.\nSolid technical experience with CI/CD concepts and automated integration and deployment of agile principles. GitHub Actions is preferred.\nSolid technical experience of Infrastructure as Code, Configuration Management and Version control systems (GIT). Terraform knowledge is a solid plus.\nExperience of AI tools such as Claude Code or GitHub Copilot is preferred.\nTechnical experience on ECS supported hyperscalers (Azure, AWS, GCP) as well as on private cloud. Hyperscaler certification is a plus.\nSolid technical experience with end-to-end automation for provisioning and operating system landscapes and their life cycle management. Ansible experience is a big plus.\nShell Scripting in Bash, Perl or PowerShell is a plus.\nHigh degree of personal maturity, an orientation to goals and success, and an ability to work well with highly technical experts\nEqual Employment Opportunity (EEO) Statement\nOur company does not discriminate in employment on the basis of race, color, religion, sex (including pregnancy and gender identity), national origin, political affiliation, sexual orientation, marital status, disability, genetic information, age, membership in an employee organization, retaliation, parental status, military service, or other non-merit factor.\nAdditional Information\nAbout SAP\nWith a global network of customers, partners, employees, and thought leaders, SAP helps the world run better and improves people’s lives.\nAs a leader in enterprise applications and business AI, SAP stands at the nexus of business and technology. For over 50 years, organizations have trusted SAP to bring out their best by uniting business-critical operations spanning finance, procurement, HR, supply chain, and customer experience.\nWe win with inclusion\nSAP’s culture of inclusion, focus on health and well-being, and flexible working models help ensure that everyone, regardless of background, feels included and can run at their best. At SAP, we believe we are made stronger by the unique capabilities and qualities that each person brings to our company, and we invest in our employees to inspire confidence and help everyone realize their full potential. We ultimately believe in unleashing all talent and creating a better world.\nSAP is committed to the values of Equal Employment Opportunity and provides accessibility accommodations to applicants with physical and/or mental disabilities. If you are interested in applying for employment with SAP and are in need of accommodation or special assistance to navigate our website or complete your application, please send an email with your request to the Recruiting Operations Team: Careers@sap.com.\nFor SAP employees: Only permanent roles are eligible for the SAP Employee Referral Program, according to the eligibility rules set in the SAP Referral Policy. Specific conditions may apply for roles in Vocational Training.\nQualified applicants will receive consideration for employment without regard to age, race, religion, national origin, ethnicity, gender (including pregnancy and childbirth), sexual orientation, gender identity or expression, protected veteran status, or disability, in compliance with applicable federal, state, and local legal requirements.\nSuccessful candidates might be required to undergo a background verification with an external vendor.\nAI Usage in the Recruitment Process\nFor information on the responsible use of AI in our recruitment process, please refer to our Guidelines for Ethical Usage of AI in the Recruiting Process.\nPlease note that any violation of these guidelines may result in disqualification from the hiring process."
+    },
+    {
+      "id": "4503513154",
+      "company": "Bosch Romania",
+      "title": "DevOps Engineer Senior",
+      "location": "Timişoara, Timiş, Romania",
+      "href": "https://ro.linkedin.com/jobs/view/devops-engineer-senior-at-bosch-romania-4503513154?position=2&pageNum=0&refId=2DrQZH7mxywWJWYFWbw8Zg%3D%3D&trackingId=iVYFJGSW%2Bm21UvXJgtSmPg%3D%3D",
+      "source": "linkedin",
+      "description": ""
+    },
+    {
+      "id": "4488928456",
+      "company": "Publicis Sapient",
+      "title": "DevOps Engineer- Senior Associate- Financial Services",
+      "location": "Timisoara Metropolitan Area",
+      "href": "https://ro.linkedin.com/jobs/view/devops-engineer-senior-associate-financial-services-at-publicis-sapient-4488928456?position=4&pageNum=0&refId=2DrQZH7mxywWJWYFWbw8Zg%3D%3D&trackingId=6Hca3Qp07CbN0k6lx1yaxA%3D%3D",
+      "source": "linkedin",
+      "description": ""
+    },
+    {
+      "id": "4487498825",
+      "company": "Publicis Sapient",
+      "title": "DevOps Engineer- Senior Associate- Public Sector",
+      "location": "Timisoara Metropolitan Area",
+      "href": "https://ro.linkedin.com/jobs/view/devops-engineer-senior-associate-public-sector-at-publicis-sapient-4487498825?position=3&pageNum=0&refId=2DrQZH7mxywWJWYFWbw8Zg%3D%3D&trackingId=3yPLWbh7dvGW0xXmMcK3vw%3D%3D",
+      "source": "linkedin",
+      "description": ""
+    },
+    {
+      "id": "4485146208",
+      "company": "Undelucram.ro",
+      "title": "Ingénieur DevOps/Ingénieure DevOps",
+      "location": "Timisoara Metropolitan Area",
+      "href": "https://ro.linkedin.com/jobs/view/ing%C3%A9nieur-devops-ing%C3%A9nieure-devops-at-undelucram-ro-4485146208?position=8&pageNum=0&refId=2DrQZH7mxywWJWYFWbw8Zg%3D%3D&trackingId=DzwGoVmkhTA9SWBMUFvkIg%3D%3D",
+      "source": "linkedin",
+      "description": ""
+    },
+    {
+      "id": "4501252277",
+      "company": "Continental Industry",
+      "title": "Scala DevOps engineer – Data platform | ContiTech Business Center Timisoara | CTBC |",
+      "location": "Timişoara, Timiş, Romania",
+      "href": "https://ro.linkedin.com/jobs/view/scala-devops-engineer-%E2%80%93-data-platform-contitech-business-center-timisoara-ctbc-at-continental-industry-4501252277?position=5&pageNum=0&refId=2DrQZH7mxywWJWYFWbw8Zg%3D%3D&trackingId=XT8qfIdFRCIbKvJoLcGOrA%3D%3D",
+      "source": "linkedin",
+      "description": ""
+    },
+    {
+      "id": "4495703960",
+      "company": "NTT DATA Europe & Latam",
+      "title": "Senior AWS DevOps Engineer",
+      "location": "Timisoara Metropolitan Area",
+      "href": "https://ro.linkedin.com/jobs/view/senior-aws-devops-engineer-at-ntt-data-europe-latam-4495703960?position=1&pageNum=0&refId=2DrQZH7mxywWJWYFWbw8Zg%3D%3D&trackingId=rOWfqDNALvKKolU%2FQbtUIQ%3D%3D",
+      "source": "linkedin",
+      "description": ""
+    },
+    {
+      "id": "4505093947",
+      "company": "IBM",
+      "title": "Senior DevOps Application Consultant",
+      "location": "Timisoara Metropolitan Area",
+      "href": "https://ro.linkedin.com/jobs/view/senior-devops-application-consultant-at-ibm-4505093947?position=1&pageNum=1&refId=Ck1GLSkbYUtb9jOJBPQj6g%3D%3D&trackingId=SImL0K8UAR%2Bv7HaexD0osA%3D%3D",
+      "source": "linkedin",
+      "description": ""
     }
   ],
-  "scraped_at": "2027-01-01T11:08:38+00:00",
+  "scraped_at": "2027-01-02T10:26:38+00:00",
   "query": {
     "title": "DevOps engineer",
     "city": "Timisoara"

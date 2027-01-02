@@ -1,7 +1,8 @@
 {
-  "total_jobs_found": 16,
+  "total_jobs_found": 24,
   "sources_summary": {
-    "bestjobs": 16
+    "bestjobs": 16,
+    "linkedin": 8
   },
   "failed_sources": [
     "ejobs"
@@ -150,9 +151,81 @@
       "href": "https://www.bestjobs.eu/locuri-de-munca/software-engineer-backend-django/52070237",
       "source": "bestjobs",
       "description": ""
+    },
+    {
+      "id": "4482940486",
+      "company": "Undelucram.ro",
+      "title": "Python Backend Developer",
+      "location": "Bucharest, Bucharest, Romania",
+      "href": "https://ro.linkedin.com/jobs/view/python-backend-developer-at-undelucram-ro-4482940486?position=3&pageNum=0&refId=Yp6DqWcsZJ2dMOSNEcA%2FsA%3D%3D&trackingId=wsZtBXBbyaCWQfhYmPWRng%3D%3D",
+      "source": "linkedin",
+      "description": ""
+    },
+    {
+      "id": "4288020517",
+      "company": "Phi Partners",
+      "title": "Python Developer – Risk Platform",
+      "location": "Bucharest, Bucharest, Romania",
+      "href": "https://ro.linkedin.com/jobs/view/python-developer-%E2%80%93-risk-platform-at-phi-partners-4288020517?position=7&pageNum=0&refId=Yp6DqWcsZJ2dMOSNEcA%2FsA%3D%3D&trackingId=VLZOLYHTfjwEB8rVu2RRBA%3D%3D",
+      "source": "linkedin",
+      "description": ""
+    },
+    {
+      "id": "4472794466",
+      "company": "nShift",
+      "title": "Senior Python Developer",
+      "location": "Bucharest, Bucharest, Romania",
+      "href": "https://ro.linkedin.com/jobs/view/senior-python-developer-at-nshift-4472794466?position=1&pageNum=0&refId=Yp6DqWcsZJ2dMOSNEcA%2FsA%3D%3D&trackingId=8TmLfrPeAirtpoG9bqCEwQ%3D%3D",
+      "source": "linkedin",
+      "description": ""
+    },
+    {
+      "id": "4500715746",
+      "company": "Cegeka",
+      "title": "Senior Python Developer (B2B Romania)",
+      "location": "Bucharest, Romania",
+      "href": "https://ro.linkedin.com/jobs/view/senior-python-developer-b2b-romania-at-cegeka-4500715746?position=2&pageNum=0&refId=Yp6DqWcsZJ2dMOSNEcA%2FsA%3D%3D&trackingId=yzz%2B43EFETSfOFB0cYD%2FeA%3D%3D",
+      "source": "linkedin",
+      "description": ""
+    },
+    {
+      "id": "4497415226",
+      "company": "VOIS",
+      "title": "Senior Python Software Developer",
+      "location": "Bucharest, Bucharest, Romania",
+      "href": "https://ro.linkedin.com/jobs/view/senior-python-software-developer-at-vois-4497415226?position=4&pageNum=0&refId=Yp6DqWcsZJ2dMOSNEcA%2FsA%3D%3D&trackingId=bjnySIxblSbwtfc7QBKYYw%3D%3D",
+      "source": "linkedin",
+      "description": ""
+    },
+    {
+      "id": "4489647097",
+      "company": "Canonical",
+      "title": "Senior Software Engineer - Python/MongoDB",
+      "location": "Bucharest, Bucharest, Romania",
+      "href": "https://ro.linkedin.com/jobs/view/senior-software-engineer-python-mongodb-at-canonical-4489647097?position=9&pageNum=0&refId=Yp6DqWcsZJ2dMOSNEcA%2FsA%3D%3D&trackingId=hn%2FyBHWUGyylZxKVouNIqA%3D%3D",
+      "source": "linkedin",
+      "description": ""
+    },
+    {
+      "id": "4504954267",
+      "company": "Esko",
+      "title": "Senior Software Engineer – Agentic AI & Python",
+      "location": "Bucharest, Bucharest, Romania",
+      "href": "https://ro.linkedin.com/jobs/view/senior-software-engineer-%E2%80%93-agentic-ai-python-at-esko-4504954267?position=10&pageNum=0&refId=Yp6DqWcsZJ2dMOSNEcA%2FsA%3D%3D&trackingId=sevxsMRUf8rkM19bgs1h2g%3D%3D",
+      "source": "linkedin",
+      "description": ""
+    },
+    {
+      "id": "4502999797",
+      "company": "HireLago.com",
+      "title": "Software Developer, E-Commerce Systems (Python/Django)",
+      "location": "Bucharest, Bucharest, Romania",
+      "href": "https://ro.linkedin.com/jobs/view/software-developer-e-commerce-systems-python-django-at-hirelago-com-4502999797?position=6&pageNum=0&refId=Yp6DqWcsZJ2dMOSNEcA%2FsA%3D%3D&trackingId=IDN2iWvG00Y3i2ZZqvXFIg%3D%3D",
+      "source": "linkedin",
+      "description": ""
     }
   ],
-  "scraped_at": "2027-01-01T11:08:38+00:00",
+  "scraped_at": "2027-01-02T10:26:38+00:00",
   "query": {
     "title": "Python developer",
     "city": "Bucharest"
